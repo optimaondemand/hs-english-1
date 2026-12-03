@@ -1,0 +1,1317 @@
+{
+ "version": 1,
+ "module": "The Crucible",
+ "made": "2026-12-03",
+ "lessons": [
+  {
+   "page": "w1-lesson1-how-it-began.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "How It Began",
+   "folder": "Week 1/Lesson 1 - How It Began",
+   "combined": {
+    "path": "Week 1/Lesson 1 - How It Began/Lesson 1 - all cards.pdf",
+    "bytes": 615609
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - How It Began/Header/01 - Header.pdf",
+     "thumb": "th/Week 1/Lesson 1 - How It Began/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A plain timber-frame minister's house at the edge of a winter field, Salem Village, 1692",
+     "bytes": 348987
+    },
+    {
+     "path": "Week 1/Lesson 1 - How It Began/Minister/01 - Sign - Inside the h.pdf",
+     "thumb": "th/Week 1/Lesson 1 - How It Began/Minister/01 - Sign - Inside the h.jpg",
+     "activity": "The Minister’s House",
+     "label": "Inside the house",
+     "bytes": 17928
+    },
+    {
+     "path": "Week 1/Lesson 1 - How It Began/Minister/02 - Sign - Called to th.pdf",
+     "thumb": "th/Week 1/Lesson 1 - How It Began/Minister/02 - Sign - Called to th.jpg",
+     "activity": "The Minister’s House",
+     "label": "Called to the house",
+     "bytes": 18356
+    },
+    {
+     "path": "Week 1/Lesson 1 - How It Began/Minister/03 - Sign - Outside, in.pdf",
+     "thumb": "th/Week 1/Lesson 1 - How It Began/Minister/03 - Sign - Outside, in.jpg",
+     "activity": "The Minister’s House",
+     "label": "Outside, in the Village",
+     "bytes": 19318
+    },
+    {
+     "path": "Week 1/Lesson 1 - How It Began/Minister/04 - Mr Parris.pdf",
+     "thumb": "th/Week 1/Lesson 1 - How It Began/Minister/04 - Mr Parris.jpg",
+     "activity": "The Minister’s House",
+     "label": "Mr. Parris, the minister",
+     "bytes": 44849
+    },
+    {
+     "path": "Week 1/Lesson 1 - How It Began/Minister/05 - The young.pdf",
+     "thumb": "th/Week 1/Lesson 1 - How It Began/Minister/05 - The young.jpg",
+     "activity": "The Minister’s House",
+     "label": "The young persons of his family",
+     "bytes": 82582
+    },
+    {
+     "path": "Week 1/Lesson 1 - How It Began/Minister/06 - The girl of.pdf",
+     "thumb": "th/Week 1/Lesson 1 - How It Began/Minister/06 - The girl of.jpg",
+     "activity": "The Minister’s House",
+     "label": "The girl of eleven or twelve",
+     "bytes": 82604
+    },
+    {
+     "path": "Week 1/Lesson 1 - How It Began/Minister/07 - The.pdf",
+     "thumb": "th/Week 1/Lesson 1 - How It Began/Minister/07 - The.jpg",
+     "activity": "The Minister’s House",
+     "label": "The physicians",
+     "bytes": 46017
+    },
+    {
+     "path": "Week 1/Lesson 1 - How It Began/Minister/08 - The.pdf",
+     "thumb": "th/Week 1/Lesson 1 - How It Began/Minister/08 - The.jpg",
+     "activity": "The Minister’s House",
+     "label": "The neighbouring ministers",
+     "bytes": 44469
+    },
+    {
+     "path": "Week 1/Lesson 1 - How It Began/Minister/09 - The others.pdf",
+     "thumb": "th/Week 1/Lesson 1 - How It Began/Minister/09 - The others.jpg",
+     "activity": "The Minister’s House",
+     "label": "The others asked to help with fasting and prayer",
+     "bytes": 86943
+    },
+    {
+     "path": "Week 1/Lesson 1 - How It Began/Minister/10 - The.pdf",
+     "thumb": "th/Week 1/Lesson 1 - How It Began/Minister/10 - The.jpg",
+     "activity": "The Minister’s House",
+     "label": "The villagers who quarrelled with him over the house and land",
+     "bytes": 43557
+    },
+    {
+     "path": "Week 1/Lesson 1 - How It Began/Record/01 - Cover - More Wonders.pdf",
+     "thumb": "th/Week 1/Lesson 1 - How It Began/Record/01 - Cover - More Wonders.jpg",
+     "activity": "The Record",
+     "label": "More Wonders of the Invisible World",
+     "bytes": 80216
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-the-first-to-confess.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "The First to Confess",
+   "folder": "Week 1/Lesson 2 - The First to",
+   "combined": {
+    "path": "Week 1/Lesson 2 - The First to/Lesson 2 - all cards.pdf",
+    "bytes": 418191
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - The First to/Header/01 - Header.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The First to/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "The plain meeting-house of Salem Village across a snowy field",
+     "bytes": 305908
+    },
+    {
+     "path": "Week 1/Lesson 2 - The First to/Record/01 - Cover - Two.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The First to/Record/01 - Cover - Two.jpg",
+     "activity": "The Record",
+     "label": "Two Examinations",
+     "bytes": 69565
+    },
+    {
+     "path": "Week 1/Lesson 2 - The First to/Who Made/01 - Manuscript page.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The First to/Who Made/01 - Manuscript page.jpg",
+     "activity": "Who Made This Record?",
+     "label": "A handwritten page of the late 1600s with a quill and ink pot",
+     "bytes": 73421
+    },
+    {
+     "path": "Week 1/Lesson 2 - The First to/Lines/01 - Sign - Asks what ha.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The First to/Lines/01 - Sign - Asks what ha.jpg",
+     "activity": "The Magistrates’ Questions",
+     "label": "Asks what happened",
+     "bytes": 20502
+    },
+    {
+     "path": "Week 1/Lesson 2 - The First to/Lines/02 - Sign - Already assu.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The First to/Lines/02 - Sign - Already assu.jpg",
+     "activity": "The Magistrates’ Questions",
+     "label": "Already assumes guilt",
+     "bytes": 20986
+    },
+    {
+     "path": "Week 1/Lesson 2 - The First to/Lines/03 - Moment 1 - When did.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The First to/Lines/03 - Moment 1 - When did.jpg",
+     "activity": "The Magistrates’ Questions",
+     "label": "When did you see them?",
+     "bytes": 19719
+    },
+    {
+     "path": "Week 1/Lesson 2 - The First to/Lines/04 - Moment 2 - Why do yo.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The First to/Lines/04 - Moment 2 - Why do yo.jpg",
+     "activity": "The Magistrates’ Questions",
+     "label": "Why do you thus torment these poor children?",
+     "bytes": 20951
+    },
+    {
+     "path": "Week 1/Lesson 2 - The First to/Lines/05 - Moment 3 - What did.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The First to/Lines/05 - Moment 3 - What did.jpg",
+     "activity": "The Magistrates’ Questions",
+     "label": "What did they say to you?",
+     "bytes": 20146
+    },
+    {
+     "path": "Week 1/Lesson 2 - The First to/Lines/06 - Moment 4 - Why did y.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The First to/Lines/06 - Moment 4 - Why did y.jpg",
+     "activity": "The Magistrates’ Questions",
+     "label": "Why did you go to Thomas Putnam's last night, and hurt his child?",
+     "bytes": 21066
+    },
+    {
+     "path": "Week 1/Lesson 2 - The First to/Lines/07 - Moment 5 - Who do yo.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The First to/Lines/07 - Moment 5 - Who do yo.jpg",
+     "activity": "The Magistrates’ Questions",
+     "label": "Who do you employ then to do it?",
+     "bytes": 21340
+    },
+    {
+     "path": "Week 1/Lesson 2 - The First to/Lines/08 - Moment 6 - What else.pdf",
+     "thumb": "th/Week 1/Lesson 2 - The First to/Lines/08 - Moment 6 - What else.jpg",
+     "activity": "The Magistrates’ Questions",
+     "label": "What else have you seen?",
+     "bytes": 19637
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 1/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 1/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 211357
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Header/01 - Header.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A bare wooden table by a small leaded window with a quill, ink pot and papers",
+     "bytes": 192329
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/01 - Word - calamity.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/01 - Word - calamity.jpg",
+     "activity": "Ten Words",
+     "label": "calamity",
+     "bytes": 27044
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/02 - Word - recourse.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/02 - Word - recourse.jpg",
+     "activity": "Ten Words",
+     "label": "recourse",
+     "bytes": 26340
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/03 - Word - affliction.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/03 - Word - affliction.jpg",
+     "activity": "Ten Words",
+     "label": "affliction",
+     "bytes": 26015
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/04 - Word - magistrate.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/04 - Word - magistrate.jpg",
+     "activity": "Ten Words",
+     "label": "magistrate",
+     "bytes": 26847
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/05 - Word - spectre.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/05 - Word - spectre.jpg",
+     "activity": "Ten Words",
+     "label": "spectre",
+     "bytes": 26340
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/06 - Word - convulsion.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/06 - Word - convulsion.jpg",
+     "activity": "Ten Words",
+     "label": "convulsion",
+     "bytes": 26555
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/07 - Word - occasion.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/07 - Word - occasion.jpg",
+     "activity": "Ten Words",
+     "label": "occasion",
+     "bytes": 25666
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/08 - Word - familiarity.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/08 - Word - familiarity.jpg",
+     "activity": "Ten Words",
+     "label": "familiarity",
+     "bytes": 25912
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/09 - Word - hitherto.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/09 - Word - hitherto.jpg",
+     "activity": "Ten Words",
+     "label": "hitherto",
+     "bytes": 25346
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/10 - Word - novelty.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/10 - Word - novelty.jpg",
+     "activity": "Ten Words",
+     "label": "novelty",
+     "bytes": 26725
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-who-gains.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "Who Gains?",
+   "folder": "Week 1/Lesson 4 - Who Gains",
+   "combined": {
+    "path": "Week 1/Lesson 4 - Who Gains/Lesson 4 - all cards.pdf",
+    "bytes": 369125
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - Who Gains/Header/01 - Header.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Gains/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A muddy winter lane in Salem Village with plain timber houses and a meeting-house",
+     "bytes": 353469
+    },
+    {
+     "path": "Week 1/Lesson 4 - Who Gains/Village/01 - Sign - Mr. Parris's.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Gains/Village/01 - Sign - Mr. Parris's.jpg",
+     "activity": "Salem Village, 1692",
+     "label": "Mr. Parris's house",
+     "bytes": 18737
+    },
+    {
+     "path": "Week 1/Lesson 4 - Who Gains/Village/02 - Sign - The meeting-.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Gains/Village/02 - Sign - The meeting-.jpg",
+     "activity": "Salem Village, 1692",
+     "label": "The meeting-house",
+     "bytes": 19177
+    },
+    {
+     "path": "Week 1/Lesson 4 - Who Gains/Village/03 - Sign - A house on t.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Gains/Village/03 - Sign - A house on t.jpg",
+     "activity": "Salem Village, 1692",
+     "label": "A house on the lane",
+     "bytes": 18530
+    },
+    {
+     "path": "Week 1/Lesson 4 - Who Gains/Village/04 - Sign - Thomas Putna.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Gains/Village/04 - Sign - Thomas Putna.jpg",
+     "activity": "Salem Village, 1692",
+     "label": "Thomas Putnam's house",
+     "bytes": 19437
+    },
+    {
+     "path": "Week 1/Lesson 4 - Who Gains/Village/05 - Passage - Parris.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Gains/Village/05 - Passage - Parris.jpg",
+     "activity": "Salem Village, 1692",
+     "label": null,
+     "bytes": 24794
+    },
+    {
+     "path": "Week 1/Lesson 4 - Who Gains/Village/06 - Passage - Parris.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Gains/Village/06 - Passage - Parris.jpg",
+     "activity": "Salem Village, 1692",
+     "label": null,
+     "bytes": 24886
+    },
+    {
+     "path": "Week 1/Lesson 4 - Who Gains/Village/07 - Passage - Meeting.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Gains/Village/07 - Passage - Meeting.jpg",
+     "activity": "Salem Village, 1692",
+     "label": null,
+     "bytes": 24467
+    },
+    {
+     "path": "Week 1/Lesson 4 - Who Gains/Village/08 - Passage - Lane.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Gains/Village/08 - Passage - Lane.jpg",
+     "activity": "Salem Village, 1692",
+     "label": null,
+     "bytes": 24141
+    },
+    {
+     "path": "Week 1/Lesson 4 - Who Gains/Village/09 - Passage - Putnam.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Gains/Village/09 - Passage - Putnam.jpg",
+     "activity": "Salem Village, 1692",
+     "label": null,
+     "bytes": 24620
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-cried-out-upon.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "Cried Out Upon",
+   "folder": "Week 2/Lesson 1 - Cried Out Upon",
+   "combined": {
+    "path": "Week 2/Lesson 1 - Cried Out Upon/Lesson 1 - all cards.pdf",
+    "bytes": 830291
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - Cried Out Upon/Header/01 - Header.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Cried Out Upon/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A plain unpainted timber meeting-house on a muddy road, bare trees, grey light",
+     "bytes": 207525
+    },
+    {
+     "path": "Week 2/Lesson 1 - Cried Out Upon/Record/01 - Cover - The.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Cried Out Upon/Record/01 - Cover - The.jpg",
+     "activity": "The Record",
+     "label": "The Examination of Sarah Cloyse and Elizabeth Procter",
+     "bytes": 89904
+    },
+    {
+     "path": "Week 2/Lesson 1 - Cried Out Upon/Court Sees/01 - The.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Cried Out Upon/Court Sees/01 - The.jpg",
+     "activity": "What the Court Could See",
+     "label": "The meeting-house",
+     "bytes": 192740
+    },
+    {
+     "path": "Week 2/Lesson 1 - Cried Out Upon/Court Sees/02 - The roof.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Cried Out Upon/Court Sees/02 - The roof.jpg",
+     "activity": "What the Court Could See",
+     "label": "The roof beam",
+     "bytes": 86082
+    },
+    {
+     "path": "Week 2/Lesson 1 - Cried Out Upon/Court Sees/03 - Mrs Pope's.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Cried Out Upon/Court Sees/03 - Mrs Pope's.jpg",
+     "activity": "What the Court Could See",
+     "label": "Mrs. Pope’s feet",
+     "bytes": 80582
+    },
+    {
+     "path": "Week 2/Lesson 1 - Cried Out Upon/Court Sees/04 - The hood.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Cried Out Upon/Court Sees/04 - The hood.jpg",
+     "activity": "What the Court Could See",
+     "label": "The hood",
+     "bytes": 66707
+    },
+    {
+     "path": "Week 2/Lesson 1 - Cried Out Upon/Court Sees/05 - The shift.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Cried Out Upon/Court Sees/05 - The shift.jpg",
+     "activity": "What the Court Could See",
+     "label": "The shift",
+     "bytes": 77507
+    },
+    {
+     "path": "Week 2/Lesson 1 - Cried Out Upon/Court Sees/06 - The.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Cried Out Upon/Court Sees/06 - The.jpg",
+     "activity": "What the Court Could See",
+     "label": "The bedchamber",
+     "bytes": 168200
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-a-declaration-of-conscience.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "A Declaration of Conscience",
+   "folder": "Week 2/Lesson 2 - A Declaration of",
+   "combined": {
+    "path": "Week 2/Lesson 2 - A Declaration of/Lesson 2 - all cards.pdf",
+    "bytes": 245130
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2 - A Declaration of/Header/01 - Header.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Declaration of/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "The empty Senate chamber, desks and rostrum",
+     "bytes": 171762
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Declaration of/Record/01 - Cover - Declaration.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Declaration of/Record/01 - Cover - Declaration.jpg",
+     "activity": "The Record",
+     "label": "Declaration of Conscience",
+     "bytes": 78728
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Declaration of/Horsemen/01 - Sign - Fear.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Declaration of/Horsemen/01 - Sign - Fear.jpg",
+     "activity": "Four Horsemen",
+     "label": "Fear",
+     "bytes": 17676
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Declaration of/Horsemen/02 - Sign - Ignorance.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Declaration of/Horsemen/02 - Sign - Ignorance.jpg",
+     "activity": "Four Horsemen",
+     "label": "Ignorance",
+     "bytes": 18419
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Declaration of/Horsemen/03 - Sign - Bigotry.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Declaration of/Horsemen/03 - Sign - Bigotry.jpg",
+     "activity": "Four Horsemen",
+     "label": "Bigotry",
+     "bytes": 18819
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Declaration of/Horsemen/04 - Sign - Smear.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Declaration of/Horsemen/04 - Sign - Smear.jpg",
+     "activity": "Four Horsemen",
+     "label": "Smear",
+     "bytes": 18148
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Declaration of/Horsemen/05 - Moment 1 - innocent.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Declaration of/Horsemen/05 - Moment 1 - innocent.jpg",
+     "activity": "Four Horsemen",
+     "label": "...innocent people smeared and guilty people whitewashed.",
+     "bytes": 21351
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Declaration of/Horsemen/06 - Moment 2 - which sho.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Declaration of/Horsemen/06 - Moment 2 - which sho.jpg",
+     "activity": "Four Horsemen",
+     "label": "...which show the people that our Democratic administration has no idea of where it is going.",
+     "bytes": 20759
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Declaration of/Horsemen/07 - Moment 3 - sick and.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Declaration of/Horsemen/07 - Moment 3 - sick and.jpg",
+     "activity": "Four Horsemen",
+     "label": "...sick and tired of being afraid to speak their minds...",
+     "bytes": 20641
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Declaration of/Horsemen/08 - Moment 4 - merely.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Declaration of/Horsemen/08 - Moment 4 - merely.jpg",
+     "activity": "Four Horsemen",
+     "label": "...merely because he happens to know someone who holds unpopular beliefs.",
+     "bytes": 20941
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Declaration of/Horsemen/09 - Moment 5 - It is a.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Declaration of/Horsemen/09 - Moment 5 - It is a.jpg",
+     "activity": "Four Horsemen",
+     "label": "It is a national feeling of fear and frustration that could result in national suicide and the end of everything that we Americans hold dear.",
+     "bytes": 22079
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Declaration of/Horsemen/10 - Moment 6 - a forum o.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Declaration of/Horsemen/10 - Moment 6 - a forum o.jpg",
+     "activity": "Four Horsemen",
+     "label": "...a forum of hate and character assassination sheltered by the shield of congressional immunity.",
+     "bytes": 20610
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Declaration of/Horsemen/11 - Moment 7 - the growi.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Declaration of/Horsemen/11 - Moment 7 - the growi.jpg",
+     "activity": "Four Horsemen",
+     "label": "...the growing confusion that threatens the security and stability of our country.",
+     "bytes": 21028
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Declaration of/Horsemen/12 - Moment 8 - The right.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Declaration of/Horsemen/12 - Moment 8 - The right.jpg",
+     "activity": "Four Horsemen",
+     "label": "The right to hold unpopular beliefs.",
+     "bytes": 20153
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 2/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 2/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 141963
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Header/01 - Header.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A writing desk with a pen, typed pages and a green desk lamp",
+     "bytes": 121320
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/01 - Word - calumny.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/01 - Word - calumny.jpg",
+     "activity": "Ten Words",
+     "label": "calumny",
+     "bytes": 26762
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/02 - Word - bigotry.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/02 - Word - bigotry.jpg",
+     "activity": "Ten Words",
+     "label": "bigotry",
+     "bytes": 26741
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/03 - Word - indignation.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/03 - Word - indignation.jpg",
+     "activity": "Ten Words",
+     "label": "indignation",
+     "bytes": 27785
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/04 - Word - complacency.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/04 - Word - complacency.jpg",
+     "activity": "Ten Words",
+     "label": "complacency",
+     "bytes": 27979
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/05 - Word - redress.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/05 - Word - redress.jpg",
+     "activity": "Ten Words",
+     "label": "redress",
+     "bytes": 26992
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/06 - Word - commiseration.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/06 - Word - commiseration.jpg",
+     "activity": "Ten Words",
+     "label": "commiseration",
+     "bytes": 27120
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/07 - Word - audacious.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/07 - Word - audacious.jpg",
+     "activity": "Ten Words",
+     "label": "audacious",
+     "bytes": 27774
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/08 - Word - totalitarian.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/08 - Word - totalitarian.jpg",
+     "activity": "Ten Words",
+     "label": "totalitarian",
+     "bytes": 29769
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/09 - Word - insolent.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/09 - Word - insolent.jpg",
+     "activity": "Ten Words",
+     "label": "insolent",
+     "bytes": 27991
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/10 - Word - depravity.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/10 - Word - depravity.jpg",
+     "activity": "Ten Words",
+     "label": "depravity",
+     "bytes": 26365
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-is-silence-a-lie.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "Is Silence a Lie?",
+   "folder": "Week 2/Lesson 4 - Is Silence a Lie",
+   "combined": {
+    "path": "Week 2/Lesson 4 - Is Silence a Lie/Lesson 4 - all cards.pdf",
+    "bytes": 244754
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - Is Silence a Lie/Header/01 - Header.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Is Silence a Lie/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A muddy village lane with timber houses and a meeting-house",
+     "bytes": 230568
+    },
+    {
+     "path": "Week 2/Lesson 4 - Is Silence a Lie/Road/01 - Sign - The farmhous.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Is Silence a Lie/Road/01 - Sign - The farmhous.jpg",
+     "activity": "The Road to Salem",
+     "label": "The farmhouse",
+     "bytes": 18435
+    },
+    {
+     "path": "Week 2/Lesson 4 - Is Silence a Lie/Road/02 - Sign - The ordinary.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Is Silence a Lie/Road/02 - Sign - The ordinary.jpg",
+     "activity": "The Road to Salem",
+     "label": "The ordinary",
+     "bytes": 18459
+    },
+    {
+     "path": "Week 2/Lesson 4 - Is Silence a Lie/Road/03 - Sign - The meeting-.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Is Silence a Lie/Road/03 - Sign - The meeting-.jpg",
+     "activity": "The Road to Salem",
+     "label": "The meeting-house",
+     "bytes": 18541
+    },
+    {
+     "path": "Week 2/Lesson 4 - Is Silence a Lie/Road/04 - Sign - The prison d.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Is Silence a Lie/Road/04 - Sign - The prison d.jpg",
+     "activity": "The Road to Salem",
+     "label": "The prison door",
+     "bytes": 17987
+    },
+    {
+     "path": "Week 2/Lesson 4 - Is Silence a Lie/Road/05 - Passage - Farm.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Is Silence a Lie/Road/05 - Passage - Farm.jpg",
+     "activity": "The Road to Salem",
+     "label": null,
+     "bytes": 23365
+    },
+    {
+     "path": "Week 2/Lesson 4 - Is Silence a Lie/Road/06 - Passage - Ordinary.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Is Silence a Lie/Road/06 - Passage - Ordinary.jpg",
+     "activity": "The Road to Salem",
+     "label": null,
+     "bytes": 26545
+    },
+    {
+     "path": "Week 2/Lesson 4 - Is Silence a Lie/Road/07 - Passage - Meeting.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Is Silence a Lie/Road/07 - Passage - Meeting.jpg",
+     "activity": "The Road to Salem",
+     "label": null,
+     "bytes": 23296
+    },
+    {
+     "path": "Week 2/Lesson 4 - Is Silence a Lie/Road/08 - Passage - Prison.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Is Silence a Lie/Road/08 - Passage - Prison.jpg",
+     "activity": "The Road to Salem",
+     "label": null,
+     "bytes": 23575
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-before-the-magistrates.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "Before the Magistrates",
+   "folder": "Week 3/Lesson 1 - Before the",
+   "combined": {
+    "path": "Week 3/Lesson 1 - Before the/Lesson 1 - all cards.pdf",
+    "bytes": 761597
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 1 - Before the/Header/01 - Header.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Before the/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A plain timber-frame meeting-house in Salem Village, Massachusetts, in late winter",
+     "bytes": 313414
+    },
+    {
+     "path": "Week 3/Lesson 1 - Before the/Record/01 - Cover - Two.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Before the/Record/01 - Cover - Two.jpg",
+     "activity": "The Record",
+     "label": "Two Examinations",
+     "bytes": 108614
+    },
+    {
+     "path": "Week 3/Lesson 1 - Before the/Weight/01 - Ann Putnam.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Before the/Weight/01 - Ann Putnam.jpg",
+     "activity": "The Weight of a Word",
+     "label": "Ann Putnam",
+     "bytes": 82006
+    },
+    {
+     "path": "Week 3/Lesson 1 - Before the/Weight/02 - Rebecca.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Before the/Weight/02 - Rebecca.jpg",
+     "activity": "The Weight of a Word",
+     "label": "Rebecca Nurse",
+     "bytes": 90226
+    },
+    {
+     "path": "Week 3/Lesson 1 - Before the/Weight/03 - Henry Kenney.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Before the/Weight/03 - Henry Kenney.jpg",
+     "activity": "The Weight of a Word",
+     "label": "Henry Kenney",
+     "bytes": 48947
+    },
+    {
+     "path": "Week 3/Lesson 1 - Before the/Weight/04 - Edward.pdf",
+     "thumb": "th/Week 3/Lesson 1 - Before the/Weight/04 - Edward.jpg",
+     "activity": "The Weight of a Word",
+     "label": "Edward Putnam, his statement",
+     "bytes": 219135
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-naming-names.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "Naming Names",
+   "folder": "Week 3/Lesson 2 - Naming Names",
+   "combined": {
+    "path": "Week 3/Lesson 2 - Naming Names/Lesson 2 - all cards.pdf",
+    "bytes": 260646
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 2 - Naming Names/Header/01 - Header.pdf",
+     "thumb": "th/Week 3/Lesson 2 - Naming Names/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "An empty House committee hearing room in 1956",
+     "bytes": 203102
+    },
+    {
+     "path": "Week 3/Lesson 2 - Naming Names/Record/01 - Cover - Testimony.pdf",
+     "thumb": "th/Week 3/Lesson 2 - Naming Names/Record/01 - Cover - Testimony.jpg",
+     "activity": "The Record",
+     "label": "Testimony Before the House Committee",
+     "bytes": 77569
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 3/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 3/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 169025
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Header/01 - Header.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A plain writing table with an inkwell, a quill, a candle and papers",
+     "bytes": 149357
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/01 - Word - unaccountable.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/01 - Word - unaccountable.jpg",
+     "activity": "Ten Words",
+     "label": "unaccountable",
+     "bytes": 27320
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/02 - Word - deportment.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/02 - Word - deportment.jpg",
+     "activity": "Ten Words",
+     "label": "deportment",
+     "bytes": 26163
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/03 - Word - countenance.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/03 - Word - countenance.jpg",
+     "activity": "Ten Words",
+     "label": "countenance",
+     "bytes": 25875
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/04 - Word - credible.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/04 - Word - credible.jpg",
+     "activity": "Ten Words",
+     "label": "credible",
+     "bytes": 27044
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/05 - Word - scruples.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/05 - Word - scruples.jpg",
+     "activity": "Ten Words",
+     "label": "scruples",
+     "bytes": 26587
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/06 - Word - admonition.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/06 - Word - admonition.jpg",
+     "activity": "Ten Words",
+     "label": "admonition",
+     "bytes": 26271
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/07 - Word - apparition.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/07 - Word - apparition.jpg",
+     "activity": "Ten Words",
+     "label": "apparition",
+     "bytes": 25958
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/08 - Word - contempt.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/08 - Word - contempt.jpg",
+     "activity": "Ten Words",
+     "label": "contempt",
+     "bytes": 27057
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/09 - Word - ambiguous.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/09 - Word - ambiguous.jpg",
+     "activity": "Ten Words",
+     "label": "ambiguous",
+     "bytes": 26549
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/10 - Word - laudable.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/10 - Word - laudable.jpg",
+     "activity": "Ten Words",
+     "label": "laudable",
+     "bytes": 28337
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-whose-word-counts.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "Whose Word Counts?",
+   "folder": "Week 3/Lesson 4 - Whose Word Counts",
+   "combined": {
+    "path": "Week 3/Lesson 4 - Whose Word Counts/Lesson 4 - all cards.pdf",
+    "bytes": 324056
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 4 - Whose Word Counts/Header/01 - Header.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Whose Word Counts/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A meeting-house at the edge of a winter field",
+     "bytes": 311954
+    },
+    {
+     "path": "Week 3/Lesson 4 - Whose Word Counts/Court/01 - Sign - The magistra.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Whose Word Counts/Court/01 - Sign - The magistra.jpg",
+     "activity": "The Meeting-House Court",
+     "label": "The magistrates’ table",
+     "bytes": 19935
+    },
+    {
+     "path": "Week 3/Lesson 4 - Whose Word Counts/Court/02 - Sign - The bar.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Whose Word Counts/Court/02 - Sign - The bar.jpg",
+     "activity": "The Meeting-House Court",
+     "label": "The bar",
+     "bytes": 18534
+    },
+    {
+     "path": "Week 3/Lesson 4 - Whose Word Counts/Court/03 - Sign - The afflicte.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Whose Word Counts/Court/03 - Sign - The afflicte.jpg",
+     "activity": "The Meeting-House Court",
+     "label": "The afflicted",
+     "bytes": 19401
+    },
+    {
+     "path": "Week 3/Lesson 4 - Whose Word Counts/Court/04 - Sign - The door.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Whose Word Counts/Court/04 - Sign - The door.jpg",
+     "activity": "The Meeting-House Court",
+     "label": "The door",
+     "bytes": 18472
+    },
+    {
+     "path": "Week 3/Lesson 4 - Whose Word Counts/Court/05 - Passage - Table.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Whose Word Counts/Court/05 - Passage - Table.jpg",
+     "activity": "The Meeting-House Court",
+     "label": null,
+     "bytes": 24335
+    },
+    {
+     "path": "Week 3/Lesson 4 - Whose Word Counts/Court/06 - Passage - Afflicted.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Whose Word Counts/Court/06 - Passage - Afflicted.jpg",
+     "activity": "The Meeting-House Court",
+     "label": null,
+     "bytes": 21875
+    },
+    {
+     "path": "Week 3/Lesson 4 - Whose Word Counts/Court/07 - Passage - Door.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Whose Word Counts/Court/07 - Passage - Door.jpg",
+     "activity": "The Meeting-House Court",
+     "label": null,
+     "bytes": 23642
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-from-salem-prison.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "From Salem Prison",
+   "folder": "Week 4/Lesson 1 - From Salem Prison",
+   "combined": {
+    "path": "Week 4/Lesson 1 - From Salem Prison/Lesson 1 - all cards.pdf",
+    "bytes": 267513
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 1 - From Salem Prison/Header/01 - Header.pdf",
+     "thumb": "th/Week 4/Lesson 1 - From Salem Prison/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "The empty inside of a small plain wooden room, with a barred window, a bench and a table with a paper, quill and inkpot.",
+     "bytes": 184547
+    },
+    {
+     "path": "Week 4/Lesson 1 - From Salem Prison/Record/01 - Cover - Letter from.pdf",
+     "thumb": "th/Week 4/Lesson 1 - From Salem Prison/Record/01 - Cover - Letter from.jpg",
+     "activity": "The Record",
+     "label": "Letter from Salem Prison",
+     "bytes": 93537
+    },
+    {
+     "path": "Week 4/Lesson 1 - From Salem Prison/Letter/01 - Sign - Addressed to.pdf",
+     "thumb": "th/Week 4/Lesson 1 - From Salem Prison/Letter/01 - Sign - Addressed to.jpg",
+     "activity": "What the Letter Asks",
+     "label": "Addressed to",
+     "bytes": 17132
+    },
+    {
+     "path": "Week 4/Lesson 1 - From Salem Prison/Letter/02 - Sign - Asks for.pdf",
+     "thumb": "th/Week 4/Lesson 1 - From Salem Prison/Letter/02 - Sign - Asks for.jpg",
+     "activity": "What the Letter Asks",
+     "label": "Asks for",
+     "bytes": 16860
+    },
+    {
+     "path": "Week 4/Lesson 1 - From Salem Prison/Letter/03 - Sign - Accuses.pdf",
+     "thumb": "th/Week 4/Lesson 1 - From Salem Prison/Letter/03 - Sign - Accuses.jpg",
+     "activity": "What the Letter Asks",
+     "label": "Accuses",
+     "bytes": 16547
+    },
+    {
+     "path": "Week 4/Lesson 1 - From Salem Prison/Letter/04 - Sign - Signed.pdf",
+     "thumb": "th/Week 4/Lesson 1 - From Salem Prison/Letter/04 - Sign - Signed.jpg",
+     "activity": "What the Letter Asks",
+     "label": "Signed",
+     "bytes": 17428
+    },
+    {
+     "path": "Week 4/Lesson 1 - From Salem Prison/Letter/05 - Moment 1 - Mr Mather.pdf",
+     "thumb": "th/Week 4/Lesson 1 - From Salem Prison/Letter/05 - Moment 1 - Mr Mather.jpg",
+     "activity": "What the Letter Asks",
+     "label": "Mr. Mather, Mr. Allen, Mr. Moody, Mr. Willard, and Mr. Bailey",
+     "bytes": 20642
+    },
+    {
+     "path": "Week 4/Lesson 1 - From Salem Prison/Letter/06 - Moment 2 - which we.pdf",
+     "thumb": "th/Week 4/Lesson 1 - From Salem Prison/Letter/06 - Moment 2 - which we.jpg",
+     "activity": "What the Letter Asks",
+     "label": "which we know to be Lies",
+     "bytes": 19826
+    },
+    {
+     "path": "Week 4/Lesson 1 - From Salem Prison/Letter/07 - Moment 3 - John Proc.pdf",
+     "thumb": "th/Week 4/Lesson 1 - From Salem Prison/Letter/07 - Moment 3 - John Proc.jpg",
+     "activity": "What the Letter Asks",
+     "label": "John Procter, &c.",
+     "bytes": 19973
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-what-was-owed.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "What Was Owed",
+   "folder": "Week 4/Lesson 2 - What Was Owed",
+   "combined": {
+    "path": "Week 4/Lesson 2 - What Was Owed/Lesson 2 - all cards.pdf",
+    "bytes": 497795
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 2 - What Was Owed/Header/01 - Header.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Was Owed/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A plain grey wooden meeting-house beside a dirt road, with a split-rail fence and fields.",
+     "bytes": 316516
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Was Owed/Record/01 - Cover - Two Papers.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Was Owed/Record/01 - Cover - Two Papers.jpg",
+     "activity": "The Record",
+     "label": "Two Papers after 1692",
+     "bytes": 81858
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Was Owed/Who Says/01 - Anne Putnam.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Was Owed/Who Says/01 - Anne Putnam.jpg",
+     "activity": "Who Says Sorry, and for What",
+     "label": "Anne Putnam",
+     "bytes": 49632
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Was Owed/Who Says/02 - The Jurors.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Was Owed/Who Says/02 - The Jurors.jpg",
+     "activity": "Who Says Sorry, and for What",
+     "label": "The Jurors",
+     "bytes": 104515
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Was Owed/Papers/01 - Sign - What she adm.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Was Owed/Papers/01 - Sign - What she adm.jpg",
+     "activity": "Two Papers",
+     "label": "What she admits",
+     "bytes": 17902
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Was Owed/Papers/02 - Sign - What she say.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Was Owed/Papers/02 - Sign - What she say.jpg",
+     "activity": "Two Papers",
+     "label": "What she says caused it",
+     "bytes": 17865
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Was Owed/Papers/03 - Sign - What they ad.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Was Owed/Papers/03 - Sign - What they ad.jpg",
+     "activity": "Two Papers",
+     "label": "What they admit",
+     "bytes": 18329
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Was Owed/Papers/04 - Sign - What they sa.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Was Owed/Papers/04 - Sign - What they sa.jpg",
+     "activity": "Two Papers",
+     "label": "What they say caused it",
+     "bytes": 17868
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Was Owed/Papers/05 - Moment 1 - I was a.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Was Owed/Papers/05 - Moment 1 - I was a.jpg",
+     "activity": "Two Papers",
+     "label": "I was a chief instrument of accusing of Goodwife Nurse and her two sisters",
+     "bytes": 20894
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Was Owed/Papers/06 - Moment 2 - our deep.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Was Owed/Papers/06 - Moment 2 - our deep.jpg",
+     "activity": "Two Papers",
+     "label": "our deep sense of, and sorrow for our Errors, in acting on such Evidence",
+     "bytes": 21764
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Was Owed/Papers/07 - Moment 3 - under the.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Was Owed/Papers/07 - Moment 3 - under the.jpg",
+     "activity": "Two Papers",
+     "label": "under the power of a strong and general Delusion",
+     "bytes": 21636
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 4/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 4/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 213072
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Header/01 - Header.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A plain wooden writing desk by a small window with a quill, ink pot, loose sheets and a candle.",
+     "bytes": 192697
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/01 - Word - respite.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/01 - Word - respite.jpg",
+     "activity": "Ten Words",
+     "label": "respite",
+     "bytes": 26115
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/02 - Word - implore.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/02 - Word - implore.jpg",
+     "activity": "Ten Words",
+     "label": "implore",
+     "bytes": 25973
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/03 - Word - impute.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/03 - Word - impute.jpg",
+     "activity": "Ten Words",
+     "label": "impute",
+     "bytes": 27517
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/04 - Word - delusion.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/04 - Word - delusion.jpg",
+     "activity": "Ten Words",
+     "label": "delusion",
+     "bytes": 25562
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/05 - Word - wile.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/05 - Word - wile.jpg",
+     "activity": "Ten Words",
+     "label": "wile",
+     "bytes": 26503
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/06 - Word - tribunal.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/06 - Word - tribunal.jpg",
+     "activity": "Ten Words",
+     "label": "tribunal",
+     "bytes": 26359
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/07 - Word - petition.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/07 - Word - petition.jpg",
+     "activity": "Ten Words",
+     "label": "petition",
+     "bytes": 27759
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/08 - Word - providence.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/08 - Word - providence.jpg",
+     "activity": "Ten Words",
+     "label": "providence",
+     "bytes": 26836
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/09 - Word - instrumental.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/09 - Word - instrumental.jpg",
+     "activity": "Ten Words",
+     "label": "instrumental",
+     "bytes": 27753
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/10 - Word - judicious.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/10 - Word - judicious.jpg",
+     "activity": "Ten Words",
+     "label": "judicious",
+     "bytes": 28836
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-what-is-a-name-worth.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "What Is a Name Worth?",
+   "folder": "Week 4/Lesson 4 - What Is a Name",
+   "combined": {
+    "path": "Week 4/Lesson 4 - What Is a Name/Lesson 4 - all cards.pdf",
+    "bytes": 351669
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 4 - What Is a Name/Header/01 - Header.pdf",
+     "thumb": "th/Week 4/Lesson 4 - What Is a Name/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A grassy, rocky hillside with a cart track, bare trees and grey sky, and a few small houses far away.",
+     "bytes": 340118
+    },
+    {
+     "path": "Week 4/Lesson 4 - What Is a Name/After/01 - Sign - The prison.pdf",
+     "thumb": "th/Week 4/Lesson 4 - What Is a Name/After/01 - Sign - The prison.jpg",
+     "activity": "Salem, After",
+     "label": "The prison",
+     "bytes": 16875
+    },
+    {
+     "path": "Week 4/Lesson 4 - What Is a Name/After/02 - Sign - The hill.pdf",
+     "thumb": "th/Week 4/Lesson 4 - What Is a Name/After/02 - Sign - The hill.jpg",
+     "activity": "Salem, After",
+     "label": "The hill",
+     "bytes": 16472
+    },
+    {
+     "path": "Week 4/Lesson 4 - What Is a Name/After/03 - Sign - The Procters.pdf",
+     "thumb": "th/Week 4/Lesson 4 - What Is a Name/After/03 - Sign - The Procters.jpg",
+     "activity": "Salem, After",
+     "label": "The Procters’ house",
+     "bytes": 17144
+    },
+    {
+     "path": "Week 4/Lesson 4 - What Is a Name/After/04 - Sign - The meeting-.pdf",
+     "thumb": "th/Week 4/Lesson 4 - What Is a Name/After/04 - Sign - The meeting-.jpg",
+     "activity": "Salem, After",
+     "label": "The meeting-house",
+     "bytes": 17782
+    },
+    {
+     "path": "Week 4/Lesson 4 - What Is a Name/After/05 - Passage - Prison.pdf",
+     "thumb": "th/Week 4/Lesson 4 - What Is a Name/After/05 - Passage - Prison.jpg",
+     "activity": "Salem, After",
+     "label": null,
+     "bytes": 23207
+    },
+    {
+     "path": "Week 4/Lesson 4 - What Is a Name/After/06 - Passage - Meeting.pdf",
+     "thumb": "th/Week 4/Lesson 4 - What Is a Name/After/06 - Passage - Meeting.jpg",
+     "activity": "Salem, After",
+     "label": null,
+     "bytes": 22333
+    },
+    {
+     "path": "Week 4/Lesson 4 - What Is a Name/After/07 - Passage - Meeting.pdf",
+     "thumb": "th/Week 4/Lesson 4 - What Is a Name/After/07 - Passage - Meeting.jpg",
+     "activity": "Salem, After",
+     "label": null,
+     "bytes": 23348
+    }
+   ]
+  },
+  {
+   "page": "project-lesson1-weigh-two-consciences.html",
+   "heading": "Weigh Two Consciences",
+   "title": "Weigh Two Consciences",
+   "folder": "Project/Lesson 1 - Weigh Two Consciences",
+   "combined": {
+    "path": "Project/Lesson 1 - Weigh Two Consciences/Lesson 1 - all cards.pdf",
+    "bytes": 114761
+   },
+   "files": [
+    {
+     "path": "Project/Lesson 1 - Weigh Two Consciences/Header/01 - Header.pdf",
+     "thumb": "th/Project/Lesson 1 - Weigh Two Consciences/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "an empty candlelit seventeenth-century meeting house with plain wooden pews and a judges' table holding a quill and an unsigned paper, no people",
+     "bytes": 114761
+    }
+   ]
+  },
+  {
+   "page": "project-lesson2-write-and-speak.html",
+   "heading": "Write and Speak",
+   "title": "Write and Speak",
+   "folder": "Project/Lesson 2 - Write and Speak",
+   "combined": {
+    "path": "Project/Lesson 2 - Write and Speak/Lesson 2 - all cards.pdf",
+    "bytes": 115584
+   },
+   "files": [
+    {
+     "path": "Project/Lesson 2 - Write and Speak/Header/01 - Header.pdf",
+     "thumb": "th/Project/Lesson 2 - Write and Speak/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "an empty candlelit seventeenth-century meeting house with plain wooden pews and a judges' table holding a quill and an unsigned paper, no people",
+     "bytes": 115584
+    }
+   ]
+  }
+ ]
+}

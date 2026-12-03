@@ -1,0 +1,1543 @@
+{
+ "module": "The Crucible",
+ "look": {
+  "accent": "#A5451B",
+  "paper": "#FBFAF7",
+  "ink": "#1F2A33",
+  "muted": "#4A5560"
+ },
+ "lessons": [
+  {
+   "page": "w1-lesson1-how-it-began.html",
+   "title": "How It Began",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A plain timber-frame minister's house at the edge of a winter field, Salem Village, 1692",
+       "credit": "AI-generated image",
+       "alt": "A plain timber-frame minister's house at the edge of a winter field, Salem Village, 1692",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "The Minister’s House",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Inside the house"
+      },
+      {
+       "type": "sign",
+       "label": "Called to the house"
+      },
+      {
+       "type": "sign",
+       "label": "Outside, in the Village"
+      },
+      {
+       "type": "picture",
+       "img": "who_minister",
+       "label": "Mr. Parris, the minister",
+       "credit": "AI-generated illustrations in the style of an old engraving. They are not portraits of the real people.",
+       "alt": "Engraving-style figure of a minister in a long dark gown and white bands, a hat held at his side.",
+       "short": "Mr Parris"
+      },
+      {
+       "type": "picture",
+       "img": "who_girl",
+       "label": "The young persons of his family",
+       "credit": "AI-generated illustrations in the style of an old engraving. They are not portraits of the real people.",
+       "alt": "Engraving-style figure of a young woman in a dark dress, white apron and cap, her hands clasped.",
+       "short": "The young"
+      },
+      {
+       "type": "picture",
+       "img": "who_girl",
+       "label": "The girl of eleven or twelve",
+       "credit": "AI-generated illustrations in the style of an old engraving. They are not portraits of the real people.",
+       "alt": "Engraving-style figure of a young woman in a dark dress, white apron and cap, her hands clasped.",
+       "short": "The girl of"
+      },
+      {
+       "type": "picture",
+       "img": "who_physician",
+       "label": "The physicians",
+       "credit": "AI-generated illustrations in the style of an old engraving. They are not portraits of the real people.",
+       "alt": "Engraving-style figure of a man in a wide-brimmed hat and a long coat, standing with his hands together.",
+       "short": "The"
+      },
+      {
+       "type": "picture",
+       "img": "who_minister",
+       "label": "The neighbouring ministers",
+       "credit": "AI-generated illustrations in the style of an old engraving. They are not portraits of the real people.",
+       "alt": "Engraving-style figure of a minister in a long dark gown and white bands, a hat held at his side.",
+       "short": "The"
+      },
+      {
+       "type": "picture",
+       "img": "who_wife",
+       "label": "The others asked to help with fasting and prayer",
+       "credit": "AI-generated illustrations in the style of an old engraving. They are not portraits of the real people.",
+       "alt": "Engraving-style figure of a woman in a plain dress, apron, cap and shoulder cloth, standing with her hands clasped.",
+       "short": "The others"
+      },
+      {
+       "type": "picture",
+       "img": "who_farmer",
+       "label": "The villagers who quarrelled with him over the house and land",
+       "credit": "AI-generated illustrations in the style of an old engraving. They are not portraits of the real people.",
+       "alt": "Engraving-style figure of a man in a plain buttoned coat and breeches, holding his hat in front of him.",
+       "short": "The"
+      }
+     ],
+     "folder": "Minister"
+    },
+    {
+     "name": "The Record",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "More Wonders of the Invisible World",
+       "caption": "Robert Calef, 1700",
+       "credit": "AI-generated image",
+       "alt": "A small printed book of about 1700 lying open on a wooden table",
+       "short": "Cover - More Wonders"
+      }
+     ],
+     "folder": "Record"
+    }
+   ],
+   "ftitle": "How It Began",
+   "week": 1,
+   "lesson": 1
+  },
+  {
+   "page": "w1-lesson2-the-first-to-confess.html",
+   "title": "The First to Confess",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The plain meeting-house of Salem Village across a snowy field",
+       "credit": "AI-generated image",
+       "alt": "The plain meeting-house of Salem Village across a snowy field",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "The Record",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "Two Examinations",
+       "caption": "Salem Village, 1 March 1692",
+       "credit": "AI-generated image",
+       "alt": "Two folded handwritten papers and a quill on a bench in a meeting-house",
+       "short": "Cover - Two"
+      }
+     ],
+     "folder": "Record"
+    },
+    {
+     "name": "Who Made This Record?",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "slipimg",
+       "label": "A handwritten page of the late 1600s with a quill and ink pot",
+       "credit": "AI-generated image",
+       "alt": "A handwritten page of the late 1600s with a quill and ink pot",
+       "short": "Manuscript page"
+      }
+     ],
+     "folder": "Who Made"
+    },
+    {
+     "name": "The Magistrates’ Questions",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Asks what happened"
+      },
+      {
+       "type": "sign",
+       "label": "Already assumes guilt"
+      },
+      {
+       "type": "moment",
+       "text": "When did you see them?",
+       "cite": "(Examination of Tituba)",
+       "short": "When did you"
+      },
+      {
+       "type": "moment",
+       "text": "Why do you thus torment these poor children?",
+       "cite": "(Examination of Sarah Good)",
+       "short": "Why do you"
+      },
+      {
+       "type": "moment",
+       "text": "What did they say to you?",
+       "cite": "(Examination of Tituba)",
+       "short": "What did"
+      },
+      {
+       "type": "moment",
+       "text": "Why did you go to Thomas Putnam's last night, and hurt his child?",
+       "cite": "(Examination of Tituba)",
+       "short": "Why did you"
+      },
+      {
+       "type": "moment",
+       "text": "Who do you employ then to do it?",
+       "cite": "(Examination of Sarah Good)",
+       "short": "Who do you"
+      },
+      {
+       "type": "moment",
+       "text": "What else have you seen?",
+       "cite": "(Examination of Tituba)",
+       "short": "What else"
+      }
+     ],
+     "folder": "Lines"
+    }
+   ],
+   "ftitle": "The First to",
+   "week": 1,
+   "lesson": 2
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A bare wooden table by a small leaded window with a quill, ink pot and papers",
+       "credit": "AI-generated image",
+       "alt": "A bare wooden table by a small leaded window with a quill, ink pot and papers",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Ten Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "calamity",
+       "pos": "noun",
+       "text": "An event that brings terrible loss, lasting distress, or severe affliction; a disaster",
+       "short": "calamity"
+      },
+      {
+       "type": "word",
+       "label": "recourse",
+       "pos": "noun",
+       "text": "The act or an instance of turning to or making use of a person or thing for aid or in an effort to achieve something",
+       "short": "recourse"
+      },
+      {
+       "type": "word",
+       "label": "affliction",
+       "pos": "noun",
+       "text": "A condition of pain, suffering, or distress",
+       "short": "affliction"
+      },
+      {
+       "type": "word",
+       "label": "magistrate",
+       "pos": "noun",
+       "text": "A judge or justice of a local or inferior court; a justice of the peace.",
+       "short": "magistrate"
+      },
+      {
+       "type": "word",
+       "label": "spectre",
+       "pos": "noun",
+       "text": "A ghostly apparition; a phantom.",
+       "short": "spectre"
+      },
+      {
+       "type": "word",
+       "label": "convulsion",
+       "pos": "noun",
+       "text": "An intense, paroxysmal, involuntary muscular contraction.",
+       "short": "convulsion"
+      },
+      {
+       "type": "word",
+       "label": "occasion",
+       "pos": "verb",
+       "text": "To provide occasion for; cause.",
+       "short": "occasion"
+      },
+      {
+       "type": "word",
+       "label": "familiarity",
+       "pos": "noun",
+       "text": "Established friendship or intimacy",
+       "short": "familiarity"
+      },
+      {
+       "type": "word",
+       "label": "hitherto",
+       "pos": "adverb",
+       "text": "Until this time",
+       "short": "hitherto"
+      },
+      {
+       "type": "word",
+       "label": "novelty",
+       "pos": "noun",
+       "text": "Something new and unusual; an innovation.",
+       "short": "novelty"
+      }
+     ],
+     "folder": "Words"
+    }
+   ],
+   "ftitle": "The Writer's Desk",
+   "week": 1,
+   "lesson": 3
+  },
+  {
+   "page": "w1-lesson4-who-gains.html",
+   "title": "Who Gains?",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A muddy winter lane in Salem Village with plain timber houses and a meeting-house",
+       "credit": "AI-generated image",
+       "alt": "A muddy winter lane in Salem Village with plain timber houses and a meeting-house",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Salem Village, 1692",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Mr. Parris's house"
+      },
+      {
+       "type": "sign",
+       "label": "The meeting-house"
+      },
+      {
+       "type": "sign",
+       "label": "A house on the lane"
+      },
+      {
+       "type": "sign",
+       "label": "Thomas Putnam's house"
+      },
+      {
+       "type": "passage",
+       "place": "Mr. Parris's house",
+       "paras": [
+        "After he had been there about two years, he obtained a Grant from a part of the Town, that the House and Land he Occupied, and which had been Alotted by the whole People to the Ministry, should be and remain to him, &c. as his own Estate in Fee Simple. This occasioned great Divisions both between the Inhabitants themselves, and between a considerable part of them and their said Minister, which Divisions were but as a beginning or Præludium to what immediately followed."
+       ],
+       "cite": "From the record: How the Trouble Began",
+       "short": "Parris"
+      },
+      {
+       "type": "passage",
+       "place": "Mr. Parris's house",
+       "paras": [
+        "March the 11th. Mr. Parris invited several Neighbouring Ministers to join with him in keeping a Solemn day of Prayer at his own House; the time of the exercise those Persons were for the most part silent, but after any one Prayer was ended, they would Act and Speak strangely and Ridiculously, yet were such as had been well Educated and of good Behaviour, the one a Girl of 11 or 12 years old, would sometimes seem to be in a Convulsion Fit, her Limbs being twisted several ways, and very stiff, but presently her Fit would be over."
+       ],
+       "cite": "From the record: How the Trouble Began",
+       "short": "Parris"
+      },
+      {
+       "type": "passage",
+       "place": "The meeting-house",
+       "paras": [
+        "March the 21st, Goodwife Cory was examined before the Magistrates of Salem, at the Meeting House in the Village, a throng of Spectators being present to see the Novelty. Mr. Noyes, one of the Ministers of Salem began with Prayer, after which the Prisoner being call'd, in order to answer to what should be Alledged against her, she desired that she might go to Prayer, and was answered by the Magistrates, that they did not come to hear her pray, but to examine her."
+       ],
+       "cite": "From the record: How the Trouble Began",
+       "short": "Meeting"
+      },
+      {
+       "type": "passage",
+       "place": "A house on the lane",
+       "paras": [
+        "Why did you go away muttering from Mr. Parris his house?—I did not mutter, but I thanked him for what he gave my child.",
+        "What is it you say when you go muttering away from persons' houses?—If I must tell, I will tell.",
+        "Do tell us then.—If I must tell, I will tell: it is the Commandments. I may say my Commandments, I hope.",
+        "What Commandment is it?—If I must tell you, I will tell: it is a psalm."
+       ],
+       "cite": "From the record: The Examination of Sarah Good",
+       "short": "Lane"
+      },
+      {
+       "type": "passage",
+       "place": "Thomas Putnam's house",
+       "paras": [
+        "But did you not hurt them?—Yes; but I will hurt them no more.",
+        "Did you not pinch Elizabeth Hubbard this morning?—The man brought her to me, and made pinch her.",
+        "Why did you go to Thomas Putnam's last night, and hurt his child?—They pull and haul me, and make go."
+       ],
+       "cite": "From the record: The Examination of Tituba",
+       "short": "Putnam"
+      }
+     ],
+     "folder": "Village"
+    }
+   ],
+   "ftitle": "Who Gains?",
+   "week": 1,
+   "lesson": 4
+  },
+  {
+   "page": "w2-lesson1-cried-out-upon.html",
+   "title": "Cried Out Upon",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A plain unpainted timber meeting-house on a muddy road, bare trees, grey light",
+       "credit": "AI-generated image",
+       "alt": "A plain unpainted timber meeting-house on a muddy road, bare trees, grey light",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "The Record",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "The Examination of Sarah Cloyse and Elizabeth Procter",
+       "caption": "Salem, 11 April 1692",
+       "credit": "AI-generated image",
+       "alt": "A folded sheet of old paper with worn handwriting, a quill and a pewter sand shaker on an oak table",
+       "short": "Cover - The"
+      }
+     ],
+     "folder": "Record"
+    },
+    {
+     "name": "What the Court Could See",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "w2_fig_room",
+       "label": "The meeting-house",
+       "credit": "AI-generated illustrations in the style of an old engraving.",
+       "alt": "Engraving of the inside of a meeting-house, benches facing a table",
+       "short": "The"
+      },
+      {
+       "type": "picture",
+       "img": "w2_fig_beam",
+       "label": "The roof beam",
+       "credit": "AI-generated illustrations in the style of an old engraving.",
+       "alt": "Engraving of a roof beam in a timber meeting-house",
+       "short": "The roof"
+      },
+      {
+       "type": "picture",
+       "img": "w2_fig_shoe",
+       "label": "Mrs. Pope’s feet",
+       "credit": "AI-generated illustrations in the style of an old engraving.",
+       "alt": "Engraving of a buckled shoe",
+       "short": "Mrs Pope’s"
+      },
+      {
+       "type": "picture",
+       "img": "w2_fig_hood",
+       "label": "The hood",
+       "credit": "AI-generated illustrations in the style of an old engraving.",
+       "alt": "Engraving of a linen hood",
+       "short": "The hood"
+      },
+      {
+       "type": "picture",
+       "img": "w2_fig_shift",
+       "label": "The shift",
+       "credit": "AI-generated illustrations in the style of an old engraving.",
+       "alt": "Engraving of a linen shift",
+       "short": "The shift"
+      },
+      {
+       "type": "picture",
+       "img": "w2_fig_chamber",
+       "label": "The bedchamber",
+       "credit": "AI-generated illustrations in the style of an old engraving.",
+       "alt": "Engraving of a bedchamber with a curtained bed",
+       "short": "The"
+      }
+     ],
+     "folder": "Court Sees"
+    }
+   ],
+   "ftitle": "Cried Out Upon",
+   "week": 2,
+   "lesson": 1
+  },
+  {
+   "page": "w2-lesson2-a-declaration-of-conscience.html",
+   "title": "A Declaration of Conscience",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The empty Senate chamber, desks and rostrum",
+       "credit": "AI-generated image",
+       "alt": "The empty Senate chamber, desks and rostrum",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "The Record",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "Declaration of Conscience",
+       "caption": "Margaret Chase Smith, 1950",
+       "credit": "AI-generated image",
+       "alt": "A closed cloth-bound volume on a Senate desk",
+       "short": "Cover - Declaration"
+      }
+     ],
+     "folder": "Record"
+    },
+    {
+     "name": "Four Horsemen",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Fear"
+      },
+      {
+       "type": "sign",
+       "label": "Ignorance"
+      },
+      {
+       "type": "sign",
+       "label": "Bigotry"
+      },
+      {
+       "type": "sign",
+       "label": "Smear"
+      },
+      {
+       "type": "moment",
+       "text": "...innocent people smeared and guilty people whitewashed.",
+       "cite": "(Smith, Declaration of Conscience)",
+       "short": "innocent"
+      },
+      {
+       "type": "moment",
+       "text": "...which show the people that our Democratic administration has no idea of where it is going.",
+       "cite": "(Smith, Declaration of Conscience)",
+       "short": "which show"
+      },
+      {
+       "type": "moment",
+       "text": "...sick and tired of being afraid to speak their minds...",
+       "cite": "(Smith, Declaration of Conscience)",
+       "short": "sick and"
+      },
+      {
+       "type": "moment",
+       "text": "...merely because he happens to know someone who holds unpopular beliefs.",
+       "cite": "(Smith, Declaration of Conscience)",
+       "short": "merely"
+      },
+      {
+       "type": "moment",
+       "text": "It is a national feeling of fear and frustration that could result in national suicide and the end of everything that we Americans hold dear.",
+       "cite": "(Smith, Declaration of Conscience)",
+       "short": "It is a"
+      },
+      {
+       "type": "moment",
+       "text": "...a forum of hate and character assassination sheltered by the shield of congressional immunity.",
+       "cite": "(Smith, Declaration of Conscience)",
+       "short": "a forum of"
+      },
+      {
+       "type": "moment",
+       "text": "...the growing confusion that threatens the security and stability of our country.",
+       "cite": "(Smith, Declaration of Conscience)",
+       "short": "the growing"
+      },
+      {
+       "type": "moment",
+       "text": "The right to hold unpopular beliefs.",
+       "cite": "(Smith, Declaration of Conscience)",
+       "short": "The right to"
+      }
+     ],
+     "folder": "Horsemen"
+    }
+   ],
+   "ftitle": "A Declaration of",
+   "week": 2,
+   "lesson": 2
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A writing desk with a pen, typed pages and a green desk lamp",
+       "credit": "AI-generated image",
+       "alt": "A writing desk with a pen, typed pages and a green desk lamp",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Ten Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "calumny",
+       "pos": "noun",
+       "text": "A false statement maliciously made to injure another's reputation.",
+       "short": "calumny"
+      },
+      {
+       "type": "word",
+       "label": "bigotry",
+       "pos": "noun",
+       "text": "The attitude, state of mind, or behavior characteristic of a bigot; intolerance.",
+       "short": "bigotry"
+      },
+      {
+       "type": "word",
+       "label": "indignation",
+       "pos": "noun",
+       "text": "Anger aroused by something perceived as unjust, mean, or unworthy.",
+       "short": "indignation"
+      },
+      {
+       "type": "word",
+       "label": "complacency",
+       "pos": "noun",
+       "text": "A feeling of contentment or self-satisfaction, especially when coupled with an unawareness of danger, trouble, or controversy.",
+       "short": "complacency"
+      },
+      {
+       "type": "word",
+       "label": "redress",
+       "pos": "noun",
+       "text": "Satisfaction for wrong or injury; reparation.",
+       "short": "redress"
+      },
+      {
+       "type": "word",
+       "label": "commiseration",
+       "pos": "noun",
+       "text": "The feeling or expression of pity or sorrow.",
+       "short": "commiseration"
+      },
+      {
+       "type": "word",
+       "label": "audacious",
+       "pos": "adjective",
+       "text": "Unrestrained by convention or propriety; brazen or insolent",
+       "short": "audacious"
+      },
+      {
+       "type": "word",
+       "label": "totalitarian",
+       "pos": "adjective",
+       "text": "Of, relating to, being, or imposing a form of government in which the political authority exercises absolute and centralized control over all aspects of life, the individual is subordinated to the state, and opposing political and cultural expression is suppressed",
+       "short": "totalitarian"
+      },
+      {
+       "type": "word",
+       "label": "insolent",
+       "pos": "adjective",
+       "text": "Audaciously rude or disrespectful; impertinent or impudent.",
+       "short": "insolent"
+      },
+      {
+       "type": "word",
+       "label": "depravity",
+       "pos": "noun",
+       "text": "Moral corruption or degradation.",
+       "short": "depravity"
+      }
+     ],
+     "folder": "Words"
+    }
+   ],
+   "ftitle": "The Writer's Desk",
+   "week": 2,
+   "lesson": 3
+  },
+  {
+   "page": "w2-lesson4-is-silence-a-lie.html",
+   "title": "Is Silence a Lie?",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A muddy village lane with timber houses and a meeting-house",
+       "credit": "AI-generated image",
+       "alt": "A muddy village lane with timber houses and a meeting-house",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "The Road to Salem",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The farmhouse"
+      },
+      {
+       "type": "sign",
+       "label": "The ordinary"
+      },
+      {
+       "type": "sign",
+       "label": "The meeting-house"
+      },
+      {
+       "type": "sign",
+       "label": "The prison door"
+      },
+      {
+       "type": "passage",
+       "place": "The farmhouse",
+       "paras": [
+        "He accompanied her from her arrest to her arraignment, and stood by her side, a strong, brave, and resolute guardian, trying to support her under the terrible trials of her situation, and ready to comfort and aid her to the extent of his power, disregardful of all consequences to himself."
+       ],
+       "cite": "From the record: The Examination of Sarah Cloyse and Elizabeth Procter",
+       "short": "Farm"
+      },
+      {
+       "type": "passage",
+       "place": "The ordinary",
+       "paras": [
+        "\"Salem, April 11, 1692.—At a Council held at Salem, and present Thomas Danforth, Esq., deputy-governor; James Russell, John Hathorne, Isaac Addington, Major Samuel Appleton, Captain Samuel Sewall, Jonathan Corwin, Esquires.\"",
+        "Mr. Parris, \"being desired and appointed to write the examination, did take the same, and also read it before the council in public.\"",
+        "The marshal (Herrick) brought in Sarah Cloyse and Elizabeth Procter, and delivered them \"before the honorable council:\" and the examination was begun."
+       ],
+       "cite": "From the record: The Examination of Sarah Cloyse and Elizabeth Procter",
+       "short": "Ordinary"
+      },
+      {
+       "type": "passage",
+       "place": "The meeting-house",
+       "paras": [
+        "What do you say, Goody Procter, to these things?—I take God in heaven to be my witness, that I know nothing of it, no more than the child unborn."
+       ],
+       "cite": "From the record: The Examination of Sarah Cloyse and Elizabeth Procter",
+       "short": "Meeting"
+      },
+      {
+       "type": "passage",
+       "place": "The prison door",
+       "paras": [
+        "\"(Then Sarah Cloyse asked for water, and sat down, as one seized with a dying, fainting fit; and several of the afflicted fell into fits, and some of them cried out, 'Oh! her spirit has gone to prison to her sister Nurse.')\""
+       ],
+       "cite": "From the record: The Examination of Sarah Cloyse and Elizabeth Procter",
+       "short": "Prison"
+      }
+     ],
+     "folder": "Road"
+    }
+   ],
+   "ftitle": "Is Silence a Lie?",
+   "week": 2,
+   "lesson": 4
+  },
+  {
+   "page": "w3-lesson1-before-the-magistrates.html",
+   "title": "Before the Magistrates",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A plain timber-frame meeting-house in Salem Village, Massachusetts, in late winter",
+       "credit": "AI-generated image",
+       "alt": "A plain timber-frame meeting-house in Salem Village, Massachusetts, in late winter",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "The Record",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "Two Examinations",
+       "caption": "Salem Village, 1692",
+       "credit": "AI-generated image",
+       "alt": "A sheet of handwritten court minutes on an oak table, with a quill and an inkwell",
+       "short": "Cover - Two"
+      }
+     ],
+     "folder": "Record"
+    },
+    {
+     "name": "The Weight of a Word",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "fig_ann",
+       "label": "Ann Putnam",
+       "credit": "AI-generated illustrations in the style of an old engraving. They are not portraits of the real people.",
+       "alt": "An engraving of a girl in a plain dress and cap",
+       "short": "Ann Putnam"
+      },
+      {
+       "type": "picture",
+       "img": "fig_nurse",
+       "label": "Rebecca Nurse",
+       "credit": "AI-generated illustrations in the style of an old engraving. They are not portraits of the real people.",
+       "alt": "An engraving of an older woman in a plain gown, apron and cap",
+       "short": "Rebecca"
+      },
+      {
+       "type": "picture",
+       "img": "fig_kenney",
+       "label": "Henry Kenney",
+       "credit": "AI-generated illustrations in the style of an old engraving. They are not portraits of the real people.",
+       "alt": "An engraving of a farmer in a plain coat holding his hat",
+       "short": "Henry Kenney"
+      },
+      {
+       "type": "picture",
+       "img": "fig_paper",
+       "label": "Edward Putnam, his statement",
+       "credit": "AI-generated illustrations in the style of an old engraving. They are not portraits of the real people.",
+       "alt": "An engraving of a written statement with a quill",
+       "short": "Edward"
+      }
+     ],
+     "folder": "Weight"
+    }
+   ],
+   "ftitle": "Before the",
+   "week": 3,
+   "lesson": 1
+  },
+  {
+   "page": "w3-lesson2-naming-names.html",
+   "title": "Naming Names",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "An empty House committee hearing room in 1956",
+       "credit": "AI-generated image",
+       "alt": "An empty House committee hearing room in 1956",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "The Record",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "Testimony Before the House Committee",
+       "caption": "Arthur Miller, 1956",
+       "credit": "AI-generated image",
+       "alt": "A bound printed hearing volume on a desk",
+       "short": "Cover - Testimony"
+      }
+     ],
+     "folder": "Record"
+    }
+   ],
+   "ftitle": "Naming Names",
+   "week": 3,
+   "lesson": 2
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A plain writing table with an inkwell, a quill, a candle and papers",
+       "credit": "AI-generated image",
+       "alt": "A plain writing table with an inkwell, a quill, a candle and papers",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Ten Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "unaccountable",
+       "pos": "adjective",
+       "text": "Impossible to account for; inexplicable.",
+       "short": "unaccountable"
+      },
+      {
+       "type": "word",
+       "label": "deportment",
+       "pos": "noun",
+       "text": "A manner of personal conduct; behavior.",
+       "short": "deportment"
+      },
+      {
+       "type": "word",
+       "label": "countenance",
+       "pos": "noun",
+       "text": "Appearance, especially the expression of the face",
+       "short": "countenance"
+      },
+      {
+       "type": "word",
+       "label": "credible",
+       "pos": "adjective",
+       "text": "Capable of being believed; believable or plausible",
+       "short": "credible"
+      },
+      {
+       "type": "word",
+       "label": "scruples",
+       "pos": "noun",
+       "text": "An uneasy feeling arising from conscience or principle that tends to hinder action",
+       "short": "scruples"
+      },
+      {
+       "type": "word",
+       "label": "admonition",
+       "pos": "noun",
+       "text": "Cautionary advice or warning",
+       "short": "admonition"
+      },
+      {
+       "type": "word",
+       "label": "apparition",
+       "pos": "noun",
+       "text": "A ghostly figure; a specter.",
+       "short": "apparition"
+      },
+      {
+       "type": "word",
+       "label": "contempt",
+       "pos": "noun",
+       "text": "Open disrespect or willful disobedience of the authority of a court of law or legislative body.",
+       "short": "contempt"
+      },
+      {
+       "type": "word",
+       "label": "ambiguous",
+       "pos": "adjective",
+       "text": "Open to more than one interpretation",
+       "short": "ambiguous"
+      },
+      {
+       "type": "word",
+       "label": "laudable",
+       "pos": "adjective",
+       "text": "Deserving commendation; praiseworthy.",
+       "short": "laudable"
+      }
+     ],
+     "folder": "Words"
+    }
+   ],
+   "ftitle": "The Writer's Desk",
+   "week": 3,
+   "lesson": 3
+  },
+  {
+   "page": "w3-lesson4-whose-word-counts.html",
+   "title": "Whose Word Counts?",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A meeting-house at the edge of a winter field",
+       "credit": "AI-generated image",
+       "alt": "A meeting-house at the edge of a winter field",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "The Meeting-House Court",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The magistrates’ table"
+      },
+      {
+       "type": "sign",
+       "label": "The bar"
+      },
+      {
+       "type": "sign",
+       "label": "The afflicted"
+      },
+      {
+       "type": "sign",
+       "label": "The door"
+      },
+      {
+       "type": "passage",
+       "place": "The magistrates’ table",
+       "paras": [
+        "Hathorne, the magistrate, began the proceedings by addressing one of the afflicted: \"What do you say? Have you seen this woman hurt you?\" The answer was, \"Yes, she beat me this morning.\" Hathorne, addressing another of the afflicted, said, \"Abigail, have you been hurt by this woman?\" Abigail answered, \"Yes.\""
+       ],
+       "cite": "From the record: The Examination of Rebecca Nurse",
+       "short": "Table"
+      },
+      {
+       "type": "passage",
+       "place": "The afflicted",
+       "paras": [
+        "\"(As soon as she was coming towards the bar, the afflicted fell into fits.)",
+        "\"Note that not one of the sufferers was afflicted during her examination, after once she began to confess, though they were tormented before.\""
+       ],
+       "cite": "From the record: The Examination of Mary Warren",
+       "short": "Afflicted"
+      },
+      {
+       "type": "passage",
+       "place": "The door",
+       "paras": [
+        "\"Upon hearing the aforesaid, and seeing what we then did see, together with the charges of the persons then present, we committed Rebecca Nurse, the wife of Francis Nurse of Salem Village, unto Her Majesty's jail in Salem, as per mittimus then given out, in order to further examination.\""
+       ],
+       "cite": "From the record: The Examination of Rebecca Nurse",
+       "short": "Door"
+      }
+     ],
+     "folder": "Court"
+    }
+   ],
+   "ftitle": "Whose Word Counts?",
+   "week": 3,
+   "lesson": 4
+  },
+  {
+   "page": "w4-lesson1-from-salem-prison.html",
+   "title": "From Salem Prison",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The empty inside of a small plain wooden room, with a barred window, a bench and a table with a paper, quill and inkpot.",
+       "credit": "AI-generated image",
+       "alt": "The empty inside of a small plain wooden room, with a barred window, a bench and a table with a paper, quill and inkpot.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "The Record",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "Letter from Salem Prison",
+       "caption": "John Procter, 1692",
+       "credit": "AI-generated image",
+       "alt": "A folded letter sealed with a plain wax seal on a worn wooden table.",
+       "short": "Cover - Letter from"
+      }
+     ],
+     "folder": "Record"
+    },
+    {
+     "name": "What the Letter Asks",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Addressed to"
+      },
+      {
+       "type": "sign",
+       "label": "Asks for"
+      },
+      {
+       "type": "sign",
+       "label": "Accuses"
+      },
+      {
+       "type": "sign",
+       "label": "Signed"
+      },
+      {
+       "type": "moment",
+       "text": "Mr. Mather, Mr. Allen, Mr. Moody, Mr. Willard, and Mr. Bailey",
+       "cite": "(Procter, Letter from Salem Prison)",
+       "short": "Mr Mather Mr"
+      },
+      {
+       "type": "moment",
+       "text": "which we know to be Lies",
+       "cite": "(Procter, Letter from Salem Prison)",
+       "short": "which we"
+      },
+      {
+       "type": "moment",
+       "text": "John Procter, &c.",
+       "cite": "(Procter, Letter from Salem Prison)",
+       "short": "John Procter"
+      }
+     ],
+     "folder": "Letter"
+    }
+   ],
+   "ftitle": "From Salem Prison",
+   "week": 4,
+   "lesson": 1
+  },
+  {
+   "page": "w4-lesson2-what-was-owed.html",
+   "title": "What Was Owed",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A plain grey wooden meeting-house beside a dirt road, with a split-rail fence and fields.",
+       "credit": "AI-generated image",
+       "alt": "A plain grey wooden meeting-house beside a dirt road, with a split-rail fence and fields.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "The Record",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "Two Papers after 1692",
+       "caption": "Anne Putnam, 1706, and twelve jurors",
+       "credit": "AI-generated image",
+       "alt": "An old record book lying open on a wooden table in a meeting-house.",
+       "short": "Cover - Two Papers"
+      }
+     ],
+     "folder": "Record"
+    },
+    {
+     "name": "Who Says Sorry, and for What",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "putnam",
+       "label": "Anne Putnam",
+       "caption": "A confession, 1706",
+       "credit": "AI-generated illustrations in the style of an old engraving. They are not portraits of the real people.",
+       "short": "Anne Putnam",
+       "alt": "Engraving-style figure of a young woman in a plain dress and cap, standing with her hands clasped."
+      },
+      {
+       "type": "picture",
+       "img": "jurors",
+       "label": "The Jurors",
+       "caption": "A declaration, signed by twelve",
+       "credit": "AI-generated illustrations in the style of an old engraving. They are not portraits of the real people.",
+       "short": "The Jurors",
+       "alt": "Engraving-style group of four men in plain coats and hats, standing side by side."
+      }
+     ],
+     "folder": "Who Says"
+    },
+    {
+     "name": "Two Papers",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "What she admits"
+      },
+      {
+       "type": "sign",
+       "label": "What she says caused it"
+      },
+      {
+       "type": "sign",
+       "label": "What they admit"
+      },
+      {
+       "type": "sign",
+       "label": "What they say caused it"
+      },
+      {
+       "type": "moment",
+       "text": "I was a chief instrument of accusing of Goodwife Nurse and her two sisters",
+       "cite": "(Putnam, Confession)",
+       "short": "I was a"
+      },
+      {
+       "type": "moment",
+       "text": "our deep sense of, and sorrow for our Errors, in acting on such Evidence",
+       "cite": "(Jury-men's Acknowledgement)",
+       "short": "our deep"
+      },
+      {
+       "type": "moment",
+       "text": "under the power of a strong and general Delusion",
+       "cite": "(Jury-men's Acknowledgement)",
+       "short": "under the"
+      }
+     ],
+     "folder": "Papers"
+    }
+   ],
+   "ftitle": "What Was Owed",
+   "week": 4,
+   "lesson": 2
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A plain wooden writing desk by a small window with a quill, ink pot, loose sheets and a candle.",
+       "credit": "AI-generated image",
+       "alt": "A plain wooden writing desk by a small window with a quill, ink pot, loose sheets and a candle.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Ten Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "respite",
+       "pos": "noun",
+       "text": "Temporary suspension of the execution of a sentence.",
+       "short": "respite"
+      },
+      {
+       "type": "word",
+       "label": "implore",
+       "pos": "verb",
+       "text": "To beg for urgently",
+       "short": "implore"
+      },
+      {
+       "type": "word",
+       "label": "impute",
+       "pos": "verb",
+       "text": "To relate (something, usually something bad) to a particular cause or source; place the fault or responsibility for",
+       "short": "impute"
+      },
+      {
+       "type": "word",
+       "label": "delusion",
+       "pos": "noun",
+       "text": "The act or process of deluding.",
+       "short": "delusion"
+      },
+      {
+       "type": "word",
+       "label": "wile",
+       "pos": "noun",
+       "text": "A stratagem or trick intended to deceive or ensnare.",
+       "short": "wile"
+      },
+      {
+       "type": "word",
+       "label": "tribunal",
+       "pos": "noun",
+       "text": "The bench where a judge or other presiding judicial officer sits in court.",
+       "short": "tribunal"
+      },
+      {
+       "type": "word",
+       "label": "petition",
+       "pos": "noun",
+       "text": "A formal written document requesting a right or benefit from a person or group in authority.",
+       "short": "petition"
+      },
+      {
+       "type": "word",
+       "label": "providence",
+       "pos": "noun",
+       "text": "The care, guardianship, and control exercised by a deity; divine direction",
+       "short": "providence"
+      },
+      {
+       "type": "word",
+       "label": "instrumental",
+       "pos": "adjective",
+       "text": "Serving as a means or agency; implemental.",
+       "short": "instrumental"
+      },
+      {
+       "type": "word",
+       "label": "judicious",
+       "pos": "adjective",
+       "text": "Having or exhibiting sound judgment; prudent.",
+       "short": "judicious"
+      }
+     ],
+     "folder": "Words"
+    }
+   ],
+   "ftitle": "The Writer's Desk",
+   "week": 4,
+   "lesson": 3
+  },
+  {
+   "page": "w4-lesson4-what-is-a-name-worth.html",
+   "title": "What Is a Name Worth?",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A grassy, rocky hillside with a cart track, bare trees and grey sky, and a few small houses far away.",
+       "credit": "AI-generated image",
+       "alt": "A grassy, rocky hillside with a cart track, bare trees and grey sky, and a few small houses far away.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Salem, After",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The prison"
+      },
+      {
+       "type": "sign",
+       "label": "The hill"
+      },
+      {
+       "type": "sign",
+       "label": "The Procters’ house"
+      },
+      {
+       "type": "sign",
+       "label": "The meeting-house"
+      },
+      {
+       "type": "passage",
+       "place": "The prison",
+       "paras": [
+        "Salem-Prison, July 23, 1692.",
+        "Mr. Mather, Mr. Allen, Mr. Moody, Mr. Willard, and Mr. Bailey.",
+        "Reverend Gentlemen."
+       ],
+       "cite": "From the record: Letter from Salem Prison",
+       "short": "Prison"
+      },
+      {
+       "type": "passage",
+       "place": "The meeting-house",
+       "paras": [
+        "\"The Confession of Anne Putnam, when she was received to Communion, 1706."
+       ],
+       "cite": "From the record: The Confession of Anne Putnam",
+       "short": "Meeting"
+      },
+      {
+       "type": "passage",
+       "place": "The meeting-house",
+       "paras": [
+        "\"This confession was read before the congregation, together with her relation, Aug. 25, 1706; and she acknowledged it."
+       ],
+       "cite": "From the record: The Confession of Anne Putnam",
+       "short": "Meeting"
+      }
+     ],
+     "folder": "After"
+    }
+   ],
+   "ftitle": "What Is a Name",
+   "week": 4,
+   "lesson": 4
+  },
+  {
+   "page": "project-lesson1-weigh-two-consciences.html",
+   "title": "Weigh Two Consciences",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "an empty candlelit seventeenth-century meeting house with plain wooden pews and a judges' table holding a quill and an unsigned paper, no people",
+       "credit": "AI-generated image",
+       "alt": "an empty candlelit seventeenth-century meeting house with plain wooden pews and a judges' table holding a quill and an unsigned paper, no people",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    }
+   ],
+   "ftitle": "Weigh Two",
+   "heading": "Weigh Two Consciences",
+   "folder": "Project/Lesson 1 - Weigh Two Consciences",
+   "lesson": 1
+  },
+  {
+   "page": "project-lesson2-write-and-speak.html",
+   "title": "Write and Speak",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "an empty candlelit seventeenth-century meeting house with plain wooden pews and a judges' table holding a quill and an unsigned paper, no people",
+       "credit": "AI-generated image",
+       "alt": "an empty candlelit seventeenth-century meeting house with plain wooden pews and a judges' table holding a quill and an unsigned paper, no people",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    }
+   ],
+   "ftitle": "Write and Speak",
+   "heading": "Write and Speak",
+   "folder": "Project/Lesson 2 - Write and Speak",
+   "lesson": 2
+  }
+ ],
+ "note": "Header pictures, record covers and drawn figures (AI-generated, credited on each card), the sign of each sorting bin, record passages word for word with their citation, the four walks' places, and the Word Study words with their dictionary definitions. Nothing from the play."
+}
