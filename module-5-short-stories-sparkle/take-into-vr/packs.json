@@ -1,0 +1,2780 @@
+{
+ "module": "Short Stories",
+ "look": {
+  "accent": "#8A5A0B",
+  "paper": "#FBFAF7",
+  "ink": "#1F2A33",
+  "muted": "#4A5560"
+ },
+ "lessons": [
+  {
+   "page": "w1-lesson1-seven-doors.html",
+   "title": "Seven Doors",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "a small English parlour of about 1900 at night, blinds drawn, a fire in the grate, a chessboard on a table",
+       "credit": "AI-generated image",
+       "alt": "a small English parlour of about 1900 at night, blinds drawn, a fire in the grate, a chessboard on a table",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    }
+   ],
+   "ftitle": "Seven Doors",
+   "week": 1,
+   "lesson": 1
+  },
+  {
+   "page": "w1-lesson2-where-the-writer-stands.html",
+   "title": "Where the Writer Stands",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "a plain Paris clerk’s flat of the 1880s, worn chairs, faded curtains, a soup tureen on a round table",
+       "credit": "AI-generated image",
+       "alt": "a plain Paris clerk’s flat of the 1880s, worn chairs, faded curtains, a soup tureen on a round table",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    }
+   ],
+   "ftitle": "Where the Writer",
+   "week": 1,
+   "lesson": 2
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "a shabby furnished flat in New York in the early 1900s, a worn little couch, a few coins counted out on a small table",
+       "credit": "AI-generated image",
+       "alt": "a shabby furnished flat in New York in the early 1900s, a worn little couch, a few coins counted out on a small table",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Ten Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "placidly",
+       "pos": "adverb",
+       "text": "In a manner undisturbed by tumult or disorder; calm or quiet",
+       "short": "placidly"
+      },
+      {
+       "type": "word",
+       "label": "florid",
+       "pos": "adjective",
+       "text": "Very ornate; flowery",
+       "short": "florid"
+      },
+      {
+       "type": "word",
+       "label": "exuberant",
+       "pos": "adjective",
+       "text": "Unrestrained or lavish, as in decoration; extravagant",
+       "short": "exuberant"
+      },
+      {
+       "type": "word",
+       "label": "genial",
+       "pos": "adjective",
+       "text": "Having a pleasant or friendly disposition or manner",
+       "short": "genial"
+      },
+      {
+       "type": "word",
+       "label": "doleful",
+       "pos": "adjective",
+       "text": "Filled with or expressing grief; mournful.",
+       "short": "doleful"
+      },
+      {
+       "type": "word",
+       "label": "valor",
+       "pos": "noun",
+       "text": "Courage and boldness, as in battle; bravery.",
+       "short": "valor"
+      },
+      {
+       "type": "word",
+       "label": "retribution",
+       "pos": "noun",
+       "text": "Punishment administered in return for a wrong committed.",
+       "short": "retribution"
+      },
+      {
+       "type": "word",
+       "label": "sentinel",
+       "pos": "noun",
+       "text": "One that keeps guard; a sentry.",
+       "short": "sentinel"
+      },
+      {
+       "type": "word",
+       "label": "dowry",
+       "pos": "noun",
+       "text": "Money or property brought by a bride to her husband at marriage.",
+       "short": "dowry"
+      },
+      {
+       "type": "word",
+       "label": "parsimony",
+       "pos": "noun",
+       "text": "Unusual or excessive frugality; extreme economy or stinginess.",
+       "short": "parsimony"
+      }
+     ],
+     "folder": "Words"
+    }
+   ],
+   "ftitle": "The Writer's Desk",
+   "week": 1,
+   "lesson": 3
+  },
+  {
+   "page": "w1-lesson4-the-story-house.html",
+   "title": "The Story House",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "the dark-beamed hall of an English house of about 1900, seven closed panelled doors, lamplight under each, an empty chair at the end",
+       "credit": "AI-generated image",
+       "alt": "the dark-beamed hall of an English house of about 1900, seven closed panelled doors, lamplight under each, an empty chair at the end",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "The Story House",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Monkey’s Paw"
+      },
+      {
+       "type": "sign",
+       "label": "The Cask of Amontillado"
+      },
+      {
+       "type": "sign",
+       "label": "An Occurrence at Owl Creek Bridge"
+      },
+      {
+       "type": "sign",
+       "label": "The Gift of the Magi"
+      },
+      {
+       "type": "sign",
+       "label": "The Lady, or the Tiger?"
+      },
+      {
+       "type": "sign",
+       "label": "The Necklace"
+      },
+      {
+       "type": "sign",
+       "label": "The Machine Stops"
+      },
+      {
+       "type": "passage",
+       "place": "The Monkey’s Paw",
+       "paras": [
+        "Without, the night was cold and wet, but in the small parlour of Laburnam Villa the blinds were drawn and the fire burned brightly. Father and son were at chess, the former, who possessed ideas about the game involving radical changes, putting his king into such sharp and unnecessary perils that it even provoked comment from the white-haired old lady knitting placidly by the fire."
+       ],
+       "cite": "From the record: The opening of \"The Monkey's Paw\"",
+       "short": "Paw"
+      },
+      {
+       "type": "passage",
+       "place": "The Cask of Amontillado",
+       "paras": [
+        "The thousand injuries of Fortunato I had borne as I best could; but when he ventured upon insult, I vowed revenge. You, who so well know the nature of my soul, will not suppose, however, that I gave utterance to a threat. <i>At length</i> I would be avenged; this was a point definitively settled—but the very definitiveness with which it was resolved, precluded the idea of risk. I must not only punish, but punish with impunity. A wrong is unredressed when retribution overtakes its redresser. It is equally unredressed when the avenger fails to make himself felt as such to him who has done the wrong."
+       ],
+       "cite": "From the record: The opening of \"The Cask of Amontillado\"",
+       "short": "Cask"
+      },
+      {
+       "type": "passage",
+       "place": "An Occurrence at Owl Creek Bridge",
+       "paras": [
+        "A man stood upon a railroad bridge in northern Alabama, looking down into the swift water twenty feet below. The man's hands were behind his back, the wrists bound with a cord. A rope closely encircled his neck. It was attached to a stout cross-timber above his head and the slack fell to the level of his knees. Some loose boards laid upon the sleepers supporting the metals of the railway supplied a footing for him and his executioners—two private soldiers of the Federal army, directed by a sergeant who in civil life may have been a deputy sheriff. At a short remove upon the same temporary platform was an officer in the uniform of his rank, armed. He was a captain."
+       ],
+       "cite": "From the record: The opening of \"An Occurrence at Owl Creek Bridge\"",
+       "short": "Owl"
+      },
+      {
+       "type": "passage",
+       "place": "The Gift of the Magi",
+       "paras": [
+        "ONE dollar and eighty-seven cents. That was all. And sixty cents of it was in pennies. Pennies saved one and two at a time by bulldozing the grocer and the vegetable man and the butcher until one’s cheeks burned with the silent imputation of parsimony that such close dealing implied. Three times Della counted it. One dollar and eighty-seven cents. And the next day would be Christmas."
+       ],
+       "cite": "From the record: The opening of \"The Gift of the Magi\"",
+       "short": "Magi"
+      },
+      {
+       "type": "passage",
+       "place": "The Necklace",
+       "paras": [
+        "SHE was one of those pretty and charming girls who are sometimes, as if by a mistake of destiny, born in a family of clerks. She had no dowry, no expectations, no means of being known, understood, loved, wedded, by any rich and distinguished man; and she let herself be married to a little clerk at the Ministry of Public Instruction."
+       ],
+       "cite": "From the record: The opening of \"The Necklace\"",
+       "short": "Necklace"
+      },
+      {
+       "type": "passage",
+       "place": "The Machine Stops",
+       "paras": [
+        "Imagine, if you can, a small room, hexagonal in shape, like the cell of a bee. It is lighted neither by window nor by lamp, yet it is filled with a soft radiance. There are no apertures for ventilation, yet the air is fresh. There are no musical instruments, and yet, at the moment that my meditation opens, this room is throbbing with melodious sounds. An armchair is in the centre, by its side a reading-desk – that is all the furniture. And in the armchair there sits a swaddled lump of flesh – a woman, about five feet high, with a face as white as a fungus. It is to her that the little room belongs."
+       ],
+       "cite": "From the record: The opening of \"The Machine Stops\"",
+       "short": "Machine"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ],
+   "ftitle": "The Story House",
+   "week": 1,
+   "lesson": 4
+  },
+  {
+   "page": "w2-lesson1-three-wishes.html",
+   "title": "Three Wishes",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "a small English parlour at night, a fire burning, blinds drawn, rain on the window",
+       "credit": "AI-generated image",
+       "alt": "a small English parlour at night, a fire burning, blinds drawn, rain on the window",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Sort the Details",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A danger from outside"
+      },
+      {
+       "type": "sign",
+       "label": "A warning from someone who knows"
+      },
+      {
+       "type": "sign",
+       "label": "A habit to watch in a character"
+      },
+      {
+       "type": "sign",
+       "label": "Only the scene: no hint"
+      },
+      {
+       "type": "moment",
+       "text": "the night was cold and wet",
+       "cite": "(Jacobs)",
+       "short": "the night"
+      },
+      {
+       "type": "moment",
+       "text": "heavy footsteps came toward the door",
+       "cite": "(Jacobs)",
+       "short": "heavy"
+      },
+      {
+       "type": "moment",
+       "text": "wish for something sensible",
+       "cite": "(Jacobs)",
+       "short": "wish for"
+      },
+      {
+       "type": "moment",
+       "text": "I warn you of the consequences",
+       "cite": "(Jacobs)",
+       "short": "I warn you"
+      },
+      {
+       "type": "moment",
+       "text": "I threw it on the fire",
+       "cite": "(Jacobs)",
+       "short": "I threw it"
+      },
+      {
+       "type": "moment",
+       "text": "putting his king into such sharp and unnecessary perils",
+       "cite": "(Jacobs)",
+       "short": "putting his"
+      },
+      {
+       "type": "moment",
+       "text": "having seen a fatal mistake after it was too late",
+       "cite": "(Jacobs)",
+       "short": "having seen"
+      },
+      {
+       "type": "moment",
+       "text": "the white-haired old lady knitting placidly by the fire",
+       "cite": "(Jacobs)",
+       "short": "the"
+      },
+      {
+       "type": "moment",
+       "text": "stood a small copper kettle on the fire",
+       "cite": "(Jacobs)",
+       "short": "stood a"
+      }
+     ],
+     "folder": "Sort the"
+    }
+   ],
+   "ftitle": "Three Wishes",
+   "week": 2,
+   "lesson": 1
+  },
+  {
+   "page": "w2-lesson2-the-third-wish.html",
+   "title": "The Third Wish",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "a quiet English street at night, a single street lamp, a closed front door and a gate",
+       "credit": "AI-generated image",
+       "alt": "a quiet English street at night, a single street lamp, a closed front door and a gate",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "What Followed Each Wish",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "After the first wish"
+      },
+      {
+       "type": "sign",
+       "label": "After the second wish"
+      },
+      {
+       "type": "sign",
+       "label": "After the third wish"
+      },
+      {
+       "type": "moment",
+       "text": "they wish to present you with a certain sum as compensation",
+       "cite": "(Jacobs)",
+       "short": "they wish to"
+      },
+      {
+       "type": "moment",
+       "text": "Maw and Meggins disclaim all responsibility",
+       "cite": "(Jacobs)",
+       "short": "Maw and"
+      },
+      {
+       "type": "moment",
+       "text": "A perfect fusillade of knocks reverberated through the house",
+       "cite": "(Jacobs)",
+       "short": "A perfect"
+      },
+      {
+       "type": "moment",
+       "text": "There was another knock, and another.",
+       "cite": "(Jacobs)",
+       "short": "There was"
+      },
+      {
+       "type": "moment",
+       "text": "The knocking ceased suddenly",
+       "cite": "(Jacobs)",
+       "short": "The knocking"
+      },
+      {
+       "type": "moment",
+       "text": "shone on a quiet and deserted road",
+       "cite": "(Jacobs)",
+       "short": "shone on a"
+      }
+     ],
+     "folder": "What Followed"
+    }
+   ],
+   "ftitle": "The Third Wish",
+   "week": 2,
+   "lesson": 2
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A plain wooden desk by a window at night, with a lamp, a sheet of paper and a pen",
+       "credit": "AI-generated image",
+       "alt": "A plain wooden desk by a window at night, with a lamp, a sheet of paper and a pen",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Ten Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "credulity",
+       "pos": "noun",
+       "text": "A disposition to believe too readily.",
+       "short": "credulity"
+      },
+      {
+       "type": "word",
+       "label": "doughty",
+       "pos": "adjective",
+       "text": "Marked by stouthearted courage; brave.",
+       "short": "doughty"
+      },
+      {
+       "type": "word",
+       "label": "furtively",
+       "pos": "adverb",
+       "text": "In a furtive way: characterized by, acting with, or suggesting stealth or a desire to avoid discovery.",
+       "short": "furtively"
+      },
+      {
+       "type": "word",
+       "label": "prosaic",
+       "pos": "adjective",
+       "text": "Matter-of-fact; straightforward.",
+       "short": "prosaic"
+      },
+      {
+       "type": "word",
+       "label": "avaricious",
+       "pos": "adjective",
+       "text": "Immoderately desirous of wealth or gain; greedy.",
+       "short": "avaricious"
+      },
+      {
+       "type": "word",
+       "label": "sinister",
+       "pos": "adjective",
+       "text": "Suggesting or threatening harm or evil.",
+       "short": "sinister"
+      },
+      {
+       "type": "word",
+       "label": "apathy",
+       "pos": "noun",
+       "text": "Lack of emotion or feeling; impassiveness.",
+       "short": "apathy"
+      },
+      {
+       "type": "word",
+       "label": "aghast",
+       "pos": "adjective",
+       "text": "Struck by shock, terror, or amazement.",
+       "short": "aghast"
+      },
+      {
+       "type": "word",
+       "label": "fusillade",
+       "pos": "noun",
+       "text": "A rapid outburst or barrage.",
+       "short": "fusillade"
+      },
+      {
+       "type": "word",
+       "label": "reverberate",
+       "pos": "verb",
+       "text": "To resound in a succession of echoes; reecho.",
+       "short": "reverberate"
+      }
+     ],
+     "folder": "Words"
+    }
+   ],
+   "ftitle": "The Writer's Desk",
+   "week": 2,
+   "lesson": 3
+  },
+  {
+   "page": "w2-lesson4-laburnam-villa.html",
+   "title": "Laburnam Villa",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "a small parlour in an English house at night, a fire in the grate, a window with rain on it, a closed door",
+       "credit": "AI-generated image",
+       "alt": "a small parlour in an English house at night, a fire in the grate, a window with rain on it, a closed door",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Laburnam Villa",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The hearth"
+      },
+      {
+       "type": "sign",
+       "label": "The table"
+      },
+      {
+       "type": "sign",
+       "label": "The window"
+      },
+      {
+       "type": "sign",
+       "label": "The stairs"
+      },
+      {
+       "type": "sign",
+       "label": "The front door"
+      },
+      {
+       "type": "sign",
+       "label": "The gate"
+      },
+      {
+       "type": "passage",
+       "place": "The hearth",
+       "paras": [
+        "He took the paw, and dangling it between his forefinger and thumb, suddenly threw it upon the fire. White, with a slight cry, stooped down and snatched it off.",
+        "\"Better let it burn,\" said the soldier, solemnly."
+       ],
+       "cite": "From the record: The Monkey's Paw, Parts I and II",
+       "short": "Hearth"
+      },
+      {
+       "type": "passage",
+       "place": "The table",
+       "paras": [
+        "Mr. White took the paw from his pocket and eyed it dubiously. \"I don't know what to wish for, and that's a fact,\" he said, slowly. \"It seems to me I've got all I want.\"",
+        "\"If you only cleared the house, you'd be quite happy, wouldn't you?\" said Herbert, with his hand on his shoulder. \"Well, wish for two hundred pounds, then; that'll just do it.\"",
+        "His father, smiling shamefacedly at his own credulity, held up the talisman, as his son, with a solemn face, somewhat marred by a wink at his mother, sat down at the piano and struck a few impressive chords.",
+        "\"I wish for two hundred pounds,\" said the old man distinctly."
+       ],
+       "cite": "From the record: The Monkey's Paw, Parts I and II",
+       "short": "Table"
+      },
+      {
+       "type": "passage",
+       "place": "The window",
+       "paras": [
+        "His wife made no reply. She was watching the mysterious movements of a man outside, who, peering in an undecided fashion at the house, appeared to be trying to make up his mind to enter. In mental connection with the two hundred pounds, she noticed that the stranger was well dressed, and wore a silk hat of glossy newness. Three times he paused at the gate, and then walked on again. The fourth time he stood with his hand upon it, and then with sudden resolution flung it open and walked up the path. Mrs. White at the same moment placed her hands behind her, and hurriedly unfastening the strings of her apron, put that useful article of apparel beneath the cushion of her chair."
+       ],
+       "cite": "From the record: The Monkey's Paw, Parts I and II",
+       "short": "Window"
+      },
+      {
+       "type": "passage",
+       "place": "The stairs",
+       "paras": [
+        "Neither spoke, but lay silently listening to the ticking of the clock. A stair creaked, and a squeaky mouse scurried noisily through the wall. The darkness was oppressive, and after lying for some time screwing up his courage, he took the box of matches, and striking one, went downstairs for a candle. At the foot of the stairs the match went out, and he paused to strike another; and at the same moment a knock, so quiet and stealthy as to be scarcely audible, sounded on the front door."
+       ],
+       "cite": "From the record: The Monkey's Paw, Part III",
+       "short": "Stairs"
+      },
+      {
+       "type": "passage",
+       "place": "The stairs",
+       "paras": [
+        "The matches fell from his hand and spilled in the passage. He stood motionless, his breath suspended until the knock was repeated. Then he turned and fled swiftly back to his room, and closed the door behind him. A third knock sounded through the house."
+       ],
+       "cite": "From the record: The Monkey's Paw, Part III",
+       "short": "Stairs"
+      },
+      {
+       "type": "passage",
+       "place": "The front door",
+       "paras": [
+        "He heard the chain rattle back and the bottom bolt drawn slowly and stiffly from the socket.",
+        "The knocking ceased suddenly, although the echoes of it were still in the house. He heard the chair drawn back, and the door opened. A cold wind rushed up the staircase, and a long loud wail of disappointment and misery from his wife gave him courage to run down to her side, and then to the gate beyond. The street lamp flickering opposite shone on a quiet and deserted road."
+       ],
+       "cite": "From the record: The Monkey's Paw, Part III",
+       "short": "Door"
+      },
+      {
+       "type": "passage",
+       "place": "The gate",
+       "paras": [
+        "\"There he is,\" said Herbert White, as the gate banged to loudly and heavy footsteps came toward the door.",
+        "The old man rose with hospitable haste, and opening the door, was heard condoling with the new arrival. The new arrival also condoled with himself, so that Mrs. White said, \"Tut, tut!\" and coughed gently as her husband entered the room, followed by a tall, burly man, beady of eye and rubicund of visage."
+       ],
+       "cite": "From the record: The Monkey's Paw, Parts I and II",
+       "short": "Gate"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ],
+   "ftitle": "Laburnam Villa",
+   "week": 2,
+   "lesson": 4
+  },
+  {
+   "page": "w3-lesson1-the-kings-arena.html",
+   "title": "The King's Arena",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "the empty sand floor of a walled stone arena, galleries all round, two matching doors in the far wall",
+       "credit": "AI-generated image",
+       "alt": "the empty sand floor of a walled stone arena, galleries all round, two matching doors in the far wall",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "The Arena, Drawn",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The two doors"
+      },
+      {
+       "type": "sign",
+       "label": "Where the accused enters"
+      },
+      {
+       "type": "sign",
+       "label": "The king’s seat"
+      },
+      {
+       "type": "sign",
+       "label": "The galleries"
+      },
+      {
+       "type": "moment",
+       "text": "sat high up on his throne of royal state on one side of the arena",
+       "cite": "(Stockton)",
+       "short": "sat high up"
+      },
+      {
+       "type": "moment",
+       "text": "the accused subject stepped out into the amphitheatre",
+       "cite": "(Stockton)",
+       "short": "the accused"
+      },
+      {
+       "type": "moment",
+       "text": "two doors, exactly alike and side by side",
+       "cite": "(Stockton)",
+       "short": "two doors"
+      },
+      {
+       "type": "moment",
+       "text": "When all the people had assembled in the galleries",
+       "cite": "(Stockton)",
+       "short": "When all the"
+      },
+      {
+       "type": "moment",
+       "text": "walk directly to these doors and open one of them",
+       "cite": "(Stockton)",
+       "short": "walk"
+      },
+      {
+       "type": "moment",
+       "text": "the people shouted glad hurrahs",
+       "cite": "(Stockton)",
+       "short": "the people"
+      },
+      {
+       "type": "moment",
+       "text": "he gave a signal",
+       "cite": "(Stockton)",
+       "short": "he gave a"
+      },
+      {
+       "type": "moment",
+       "text": "a door beneath him opened",
+       "cite": "(Stockton)",
+       "short": "a door"
+      }
+     ],
+     "folder": "The Arena"
+    }
+   ],
+   "ftitle": "The King's Arena",
+   "week": 3,
+   "lesson": 1
+  },
+  {
+   "page": "w3-lesson2-which-door.html",
+   "title": "Which Door?",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "a cushioned stone parapet above an arena, two matching doors far below",
+       "credit": "AI-generated image",
+       "alt": "a cushioned stone parapet above an arena, two matching doors far below",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Which Way the Line Points",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Her love wins: the lady"
+      },
+      {
+       "type": "sign",
+       "label": "Her jealousy wins: the tiger"
+      },
+      {
+       "type": "moment",
+       "text": "started in wild horror, and covered her face with her hands",
+       "cite": "(Stockton)",
+       "short": "started in"
+      },
+      {
+       "type": "moment",
+       "text": "Her decision had been indicated in an instant, but it had been made after days and nights of anguished deliberation",
+       "cite": "(Stockton)",
+       "short": "Her decision"
+      },
+      {
+       "type": "moment",
+       "text": "And yet, that awful tiger, those shrieks, that blood!",
+       "cite": "(Stockton)",
+       "short": "And yet that"
+      },
+      {
+       "type": "moment",
+       "text": "she loved him with an ardor that had enough of barbarism in it to make it exceedingly warm and strong",
+       "cite": "(Stockton)",
+       "short": "she loved"
+      },
+      {
+       "type": "moment",
+       "text": "she hated the woman who blushed and trembled behind that silent door",
+       "cite": "(Stockton)",
+       "short": "she hated"
+      },
+      {
+       "type": "moment",
+       "text": "But how much oftener had she seen him at the other door!",
+       "cite": "(Stockton)",
+       "short": "But how much"
+      },
+      {
+       "type": "moment",
+       "text": "Would it not be better for him to die at once, and go to wait for her in the blessed regions of semi-barbaric futurity?",
+       "cite": "(Stockton)",
+       "short": "Would it not"
+      },
+      {
+       "type": "moment",
+       "text": "had she gnashed her teeth, and torn her hair",
+       "cite": "(Stockton)",
+       "short": "had she"
+      }
+     ],
+     "folder": "Which Way the"
+    }
+   ],
+   "ftitle": "Which Door?",
+   "week": 3,
+   "lesson": 2
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "a plain wooden writing desk by a small arched window, a quill and loose sheets",
+       "credit": "AI-generated image",
+       "alt": "a plain wooden writing desk by a small arched window, a quill and loose sheets",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Ten Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "barbaric",
+       "pos": "adjective",
+       "text": "Of, relating to, or characteristic of barbarians.",
+       "short": "barbaric"
+      },
+      {
+       "type": "word",
+       "label": "incorruptible",
+       "pos": "adjective",
+       "text": "Incapable of being morally corrupted.",
+       "short": "incorruptible"
+      },
+      {
+       "type": "word",
+       "label": "imperious",
+       "pos": "adjective",
+       "text": "Arrogantly domineering or overbearing.",
+       "short": "imperious"
+      },
+      {
+       "type": "word",
+       "label": "devious",
+       "pos": "adjective",
+       "text": "Deviating from the straight or direct course; roundabout.",
+       "short": "devious"
+      },
+      {
+       "type": "word",
+       "label": "moiety",
+       "pos": "noun",
+       "text": "A half.",
+       "short": "moiety"
+      },
+      {
+       "type": "word",
+       "label": "deliberation",
+       "pos": "noun",
+       "text": "Thoughtfulness in decision or action.",
+       "short": "deliberation"
+      },
+      {
+       "type": "word",
+       "label": "impartial",
+       "pos": "adjective",
+       "text": "Not partial or biased; unprejudiced.",
+       "short": "impartial"
+      },
+      {
+       "type": "word",
+       "label": "emanate",
+       "pos": "verb",
+       "text": "To come or send forth, as from a source.",
+       "short": "emanate"
+      },
+      {
+       "type": "word",
+       "label": "fervid",
+       "pos": "adjective",
+       "text": "Marked by great passion or zeal.",
+       "short": "fervid"
+      },
+      {
+       "type": "word",
+       "label": "aspire",
+       "pos": "verb",
+       "text": "To have a great ambition or ultimate goal; desire strongly.",
+       "short": "aspire"
+      }
+     ],
+     "folder": "Words"
+    }
+   ],
+   "ftitle": "The Writer's Desk",
+   "week": 3,
+   "lesson": 3
+  },
+  {
+   "page": "w3-lesson4-two-doors.html",
+   "title": "Two Doors",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "two matching closed wooden doors in a high stone wall at the end of an empty sand arena",
+       "credit": "AI-generated image",
+       "alt": "two matching closed wooden doors in a high stone wall at the end of an empty sand arena",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "The King’s Arena",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The arena wall"
+      },
+      {
+       "type": "sign",
+       "label": "The gallery"
+      },
+      {
+       "type": "sign",
+       "label": "The royal seat"
+      },
+      {
+       "type": "sign",
+       "label": "The two doors"
+      },
+      {
+       "type": "passage",
+       "place": "The arena wall",
+       "paras": [
+        "But even here the exuberant and barbaric fancy asserted itself. The arena of the king was built, not to give the people an opportunity of hearing the rhapsodies of dying gladiators, nor to enable them to view the inevitable conclusion of a conflict between religious opinions and hungry jaws, but for purposes far better adapted to widen and develop the mental energies of the people. This vast amphitheatre, with its encircling galleries, its mysterious vaults, and its unseen passages, was an agent of poetic justice, in which crime was punished, or virtue rewarded, by the decrees of an impartial and incorruptible chance."
+       ],
+       "cite": "From the record: The Lady, or the Tiger? (first half)",
+       "short": "Arena"
+      },
+      {
+       "type": "passage",
+       "place": "The gallery",
+       "paras": [
+        "The appointed day arrived. From far and near the people gathered, and thronged the great galleries of the arena; and crowds, unable to gain admittance, massed themselves against its outside walls. The king and his court were in their places, opposite the twin doors,—those fateful portals, so terrible in their similarity."
+       ],
+       "cite": "From the record: The Lady, or the Tiger? (second half)",
+       "short": "Gallery"
+      },
+      {
+       "type": "passage",
+       "place": "The royal seat",
+       "paras": [
+        "When all the people had assembled in the galleries, and the king, surrounded by his court, sat high up on his throne of royal state on one side of the arena, he gave a signal, a door beneath him opened, and the accused subject stepped out into the amphitheatre.",
+        "As the youth advanced into the arena, he turned, as the custom was, to bow to the king: but he did not think at all of that royal personage; his eyes were fixed upon the princess, who sat to the right of her father."
+       ],
+       "cite": "From the records: The Lady, or the Tiger? (first half) and The Lady, or the Tiger? (second half)",
+       "short": "Seat"
+      },
+      {
+       "type": "passage",
+       "place": "The two doors",
+       "paras": [
+        "Her right arm lay on the cushioned parapet before her. She raised her hand, and made a slight, quick movement toward the right. No one but her lover saw her. Every eye but his was fixed on the man in the arena.",
+        "He turned, and with a firm and rapid step he walked across the empty space. Every heart stopped beating, every breath was held, every eye was fixed immovably upon that man. Without the slightest hesitation, he went to the door on the right, and opened it.",
+        "Now, the point of the story is this: Did the tiger come out of that door, or did the lady?"
+       ],
+       "cite": "From the record: The Lady, or the Tiger? (second half)",
+       "short": "Doors"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ],
+   "ftitle": "Two Doors",
+   "week": 3,
+   "lesson": 4
+  },
+  {
+   "page": "w4-lesson1-a-thousand-injuries.html",
+   "title": "A Thousand Injuries",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "a narrow stone street in an Italian city at dusk in carnival season, paper lanterns overhead, confetti and a dropped black mask on the paving",
+       "credit": "AI-generated image",
+       "alt": "a narrow stone street in an Italian city at dusk in carnival season, paper lanterns overhead, confetti and a dropped black mask on the paving",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "The Cask of Amontillado",
+       "caption": "Edgar Allan Poe",
+       "credit": "AI-generated image",
+       "alt": "A jester's cap with brass bells and a black half-mask on a dark table beside a lit candle",
+       "short": "Cover - The Cask of"
+      }
+     ],
+     "folder": "Cover"
+    },
+    {
+     "name": "On His Word, or in the Scene",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "On his word alone"
+      },
+      {
+       "type": "sign",
+       "label": "Said or done in the scene"
+      },
+      {
+       "type": "moment",
+       "text": "thousand injuries of Fortunato I had borne as I best could",
+       "cite": "(Poe)",
+       "short": "thousand"
+      },
+      {
+       "type": "moment",
+       "text": "neither by word nor deed had I given Fortunato cause to doubt my good will",
+       "cite": "(Poe)",
+       "short": "neither by"
+      },
+      {
+       "type": "moment",
+       "text": "he was a man to be respected and even feared",
+       "cite": "(Poe)",
+       "short": "he was a"
+      },
+      {
+       "type": "moment",
+       "text": "when he ventured upon insult, I vowed revenge",
+       "cite": "(Poe)",
+       "short": "when he"
+      },
+      {
+       "type": "moment",
+       "text": "Luchesi cannot tell Amontillado from Sherry.",
+       "cite": "(Poe)",
+       "short": "Luchesi"
+      },
+      {
+       "type": "moment",
+       "text": "Let us go, nevertheless. The cold is merely nothing.",
+       "cite": "(Poe)",
+       "short": "Let us go"
+      },
+      {
+       "type": "moment",
+       "text": "Thus speaking, Fortunato possessed himself of my arm.",
+       "cite": "(Poe)",
+       "short": "Thus"
+      },
+      {
+       "type": "moment",
+       "text": "And I to your long life.",
+       "cite": "(Poe)",
+       "short": "And I to"
+      }
+     ],
+     "folder": "On His Word or"
+    }
+   ],
+   "ftitle": "A Thousand",
+   "week": 4,
+   "lesson": 1
+  },
+  {
+   "page": "w4-lesson2-in-pace-requiescat.html",
+   "title": "In Pace Requiescat",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "a low vaulted wine cellar with rows of oak casks along stone walls, lit by one torch",
+       "credit": "AI-generated image",
+       "alt": "a low vaulted wine cellar with rows of oak casks along stone walls, lit by one torch",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "The Cask of Amontillado",
+       "caption": "Edgar Allan Poe",
+       "credit": "AI-generated image",
+       "alt": "A dusty wine bottle and a burning torch on a damp stone ledge in a cellar",
+       "short": "Cover - The Cask of"
+      }
+     ],
+     "folder": "Cover"
+    }
+   ],
+   "ftitle": "In Pace Requiescat",
+   "week": 4,
+   "lesson": 2
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A writing desk in an Italian study with a quill, an inkpot, loose sheets, a candle and a glass of sherry",
+       "credit": "AI-generated image",
+       "alt": "A writing desk in an Italian study with a quill, an inkpot, loose sheets, a candle and a glass of sherry",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Ten Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "impunity",
+       "pos": "noun",
+       "text": "Exemption from punishment, penalty, or harm.",
+       "short": "impunity"
+      },
+      {
+       "type": "word",
+       "label": "immolation",
+       "pos": "noun",
+       "text": "The act of immolating: killing as a sacrifice.",
+       "short": "immolation"
+      },
+      {
+       "type": "word",
+       "label": "accost",
+       "pos": "verb",
+       "text": "To approach and speak to, especially aggressively or insistently, as with a demand or request.",
+       "short": "accost"
+      },
+      {
+       "type": "word",
+       "label": "virtuoso",
+       "pos": "adjective",
+       "text": "Exhibiting the ability, technique, or personal style of a virtuoso.",
+       "short": "virtuoso"
+      },
+      {
+       "type": "word",
+       "label": "imposture",
+       "pos": "noun",
+       "text": "The act or instance of engaging in deception under an assumed name or identity.",
+       "short": "imposture"
+      },
+      {
+       "type": "word",
+       "label": "preclude",
+       "pos": "verb",
+       "text": "To make impossible, as by action taken in advance; prevent.",
+       "short": "preclude"
+      },
+      {
+       "type": "word",
+       "label": "abscond",
+       "pos": "verb",
+       "text": "To leave quickly and secretly and hide oneself, often to avoid arrest or prosecution.",
+       "short": "abscond"
+      },
+      {
+       "type": "word",
+       "label": "catacomb",
+       "pos": "noun",
+       "text": "An underground cemetery consisting of chambers or tunnels with recesses for graves.",
+       "short": "catacomb"
+      },
+      {
+       "type": "word",
+       "label": "ignoramus",
+       "pos": "noun",
+       "text": "An ignorant person.",
+       "short": "ignoramus"
+      },
+      {
+       "type": "word",
+       "label": "wont",
+       "pos": "noun",
+       "text": "Customary practice; usage.",
+       "short": "wont"
+      }
+     ],
+     "folder": "Words"
+    }
+   ],
+   "ftitle": "The Writer's Desk",
+   "week": 4,
+   "lesson": 3
+  },
+  {
+   "page": "w4-lesson4-the-vaults.html",
+   "title": "The Vaults",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A winding stone staircase turning down into a dim vault, lit by one torch",
+       "credit": "AI-generated image",
+       "alt": "A winding stone staircase turning down into a dim vault, lit by one torch",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "The Vaults",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The palazzo"
+      },
+      {
+       "type": "sign",
+       "label": "The stair"
+      },
+      {
+       "type": "sign",
+       "label": "The nitre"
+      },
+      {
+       "type": "sign",
+       "label": "The crypt of bones"
+      },
+      {
+       "type": "sign",
+       "label": "The niche"
+      },
+      {
+       "type": "passage",
+       "place": "The palazzo",
+       "paras": [
+        "There were no attendants at home; they had absconded to make merry in honor of the time. I had told them that I should not return until the morning, and had given them explicit orders not to stir from the house. These orders were sufficient, I well knew, to insure their immediate disappearance, one and all, as soon as my back was turned."
+       ],
+       "cite": "From the record: The Cask of Amontillado (first half)",
+       "short": "Palazzo"
+      },
+      {
+       "type": "passage",
+       "place": "The stair",
+       "paras": [
+        "I took from their sconces two flambeaux, and giving one to Fortunato, bowed him through several suites of rooms to the archway that led into the vaults. I passed down a long and winding staircase, requesting him to be cautious as he followed. We came at length to the foot of the descent, and stood together on the damp ground of the catacombs of the Montresors."
+       ],
+       "cite": "From the record: The Cask of Amontillado (first half)",
+       "short": "Stair"
+      },
+      {
+       "type": "passage",
+       "place": "The nitre",
+       "paras": [
+        "\"It is farther on,\" said I; \"but observe the white web-work which gleams from these cavern walls.\"",
+        "\"Nitre?\" he asked, at length.",
+        "\"Nitre,\" I replied. \"How long have you had that cough?\""
+       ],
+       "cite": "From the record: The Cask of Amontillado (first half)",
+       "short": "Nitre"
+      },
+      {
+       "type": "passage",
+       "place": "The crypt of bones",
+       "paras": [
+        "The wine sparkled in his eyes and the bells jingled. My own fancy grew warm with the Medoc. We had passed through walls of piled bones, with casks and puncheons intermingling, into the inmost recesses of the catacombs. I paused again, and this time I made bold to seize Fortunato by an arm above the elbow."
+       ],
+       "cite": "From the record: The Cask of Amontillado (second half)",
+       "short": "Crypt"
+      },
+      {
+       "type": "passage",
+       "place": "The niche",
+       "paras": [
+        "Within the wall thus exposed by the displacing of the bones, we perceived a still interior recess, in depth about four feet, in width three, in height six or seven. It seemed to have been constructed for no especial use within itself, but formed merely the interval between two of the colossal supports of the roof of the catacombs, and was backed by one of their circumscribing walls of solid granite.",
+        "It was in vain that Fortunato, uplifting his dull torch, endeavored to pry into the depth of the recess. Its termination the feeble light did not enable us to see."
+       ],
+       "cite": "From the record: The Cask of Amontillado (second half)",
+       "short": "Niche"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ],
+   "ftitle": "The Vaults",
+   "week": 4,
+   "lesson": 4
+  },
+  {
+   "page": "w5-lesson1-the-bridge.html",
+   "title": "The Bridge",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A wooden railroad bridge over a swift creek in early morning mist, forest on one bank and a log stockade on the other",
+       "credit": "AI-generated image",
+       "alt": "A wooden railroad bridge over a swift creek in early morning mist, forest on one bank and a log stockade on the other",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "An Occurrence at Owl Creek Bridge",
+       "caption": "Ambrose Bierce",
+       "credit": "AI-generated image",
+       "alt": "An open silver pocket watch and a piece of driftwood on weathered railroad planks beside a creek",
+       "short": "Cover - An"
+      }
+     ],
+     "folder": "Cover"
+    },
+    {
+     "name": "What the Clock Counts",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "the two private soldiers stepped aside and each drew away the plank upon which he had been standing",
+       "cite": "(Bierce)",
+       "short": "the two"
+      },
+      {
+       "type": "moment",
+       "text": "How slowly it appeared to move! What a sluggish stream!",
+       "cite": "(Bierce)",
+       "short": "How slowly"
+      },
+      {
+       "type": "moment",
+       "text": "The sergeant turned to the captain, saluted and placed himself immediately behind that officer",
+       "cite": "(Bierce)",
+       "short": "The sergeant"
+      },
+      {
+       "type": "moment",
+       "text": "The intervals of silence grew progressively longer; the delays became maddening.",
+       "cite": "(Bierce)",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "He closed his eyes in order to fix his last thoughts upon his wife and children.",
+       "cite": "(Bierce)",
+       "short": "He closed"
+      },
+      {
+       "type": "moment",
+       "text": "Its recurrence was regular, but as slow as the tolling of a death knell.",
+       "cite": "(Bierce)",
+       "short": "Its"
+      },
+      {
+       "type": "moment",
+       "text": "the captain nodded to the sergeant",
+       "cite": "(Bierce)",
+       "short": "the captain"
+      },
+      {
+       "type": "moment",
+       "text": "A piece of dancing driftwood caught his attention and his eyes followed it down the current.",
+       "cite": "(Bierce)",
+       "short": "A piece of"
+      }
+     ],
+     "folder": "What the Clock"
+    }
+   ],
+   "ftitle": "The Bridge",
+   "week": 5,
+   "lesson": 1
+  },
+  {
+   "page": "w5-lesson2-the-road-home.html",
+   "title": "The Road Home",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A straight, empty forest road at dusk between dark pines, a few stars overhead",
+       "credit": "AI-generated image",
+       "alt": "A straight, empty forest road at dusk between dark pines, a few stars overhead",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "An Occurrence at Owl Creek Bridge",
+       "caption": "Ambrose Bierce",
+       "credit": "AI-generated image",
+       "alt": "A white wooden gate standing open onto a white walk toward a house with a veranda, in bright morning light",
+       "short": "Cover - An"
+      }
+     ],
+     "folder": "Cover"
+    },
+    {
+     "name": "The Fair-Play Ledger",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Senses too sharp for a body"
+      },
+      {
+       "type": "sign",
+       "label": "A body still reporting"
+      },
+      {
+       "type": "sign",
+       "label": "A world that follows a dream"
+      },
+      {
+       "type": "moment",
+       "text": "the leaves and the veining of each leaf",
+       "cite": "(Bierce)",
+       "short": "the leaves"
+      },
+      {
+       "type": "moment",
+       "text": "found it horribly swollen",
+       "cite": "(Bierce)",
+       "short": "found it"
+      },
+      {
+       "type": "moment",
+       "text": "great golden stars looking unfamiliar and grouped in strange constellations",
+       "cite": "(Bierce)",
+       "short": "great golden"
+      },
+      {
+       "type": "moment",
+       "text": "he heard the rush of its body parting the water",
+       "cite": "(Bierce)",
+       "short": "he heard the"
+      },
+      {
+       "type": "moment",
+       "text": "His tongue was swollen with thirst",
+       "cite": "(Bierce)",
+       "short": "His tongue"
+      },
+      {
+       "type": "moment",
+       "text": "It was as wide and straight as a city street, yet it seemed untraveled.",
+       "cite": "(Bierce)",
+       "short": "It was as"
+      },
+      {
+       "type": "moment",
+       "text": "saw the eye of the man on the bridge gazing into his own through the sights of the rifle",
+       "cite": "(Bierce)",
+       "short": "saw the eye"
+      },
+      {
+       "type": "moment",
+       "text": "he could no longer feel the roadway beneath his feet!",
+       "cite": "(Bierce)",
+       "short": "he could no"
+      },
+      {
+       "type": "moment",
+       "text": "he distinctly heard whispers in an unknown tongue",
+       "cite": "(Bierce)",
+       "short": "he"
+      }
+     ],
+     "folder": "The FairPlay"
+    }
+   ],
+   "ftitle": "The Road Home",
+   "week": 5,
+   "lesson": 2
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A plain wooden writing desk by a small window in early light, with a pocket watch, a pen, an ink pot and loose pages",
+       "credit": "AI-generated image",
+       "alt": "A plain wooden writing desk by a small window in early light, with a pocket watch, a pen, an ink pot and loose pages",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Ten Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "etiquette",
+       "pos": "noun",
+       "text": "The practices and forms prescribed by social convention or by authority.",
+       "short": "etiquette"
+      },
+      {
+       "type": "word",
+       "label": "acclivity",
+       "pos": "noun",
+       "text": "An upward slope, as of a hill.",
+       "short": "acclivity"
+      },
+      {
+       "type": "word",
+       "label": "deference",
+       "pos": "noun",
+       "text": "Submission or courteous respect given to another, often in recognition of authority.",
+       "short": "deference"
+      },
+      {
+       "type": "word",
+       "label": "malign",
+       "pos": "adjective",
+       "text": "Evil or harmful in nature or effect.",
+       "short": "malign"
+      },
+      {
+       "type": "word",
+       "label": "efface",
+       "pos": "verb",
+       "text": "To rub or wipe out; erase.",
+       "short": "efface"
+      },
+      {
+       "type": "word",
+       "label": "poignant",
+       "pos": "adjective",
+       "text": "Physically painful.",
+       "short": "poignant"
+      },
+      {
+       "type": "word",
+       "label": "oscillation",
+       "pos": "noun",
+       "text": "The action of oscillating: swinging back and forth with a steady, uninterrupted rhythm.",
+       "short": "oscillation"
+      },
+      {
+       "type": "word",
+       "label": "vortex",
+       "pos": "noun",
+       "text": "A whirling mass of water or air that sucks everything near it toward its center.",
+       "short": "vortex"
+      },
+      {
+       "type": "word",
+       "label": "ineffable",
+       "pos": "adjective",
+       "text": "Incapable of being expressed; indescribable or unutterable.",
+       "short": "ineffable"
+      },
+      {
+       "type": "word",
+       "label": "delirium",
+       "pos": "noun",
+       "text": "A temporary state of mental confusion and fluctuating consciousness.",
+       "short": "delirium"
+      }
+     ],
+     "folder": "Words"
+    }
+   ],
+   "ftitle": "The Writer's Desk",
+   "week": 5,
+   "lesson": 3
+  },
+  {
+   "page": "w5-lesson4-owl-creek.html",
+   "title": "Owl Creek",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A timber railroad bridge over a creek, gravel at the water's edge and forest beyond",
+       "credit": "AI-generated image",
+       "alt": "A timber railroad bridge over a creek, gravel at the water's edge and forest beyond",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Owl Creek",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The bridge"
+      },
+      {
+       "type": "sign",
+       "label": "The stream"
+      },
+      {
+       "type": "sign",
+       "label": "The road"
+      },
+      {
+       "type": "sign",
+       "label": "The gate"
+      },
+      {
+       "type": "passage",
+       "place": "The bridge",
+       "paras": [
+        "He looked a moment at his \"unsteadfast footing,\" then let his gaze wander to the swirling water of the stream racing madly beneath his feet. A piece of dancing driftwood caught his attention and his eyes followed it down the current. How slowly it appeared to move! What a sluggish stream!"
+       ],
+       "cite": "From the record: An Occurrence at Owl Creek Bridge, Part I",
+       "short": "Bridge"
+      },
+      {
+       "type": "passage",
+       "place": "The gate",
+       "paras": [
+        "Doubtless, despite his suffering, he had fallen asleep while walking, for now he sees another scene—perhaps he has merely recovered from a delirium. He stands at the gate of his own home. All is as he left it, and all bright and beautiful in the morning sunshine. He must have traveled the entire night. As he pushes open the gate and passes up the wide white walk, he sees a flutter of female garments; his wife, looking fresh and cool and sweet, steps down from the veranda to meet him. At the bottom of the steps she stands waiting, with a smile of ineffable joy, an attitude of matchless grace and dignity."
+       ],
+       "cite": "From the record: An Occurrence at Owl Creek Bridge, Parts II and III",
+       "short": "Gate"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ],
+   "ftitle": "Owl Creek",
+   "week": 5,
+   "lesson": 4
+  },
+  {
+   "page": "w6-lesson1-the-invitation.html",
+   "title": "The Invitation",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "the plain sitting room of a clerk's flat in Paris, worn chairs, thin curtains, a round table with a soup tureen",
+       "credit": "AI-generated image",
+       "alt": "the plain sitting room of a clerk's flat in Paris, worn chairs, thin curtains, a round table with a soup tureen",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "The Necklace",
+       "caption": "Guy de Maupassant, translated by Jonathan Sturges",
+       "credit": "AI-generated image",
+       "alt": "An invitation card and a torn-open envelope on a tablecloth in lamplight",
+       "short": "Cover - The Necklace"
+      }
+     ],
+     "folder": "Cover"
+    },
+    {
+     "name": "The Ledger",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "What she has"
+      },
+      {
+       "type": "sign",
+       "label": "What she wishes for"
+      },
+      {
+       "type": "sign",
+       "label": "What it costs"
+      },
+      {
+       "type": "moment",
+       "text": "he was laying aside just that amount to buy a gun",
+       "cite": "(Maupassant)",
+       "short": "he was"
+      },
+      {
+       "type": "moment",
+       "text": "silent ante-chambers hung with Oriental tapestry",
+       "cite": "(Maupassant)",
+       "short": "silent"
+      },
+      {
+       "type": "moment",
+       "text": "the poverty of her dwelling",
+       "cite": "(Maupassant)",
+       "short": "the poverty"
+      },
+      {
+       "type": "moment",
+       "text": "to please, to be envied, to be charming, to be sought after",
+       "cite": "(Maupassant)",
+       "short": "to please to"
+      },
+      {
+       "type": "moment",
+       "text": "because she suffered so much when she came back",
+       "cite": "(Maupassant)",
+       "short": "because she"
+      },
+      {
+       "type": "moment",
+       "text": "a table-cloth three days old",
+       "cite": "(Maupassant)",
+       "short": "a"
+      },
+      {
+       "type": "moment",
+       "text": "dainty dinners, of shining silverware",
+       "cite": "(Maupassant)",
+       "short": "dainty"
+      },
+      {
+       "type": "moment",
+       "text": "He had grown a little pale",
+       "cite": "(Maupassant)",
+       "short": "He had grown"
+      },
+      {
+       "type": "moment",
+       "text": "the little Breton peasant who did her humble housework",
+       "cite": "(Maupassant)",
+       "short": "the little"
+      }
+     ],
+     "folder": "The Ledger"
+    }
+   ],
+   "ftitle": "The Invitation",
+   "week": 6,
+   "lesson": 1
+  },
+  {
+   "page": "w6-lesson2-ten-years.html",
+   "title": "Ten Years",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A quay beside the Seine at night, wet cobbles, gas lamps and one empty horse-drawn cab",
+       "credit": "AI-generated image",
+       "alt": "A quay beside the Seine at night, wet cobbles, gas lamps and one empty horse-drawn cab",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "The Necklace",
+       "caption": "Guy de Maupassant, translated by Jonathan Sturges",
+       "credit": "AI-generated image",
+       "alt": "A closed dark leather jeweller's case on a shop counter, glass cases behind it",
+       "short": "Cover - The Necklace"
+      }
+     ],
+     "folder": "Cover"
+    }
+   ],
+   "ftitle": "Ten Years",
+   "week": 6,
+   "lesson": 2
+  },
+  {
+   "page": "w6-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A plain wooden desk under a sloping attic window with an open account book, a pen and inkpot, a lamp and copied pages",
+       "credit": "AI-generated image",
+       "alt": "A plain wooden desk under a sloping attic window with an open account book, a pen and inkpot, a lamp and copied pages",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Ten Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "ruinous",
+       "pos": "adjective",
+       "text": "Causing or apt to cause ruin; destructive",
+       "short": "ruinous"
+      },
+      {
+       "type": "word",
+       "label": "disdain",
+       "pos": "noun",
+       "text": "A feeling or show of contempt and aloofness; scorn.",
+       "short": "disdain"
+      },
+      {
+       "type": "word",
+       "label": "immoderate",
+       "pos": "adjective",
+       "text": "Exceeding normal or appropriate bounds; inordinate",
+       "short": "immoderate"
+      },
+      {
+       "type": "word",
+       "label": "anguish",
+       "pos": "noun",
+       "text": "Agonizing physical or mental pain; torment.",
+       "short": "anguish"
+      },
+      {
+       "type": "word",
+       "label": "intoxication",
+       "pos": "noun",
+       "text": "Exhilaration, excitement, or euphoria",
+       "short": "intoxication"
+      },
+      {
+       "type": "word",
+       "label": "privation",
+       "pos": "noun",
+       "text": "Lack of the basic necessities or comforts of life",
+       "short": "privation"
+      },
+      {
+       "type": "word",
+       "label": "usurer",
+       "pos": "noun",
+       "text": "One who lends money at interest, especially at an exorbitant or unlawfully high rate.",
+       "short": "usurer"
+      },
+      {
+       "type": "word",
+       "label": "garret",
+       "pos": "noun",
+       "text": "A room or set of rooms immediately under the roof of a building; an attic.",
+       "short": "garret"
+      },
+      {
+       "type": "word",
+       "label": "heroism",
+       "pos": "noun",
+       "text": "Heroic characteristics or qualities; courage.",
+       "short": "heroism"
+      },
+      {
+       "type": "word",
+       "label": "odious",
+       "pos": "adjective",
+       "text": "Arousing or deserving hatred or strong dislike.",
+       "short": "odious"
+      }
+     ],
+     "folder": "Words"
+    }
+   ],
+   "ftitle": "The Writer's Desk",
+   "week": 6,
+   "lesson": 3
+  },
+  {
+   "page": "w6-lesson4-mathildes-paris.html",
+   "title": "Mathilde's Paris",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A wide Paris avenue in the afternoon with chestnut trees and carriages far off",
+       "credit": "AI-generated image",
+       "alt": "A wide Paris avenue in the afternoon with chestnut trees and carriages far off",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Mathilde’s Paris",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The flat in the Rue des Martyrs"
+      },
+      {
+       "type": "sign",
+       "label": "The Ministry ball"
+      },
+      {
+       "type": "sign",
+       "label": "The jeweller’s in the Palais Royal"
+      },
+      {
+       "type": "sign",
+       "label": "The garret under the roof"
+      },
+      {
+       "type": "sign",
+       "label": "The Champs Elysées"
+      },
+      {
+       "type": "passage",
+       "place": "The flat in the Rue des Martyrs",
+       "paras": [
+        "It took them to their door in the Rue des Martyrs, and once more, sadly, they climbed up homeward. All was ended, for her. And as to him, he reflected that he must be at the Ministry at ten o'clock.",
+        "She removed the wraps, which covered her shoulders, before the glass, so as once more to see herself in all her glory. But suddenly she uttered a cry. She had no longer the necklace around her neck!"
+       ],
+       "cite": "From the record: The Necklace (second half)",
+       "short": "Flat"
+      },
+      {
+       "type": "passage",
+       "place": "The Ministry ball",
+       "paras": [
+        "The day of the ball arrived. Mme. Loisel made a great success. She was prettier than them all, elegant, gracious, smiling, and crazy with joy. All the men looked at her, asked her name, endeavored to be introduced. All the attaches of the Cabinet wanted to waltz with her. She was remarked by the minister himself.",
+        "She danced with intoxication, with passion, made drunk by pleasure, forgetting all, in the triumph of her beauty, in the glory of her success, in a sort of cloud of happiness composed of all this homage, of all this admiration, of all these awakened desires, and of that sense of complete victory which is so sweet to woman's heart."
+       ],
+       "cite": "From the record: The Necklace (second half)",
+       "short": "Ball"
+      },
+      {
+       "type": "passage",
+       "place": "The jeweller’s in the Palais Royal",
+       "paras": [
+        "They found, in a shop at the Palais Royal, a string of diamonds which seemed to them exactly like the one they looked for. It was worth forty thousand francs. They could have it for thirty-six.",
+        "Loisel possessed eighteen thousand francs which his father had left him. He would borrow the rest."
+       ],
+       "cite": "From the record: The Necklace (second half)",
+       "short": "Jeweller"
+      },
+      {
+       "type": "passage",
+       "place": "The garret under the roof",
+       "paras": [
+        "Mme. Loisel now knew the horrible existence of the needy. She took her part, moreover, all on a sudden, with heroism. That dreadful debt must be paid. She would pay it. They dismissed their servant; they changed their lodgings; they rented a garret under the roof.",
+        "She came to know what heavy house-work meant and the odious cares of the kitchen. She washed the dishes, using her rosy nails on the greasy pots and pans. She washed the dirty linen, the shirts, and the dish-cloths, which she dried upon a line; she carried the slops down to the street every morning, and carried up the water, stopping for breath at every landing."
+       ],
+       "cite": "From the record: The Necklace (second half)",
+       "short": "Garret"
+      },
+      {
+       "type": "passage",
+       "place": "The Champs Elysées",
+       "paras": [
+        "But, one Sunday, having gone to take a walk in the Champs Elysées to refresh herself from the labors of the week, she suddenly perceived a woman who was leading a child. It was Mme. Forestier, still young, still beautiful, still charming.",
+        "Mme. Loisel felt moved. Was she going to speak to her? Yes, certainly. And now that she had paid, she was going to tell her all about it. Why not?",
+        "She went up."
+       ],
+       "cite": "From the record: The Necklace (second half)",
+       "short": "Avenue"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ],
+   "ftitle": "Mathilde's Paris",
+   "week": 6,
+   "lesson": 4
+  },
+  {
+   "page": "w7-lesson1-the-cell-of-a-bee.html",
+   "title": "The Cell of a Bee",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A small six-sided room with a single armchair and reading-desk, pale walls with rows of small buttons, no window",
+       "credit": "AI-generated image",
+       "alt": "A small six-sided room with a single armchair and reading-desk, pale walls with rows of small buttons, no window",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "The Machine Stops",
+       "caption": "E. M. Forster",
+       "credit": "AI-generated image",
+       "alt": "A round glowing blue plate, like a hand mirror, on a reading-desk in a windowless six-sided room",
+       "short": "Cover - The Machine"
+      }
+     ],
+     "folder": "Cover"
+    }
+   ],
+   "ftitle": "The Cell of a Bee",
+   "week": 7,
+   "lesson": 1
+  },
+  {
+   "page": "w7-lesson2-the-machine-stops.html",
+   "title": "The Machine Stops",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A vast underground city seen from a gallery, tiers of lit platforms descending into shadow, a lift shaft and a railway tunnel",
+       "credit": "AI-generated image",
+       "alt": "A vast underground city seen from a gallery, tiers of lit platforms descending into shadow, a lift shaft and a railway tunnel",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "The Machine Stops",
+       "caption": "E. M. Forster",
+       "credit": "AI-generated image",
+       "alt": "An iron ladder rising up a narrow stone shaft toward a faint disc of daylight",
+       "short": "Cover - The Machine"
+      }
+     ],
+     "folder": "Cover"
+    }
+   ],
+   "ftitle": "The Machine Stops",
+   "week": 7,
+   "lesson": 2
+  },
+  {
+   "page": "w7-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A writer's desk in an English study at dusk with an open notebook, a pen, an inkwell and a lamp",
+       "credit": "AI-generated image",
+       "alt": "A writer's desk in an English study at dusk with an open notebook, a pen, an inkwell and a lamp",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Ten Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "imponderable",
+       "pos": "adjective",
+       "text": "That cannot undergo precise evaluation.",
+       "short": "imponderable"
+      },
+      {
+       "type": "word",
+       "label": "acquiescence",
+       "pos": "noun",
+       "text": "Passive assent or agreement without protest.",
+       "short": "acquiescence"
+      },
+      {
+       "type": "word",
+       "label": "dissuade",
+       "pos": "verb",
+       "text": "To prevent (someone) from a purpose or course of action by persuasion.",
+       "short": "dissuade"
+      },
+      {
+       "type": "word",
+       "label": "obsolete",
+       "pos": "adjective",
+       "text": "No longer in use.",
+       "short": "obsolete"
+      },
+      {
+       "type": "word",
+       "label": "subservient",
+       "pos": "adjective",
+       "text": "Obsequious; servile.",
+       "short": "subservient"
+      },
+      {
+       "type": "word",
+       "label": "atavism",
+       "pos": "noun",
+       "text": "The return of a trait or recurrence of previous behavior after a period of absence.",
+       "short": "atavism"
+      },
+      {
+       "type": "word",
+       "label": "contingency",
+       "pos": "noun",
+       "text": "A possibility that must be prepared for; a future emergency.",
+       "short": "contingency"
+      },
+      {
+       "type": "word",
+       "label": "intangible",
+       "pos": "adjective",
+       "text": "Incapable of being perceived by the senses.",
+       "short": "intangible"
+      },
+      {
+       "type": "word",
+       "label": "omnipotent",
+       "pos": "adjective",
+       "text": "Having unlimited or universal power, authority, or force; all-powerful.",
+       "short": "omnipotent"
+      },
+      {
+       "type": "word",
+       "label": "decadence",
+       "pos": "noun",
+       "text": "A process, condition, or period of deterioration or decline, as in morals or art; decay.",
+       "short": "decadence"
+      }
+     ],
+     "folder": "Words"
+    }
+   ],
+   "ftitle": "The Writer's Desk",
+   "week": 7,
+   "lesson": 3
+  },
+  {
+   "page": "w7-lesson4-under-the-surface.html",
+   "title": "Under the Surface",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A grassy hollow among low hills under marbled clouds, a stone-lined vent in the ground at the centre",
+       "credit": "AI-generated image",
+       "alt": "A grassy hollow among low hills under marbled clouds, a stone-lined vent in the ground at the centre",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "The Rooms Below",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Vashti’s room"
+      },
+      {
+       "type": "sign",
+       "label": "The air-ship"
+      },
+      {
+       "type": "passage",
+       "place": "Vashti’s room",
+       "paras": [
+        "Imagine, if you can, a small room, hexagonal in shape, like the cell of a bee. It is lighted neither by window nor by lamp, yet it is filled with a soft radiance. There are no apertures for ventilation, yet the air is fresh. There are no musical instruments, and yet, at the moment that my meditation opens, this room is throbbing with melodious sounds. An armchair is in the centre, by its side a reading-desk – that is all the furniture. And in the armchair there sits a swaddled lump of flesh – a woman, about five feet high, with a face as white as a fungus. It is to her that the little room belongs."
+       ],
+       "cite": "From the record: The Machine Stops, I: The Air Ship",
+       "short": "Room"
+      },
+      {
+       "type": "passage",
+       "place": "Vashti’s room",
+       "paras": [
+        "There were buttons and switches everywhere – buttons to call for food for music, for clothing. There was the hot-bath button, by pressure of which a basin of (imitation) marble rose out of the floor, filled to the brim with a warm deodorized liquid. There was the cold-bath button. There was the button that produced literature. And there were of course the buttons by which she communicated with her friends. The room, though it contained nothing, was in touch with all that she cared for in the world."
+       ],
+       "cite": "From the record: The Machine Stops, I: The Air Ship",
+       "short": "Room"
+      },
+      {
+       "type": "passage",
+       "place": "The air-ship",
+       "paras": [
+        "When Vashti swerved away from the sunbeams with a cry, she behaved barbarically – she put out her hand to steady her.",
+        "'How dare you!' exclaimed the passenger. 'You forget yourself!'",
+        "The woman was confused, and apologized for not having let her fall. People never touched one another. The custom had become obsolete, owing to the Machine."
+       ],
+       "cite": "From the record: The Machine Stops, I: The Air Ship",
+       "short": "Air-ship"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ],
+   "ftitle": "Under the Surface",
+   "week": 7,
+   "lesson": 4
+  },
+  {
+   "page": "w8-lesson1-one-dollar-eighty-seven.html",
+   "title": "One Dollar and Eighty-Seven Cents",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "a small furnished flat in New York at dusk before Christmas, a worn couch, a tall mirror between two windows, no people",
+       "credit": "AI-generated image",
+       "alt": "a small furnished flat in New York at dusk before Christmas, a worn couch, a tall mirror between two windows, no people",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "The Gift of the Magi",
+       "caption": "O. Henry",
+       "credit": "AI-generated image",
+       "alt": "One dollar and eighty-seven cents in coins, mostly pennies, in small piles on a worn table",
+       "short": "Cover - The Gift of"
+      }
+     ],
+     "folder": "Cover"
+    },
+    {
+     "name": "Who Is Talking?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Inside the story"
+      },
+      {
+       "type": "sign",
+       "label": "The narrator, to you"
+      },
+      {
+       "type": "moment",
+       "text": "Three times Della counted it.",
+       "cite": "(O. Henry)",
+       "short": "Three times"
+      },
+      {
+       "type": "moment",
+       "text": "Perhaps you have seen a pier-glass in an $8 flat.",
+       "cite": "(O. Henry)",
+       "short": "Perhaps you"
+      },
+      {
+       "type": "moment",
+       "text": "She stood by the window and looked out dully at a grey cat walking a grey fence in a grey backyard.",
+       "cite": "(O. Henry)",
+       "short": "She stood by"
+      },
+      {
+       "type": "moment",
+       "text": "Forget the hashed metaphor.",
+       "cite": "(O. Henry)",
+       "short": "Forget the"
+      },
+      {
+       "type": "moment",
+       "text": "While the mistress of the home is gradually subsiding from the first stage to the second, take a look at the home.",
+       "cite": "(O. Henry)",
+       "short": "While the"
+      },
+      {
+       "type": "moment",
+       "text": "On went her old brown jacket; on went her old brown hat.",
+       "cite": "(O. Henry)",
+       "short": "On went her"
+      },
+      {
+       "type": "moment",
+       "text": "Which instigates the moral reflection that life is made up of sobs, sniffles, and smiles, with sniffles predominating.",
+       "cite": "(O. Henry)",
+       "short": "Which"
+      },
+      {
+       "type": "moment",
+       "text": "Rapidly she pulled down her hair and let it fall to its full length.",
+       "cite": "(O. Henry)",
+       "short": "Rapidly she"
+      }
+     ],
+     "folder": "Who Is Talking"
+    }
+   ],
+   "ftitle": "One Dollar and",
+   "week": 8,
+   "lesson": 1
+  },
+  {
+   "page": "w8-lesson2-the-magi.html",
+   "title": "The Magi",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "a plain New York flat at evening, a table set with a coffee pot and a frying-pan on a small stove, a worn couch, no people",
+       "credit": "AI-generated image",
+       "alt": "a plain New York flat at evening, a table set with a coffee pot and a frying-pan on a small stove, a worn couch, no people",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "The Gift of the Magi",
+       "caption": "O. Henry",
+       "credit": "AI-generated image",
+       "alt": "Tortoise-shell hair combs with jewelled rims beside a platinum watch fob chain on a wooden table",
+       "short": "Cover - The Gift of"
+      }
+     ],
+     "folder": "Cover"
+    },
+    {
+     "name": "Planted and Paid",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Cut it off and sold it,” said Della.",
+       "cite": "(O. Henry)",
+       "short": "Cut it off"
+      },
+      {
+       "type": "moment",
+       "text": "I sold the watch to get the money to buy your combs.",
+       "cite": "(O. Henry)",
+       "short": "I sold the"
+      },
+      {
+       "type": "moment",
+       "text": "Beautiful combs, pure tortoise shell, with jewelled rims—just the shade to wear in the beautiful vanished hair.",
+       "cite": "(O. Henry)",
+       "short": "Beautiful"
+      },
+      {
+       "type": "moment",
+       "text": "Give me your watch. I want to see how it looks on it.",
+       "cite": "(O. Henry)",
+       "short": "Give me your"
+      },
+      {
+       "type": "moment",
+       "text": "Of all who give and receive gifts, such as they are wisest.",
+       "cite": "(O. Henry)",
+       "short": "Of all who"
+      },
+      {
+       "type": "moment",
+       "text": "the uneventful chronicle of two foolish children in a flat",
+       "cite": "(O. Henry)",
+       "short": "the"
+      },
+      {
+       "type": "moment",
+       "text": "This dark assertion will be illuminated later on.",
+       "cite": "(O. Henry)",
+       "short": "This dark"
+      }
+     ],
+     "folder": "Planted and"
+    }
+   ],
+   "ftitle": "The Magi",
+   "week": 8,
+   "lesson": 2
+  },
+  {
+   "page": "w8-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A plain writing desk by a window with a pen, loose pages, an inkwell and a small pile of books, snow falling outside",
+       "credit": "AI-generated image",
+       "alt": "A plain writing desk by a window with a pen, loose pages, an inkwell and a small pile of books, snow falling outside",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "Ten Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "ecstatic",
+       "pos": "adjective",
+       "text": "Being in a state of ecstasy; joyful or enraptured.",
+       "short": "ecstatic"
+      },
+      {
+       "type": "word",
+       "label": "instigate",
+       "pos": "verb",
+       "text": "To initiate or bring about, often by inciting.",
+       "short": "instigate"
+      },
+      {
+       "type": "word",
+       "label": "cascade",
+       "pos": "noun",
+       "text": "Something, such as lace, thought to resemble a waterfall or series of small waterfalls, especially an arrangement or fall of material.",
+       "short": "cascade"
+      },
+      {
+       "type": "word",
+       "label": "depreciate",
+       "pos": "verb",
+       "text": "To think or speak of as being of little worth; belittle.",
+       "short": "depreciate"
+      },
+      {
+       "type": "word",
+       "label": "meretricious",
+       "pos": "adjective",
+       "text": "Attracting attention in a vulgar manner.",
+       "short": "meretricious"
+      },
+      {
+       "type": "word",
+       "label": "ravages",
+       "pos": "noun",
+       "text": "Destructive or harmful effects.",
+       "short": "ravages"
+      },
+      {
+       "type": "word",
+       "label": "covet",
+       "pos": "verb",
+       "text": "To wish for (something) longingly.",
+       "short": "covet"
+      },
+      {
+       "type": "word",
+       "label": "scrutiny",
+       "pos": "noun",
+       "text": "Close, careful examination or observation.",
+       "short": "scrutiny"
+      },
+      {
+       "type": "word",
+       "label": "ardent",
+       "pos": "adjective",
+       "text": "Expressing or characterized by warmth of feeling; passionate.",
+       "short": "ardent"
+      },
+      {
+       "type": "word",
+       "label": "patent",
+       "pos": "adjective",
+       "text": "Obvious; plain.",
+       "short": "patent"
+      }
+     ],
+     "folder": "Words"
+    }
+   ],
+   "ftitle": "The Writer's Desk",
+   "week": 8,
+   "lesson": 3
+  },
+  {
+   "page": "w8-lesson4-the-flat.html",
+   "title": "The Flat",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The street door and narrow vestibule of a plain apartment house at Christmas, brass letter-boxes, a bell button, snow on the step",
+       "credit": "AI-generated image",
+       "alt": "The street door and narrow vestibule of a plain apartment house at Christmas, brass letter-boxes, a bell button, snow on the step",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    },
+    {
+     "name": "The Flat",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The $8 flat"
+      },
+      {
+       "type": "sign",
+       "label": "Mme. Sofronie's"
+      },
+      {
+       "type": "sign",
+       "label": "The Broadway window"
+      },
+      {
+       "type": "sign",
+       "label": "The stove at seven o'clock"
+      },
+      {
+       "type": "passage",
+       "place": "The $8 flat",
+       "paras": [
+        "A furnished flat at $8 per week. It did not exactly beggar description, but it certainly had that word on the lookout for the mendicancy squad.",
+        "In the vestibule below was a letter-box into which no letter would go, and an electric button from which no mortal finger could coax a ring. Also appertaining thereunto was a card bearing the name “Mr. James Dillingham Young.”"
+       ],
+       "cite": "From the record: The Gift of the Magi (first half)",
+       "short": "Flat"
+      },
+      {
+       "type": "passage",
+       "place": "Mme. Sofronie's",
+       "paras": [
+        "Where she stopped the sign read: “Mme. Sofronie. Hair Goods of All Kinds.” One flight up Della ran, and collected herself, panting. Madame, large, too white, chilly, hardly looked the “Sofronie.”",
+        "“Will you buy my hair?” asked Della.",
+        "“I buy hair,” said Madame. “Take yer hat off and let’s have a sight at the looks of it.”",
+        "“Twenty dollars,” said Madame, lifting the mass with a practised hand.",
+        "“Give it to me quick,” said Della,"
+       ],
+       "cite": "From the record: The Gift of the Magi (first half)",
+       "short": "Madame"
+      },
+      {
+       "type": "passage",
+       "place": "The Broadway window",
+       "paras": [
+        "For there lay The Combs—the set of combs, side and back, that Della had worshipped for long in a Broadway window. Beautiful combs, pure tortoise shell, with jewelled rims—just the shade to wear in the beautiful vanished hair. They were expensive combs, she knew, and her heart had simply craved and yearned over them without the least hope of possession. And now, they were hers, but the tresses that should have adorned the coveted adornments were gone."
+       ],
+       "cite": "From the record: The Gift of the Magi (second half)",
+       "short": "Window"
+      },
+      {
+       "type": "passage",
+       "place": "The stove at seven o'clock",
+       "paras": [
+        "At 7 o’clock the coffee was made and the frying-pan was on the back of the stove hot and ready to cook the chops.",
+        "Jim was never late. Della doubled the fob chain in her hand and sat on the corner of the table near the door that he always entered. Then she heard his step on the stair away down on the first flight, and she turned white for just a moment. She had a habit of saying little silent prayers about the simplest everyday things, and now she whispered: “Please God, make him think I am still pretty.”"
+       ],
+       "cite": "From the record: The Gift of the Magi (second half)",
+       "short": "Stove"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ],
+   "ftitle": "The Flat",
+   "week": 8,
+   "lesson": 4
+  }
+ ],
+ "note": "Header pictures and story covers (AI-generated, credited on each card), the sign of each sorting bin, story lines and walk passages word for word as the pages print them, with their citation, and the Word Study words with their dictionary definitions. Nothing a page does not show."
+}

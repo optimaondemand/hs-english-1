@@ -1,0 +1,2509 @@
+{
+ "version": 1,
+ "module": "Short Stories",
+ "made": "2026-12-04",
+ "lessons": [
+  {
+   "page": "w1-lesson1-seven-doors.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "Seven Doors",
+   "folder": "Week 1/Lesson 1 - Seven Doors",
+   "combined": {
+    "path": "Week 1/Lesson 1 - Seven Doors/Lesson 1 - all cards.pdf",
+    "bytes": 219063
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - Seven Doors/Header/01 - Header.pdf",
+     "thumb": "th/Week 1/Lesson 1 - Seven Doors/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "a small English parlour of about 1900 at night, blinds drawn, a fire in the grate, a chessboard on a table",
+     "bytes": 219063
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-where-the-writer-stands.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "Where the Writer Stands",
+   "folder": "Week 1/Lesson 2 - Where the Writer",
+   "combined": {
+    "path": "Week 1/Lesson 2 - Where the Writer/Lesson 2 - all cards.pdf",
+    "bytes": 203498
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - Where the Writer/Header/01 - Header.pdf",
+     "thumb": "th/Week 1/Lesson 2 - Where the Writer/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "a plain Paris clerk’s flat of the 1880s, worn chairs, faded curtains, a soup tureen on a round table",
+     "bytes": 203498
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 1/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 1/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 234855
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Header/01 - Header.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "a shabby furnished flat in New York in the early 1900s, a worn little couch, a few coins counted out on a small table",
+     "bytes": 214513
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/01 - Word - placidly.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/01 - Word - placidly.jpg",
+     "activity": "Ten Words",
+     "label": "placidly",
+     "bytes": 27145
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/02 - Word - florid.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/02 - Word - florid.jpg",
+     "activity": "Ten Words",
+     "label": "florid",
+     "bytes": 26153
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/03 - Word - exuberant.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/03 - Word - exuberant.jpg",
+     "activity": "Ten Words",
+     "label": "exuberant",
+     "bytes": 27475
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/04 - Word - genial.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/04 - Word - genial.jpg",
+     "activity": "Ten Words",
+     "label": "genial",
+     "bytes": 27169
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/05 - Word - doleful.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/05 - Word - doleful.jpg",
+     "activity": "Ten Words",
+     "label": "doleful",
+     "bytes": 27537
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/06 - Word - valor.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/06 - Word - valor.jpg",
+     "activity": "Ten Words",
+     "label": "valor",
+     "bytes": 25637
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/07 - Word - retribution.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/07 - Word - retribution.jpg",
+     "activity": "Ten Words",
+     "label": "retribution",
+     "bytes": 25910
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/08 - Word - sentinel.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/08 - Word - sentinel.jpg",
+     "activity": "Ten Words",
+     "label": "sentinel",
+     "bytes": 24981
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/09 - Word - dowry.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/09 - Word - dowry.jpg",
+     "activity": "Ten Words",
+     "label": "dowry",
+     "bytes": 26293
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/10 - Word - parsimony.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/10 - Word - parsimony.jpg",
+     "activity": "Ten Words",
+     "label": "parsimony",
+     "bytes": 26811
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-the-story-house.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "The Story House",
+   "folder": "Week 1/Lesson 4 - The Story House",
+   "combined": {
+    "path": "Week 1/Lesson 4 - The Story House/Lesson 4 - all cards.pdf",
+    "bytes": 220640
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - The Story House/Header/01 - Header.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Story House/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "the dark-beamed hall of an English house of about 1900, seven closed panelled doors, lamplight under each, an empty chair at the end",
+     "bytes": 201619
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Story House/Walk/01 - Sign - The Monkey's.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Story House/Walk/01 - Sign - The Monkey's.jpg",
+     "activity": "The Story House",
+     "label": "The Monkey’s Paw",
+     "bytes": 17753
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Story House/Walk/02 - Sign - The Cask of.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Story House/Walk/02 - Sign - The Cask of.jpg",
+     "activity": "The Story House",
+     "label": "The Cask of Amontillado",
+     "bytes": 17987
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Story House/Walk/03 - Sign - An Occurrenc.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Story House/Walk/03 - Sign - An Occurrenc.jpg",
+     "activity": "The Story House",
+     "label": "An Occurrence at Owl Creek Bridge",
+     "bytes": 19276
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Story House/Walk/04 - Sign - The Gift of.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Story House/Walk/04 - Sign - The Gift of.jpg",
+     "activity": "The Story House",
+     "label": "The Gift of the Magi",
+     "bytes": 17572
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Story House/Walk/05 - Sign - The Lady, or.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Story House/Walk/05 - Sign - The Lady, or.jpg",
+     "activity": "The Story House",
+     "label": "The Lady, or the Tiger?",
+     "bytes": 17786
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Story House/Walk/06 - Sign - The Necklace.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Story House/Walk/06 - Sign - The Necklace.jpg",
+     "activity": "The Story House",
+     "label": "The Necklace",
+     "bytes": 16767
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Story House/Walk/07 - Sign - The Machine.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Story House/Walk/07 - Sign - The Machine.jpg",
+     "activity": "The Story House",
+     "label": "The Machine Stops",
+     "bytes": 17076
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Story House/Walk/08 - Passage - Paw.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Story House/Walk/08 - Passage - Paw.jpg",
+     "activity": "The Story House",
+     "label": null,
+     "bytes": 23249
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Story House/Walk/09 - Passage - Cask.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Story House/Walk/09 - Passage - Cask.jpg",
+     "activity": "The Story House",
+     "label": null,
+     "bytes": 24661
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Story House/Walk/10 - Passage - Owl.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Story House/Walk/10 - Passage - Owl.jpg",
+     "activity": "The Story House",
+     "label": null,
+     "bytes": 24935
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Story House/Walk/11 - Passage - Magi.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Story House/Walk/11 - Passage - Magi.jpg",
+     "activity": "The Story House",
+     "label": null,
+     "bytes": 23815
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Story House/Walk/12 - Passage - Necklace.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Story House/Walk/12 - Passage - Necklace.jpg",
+     "activity": "The Story House",
+     "label": null,
+     "bytes": 23014
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Story House/Walk/13 - Passage - Machine.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Story House/Walk/13 - Passage - Machine.jpg",
+     "activity": "The Story House",
+     "label": null,
+     "bytes": 23215
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-three-wishes.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "Three Wishes",
+   "folder": "Week 2/Lesson 1 - Three Wishes",
+   "combined": {
+    "path": "Week 2/Lesson 1 - Three Wishes/Lesson 1 - all cards.pdf",
+    "bytes": 259605
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - Three Wishes/Header/01 - Header.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Three Wishes/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "a small English parlour at night, a fire burning, blinds drawn, rain on the window",
+     "bytes": 244151
+    },
+    {
+     "path": "Week 2/Lesson 1 - Three Wishes/Sort the/01 - Sign - A danger fro.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Three Wishes/Sort the/01 - Sign - A danger fro.jpg",
+     "activity": "Sort the Details",
+     "label": "A danger from outside",
+     "bytes": 18181
+    },
+    {
+     "path": "Week 2/Lesson 1 - Three Wishes/Sort the/02 - Sign - A warning fr.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Three Wishes/Sort the/02 - Sign - A warning fr.jpg",
+     "activity": "Sort the Details",
+     "label": "A warning from someone who knows",
+     "bytes": 17925
+    },
+    {
+     "path": "Week 2/Lesson 1 - Three Wishes/Sort the/03 - Sign - A habit to w.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Three Wishes/Sort the/03 - Sign - A habit to w.jpg",
+     "activity": "Sort the Details",
+     "label": "A habit to watch in a character",
+     "bytes": 17258
+    },
+    {
+     "path": "Week 2/Lesson 1 - Three Wishes/Sort the/04 - Sign - Only the sce.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Three Wishes/Sort the/04 - Sign - Only the sce.jpg",
+     "activity": "Sort the Details",
+     "label": "Only the scene: no hint",
+     "bytes": 16760
+    },
+    {
+     "path": "Week 2/Lesson 1 - Three Wishes/Sort the/05 - Moment 1 - the night.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Three Wishes/Sort the/05 - Moment 1 - the night.jpg",
+     "activity": "Sort the Details",
+     "label": "the night was cold and wet",
+     "bytes": 18736
+    },
+    {
+     "path": "Week 2/Lesson 1 - Three Wishes/Sort the/06 - Moment 2 - heavy.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Three Wishes/Sort the/06 - Moment 2 - heavy.jpg",
+     "activity": "Sort the Details",
+     "label": "heavy footsteps came toward the door",
+     "bytes": 19946
+    },
+    {
+     "path": "Week 2/Lesson 1 - Three Wishes/Sort the/07 - Moment 3 - wish for.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Three Wishes/Sort the/07 - Moment 3 - wish for.jpg",
+     "activity": "Sort the Details",
+     "label": "wish for something sensible",
+     "bytes": 19566
+    },
+    {
+     "path": "Week 2/Lesson 1 - Three Wishes/Sort the/08 - Moment 4 - I warn yo.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Three Wishes/Sort the/08 - Moment 4 - I warn yo.jpg",
+     "activity": "Sort the Details",
+     "label": "I warn you of the consequences",
+     "bytes": 19675
+    },
+    {
+     "path": "Week 2/Lesson 1 - Three Wishes/Sort the/09 - Moment 5 - I threw i.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Three Wishes/Sort the/09 - Moment 5 - I threw i.jpg",
+     "activity": "Sort the Details",
+     "label": "I threw it on the fire",
+     "bytes": 18634
+    },
+    {
+     "path": "Week 2/Lesson 1 - Three Wishes/Sort the/10 - Moment 6 - putting h.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Three Wishes/Sort the/10 - Moment 6 - putting h.jpg",
+     "activity": "Sort the Details",
+     "label": "putting his king into such sharp and unnecessary perils",
+     "bytes": 19772
+    },
+    {
+     "path": "Week 2/Lesson 1 - Three Wishes/Sort the/11 - Moment 7 - having se.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Three Wishes/Sort the/11 - Moment 7 - having se.jpg",
+     "activity": "Sort the Details",
+     "label": "having seen a fatal mistake after it was too late",
+     "bytes": 19702
+    },
+    {
+     "path": "Week 2/Lesson 1 - Three Wishes/Sort the/12 - Moment 8 - the.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Three Wishes/Sort the/12 - Moment 8 - the.jpg",
+     "activity": "Sort the Details",
+     "label": "the white-haired old lady knitting placidly by the fire",
+     "bytes": 20409
+    },
+    {
+     "path": "Week 2/Lesson 1 - Three Wishes/Sort the/13 - Moment 9 - stood a.pdf",
+     "thumb": "th/Week 2/Lesson 1 - Three Wishes/Sort the/13 - Moment 9 - stood a.jpg",
+     "activity": "Sort the Details",
+     "label": "stood a small copper kettle on the fire",
+     "bytes": 18895
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-the-third-wish.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "The Third Wish",
+   "folder": "Week 2/Lesson 2 - The Third Wish",
+   "combined": {
+    "path": "Week 2/Lesson 2 - The Third Wish/Lesson 2 - all cards.pdf",
+    "bytes": 242120
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2 - The Third Wish/Header/01 - Header.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Third Wish/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "a quiet English street at night, a single street lamp, a closed front door and a gate",
+     "bytes": 230223
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Third Wish/What Followed/01 - Sign - After the fi.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Third Wish/What Followed/01 - Sign - After the fi.jpg",
+     "activity": "What Followed Each Wish",
+     "label": "After the first wish",
+     "bytes": 16533
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Third Wish/What Followed/02 - Sign - After the se.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Third Wish/What Followed/02 - Sign - After the se.jpg",
+     "activity": "What Followed Each Wish",
+     "label": "After the second wish",
+     "bytes": 17232
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Third Wish/What Followed/03 - Sign - After the th.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Third Wish/What Followed/03 - Sign - After the th.jpg",
+     "activity": "What Followed Each Wish",
+     "label": "After the third wish",
+     "bytes": 16928
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Third Wish/What Followed/04 - Moment 1 - they wish.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Third Wish/What Followed/04 - Moment 1 - they wish.jpg",
+     "activity": "What Followed Each Wish",
+     "label": "they wish to present you with a certain sum as compensation",
+     "bytes": 19404
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Third Wish/What Followed/05 - Moment 2 - Maw and.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Third Wish/What Followed/05 - Moment 2 - Maw and.jpg",
+     "activity": "What Followed Each Wish",
+     "label": "Maw and Meggins disclaim all responsibility",
+     "bytes": 19815
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Third Wish/What Followed/06 - Moment 3 - A perfect.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Third Wish/What Followed/06 - Moment 3 - A perfect.jpg",
+     "activity": "What Followed Each Wish",
+     "label": "A perfect fusillade of knocks reverberated through the house",
+     "bytes": 20217
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Third Wish/What Followed/07 - Moment 4 - There was.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Third Wish/What Followed/07 - Moment 4 - There was.jpg",
+     "activity": "What Followed Each Wish",
+     "label": "There was another knock, and another.",
+     "bytes": 18249
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Third Wish/What Followed/08 - Moment 5 - The knock.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Third Wish/What Followed/08 - Moment 5 - The knock.jpg",
+     "activity": "What Followed Each Wish",
+     "label": "The knocking ceased suddenly",
+     "bytes": 19240
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Third Wish/What Followed/09 - Moment 6 - shone on.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Third Wish/What Followed/09 - Moment 6 - shone on.jpg",
+     "activity": "What Followed Each Wish",
+     "label": "shone on a quiet and deserted road",
+     "bytes": 18137
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 2/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 2/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 263703
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Header/01 - Header.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A plain wooden desk by a window at night, with a lamp, a sheet of paper and a pen",
+     "bytes": 243806
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/01 - Word - credulity.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/01 - Word - credulity.jpg",
+     "activity": "Ten Words",
+     "label": "credulity",
+     "bytes": 25564
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/02 - Word - doughty.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/02 - Word - doughty.jpg",
+     "activity": "Ten Words",
+     "label": "doughty",
+     "bytes": 27135
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/03 - Word - furtively.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/03 - Word - furtively.jpg",
+     "activity": "Ten Words",
+     "label": "furtively",
+     "bytes": 27923
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/04 - Word - prosaic.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/04 - Word - prosaic.jpg",
+     "activity": "Ten Words",
+     "label": "prosaic",
+     "bytes": 27004
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/05 - Word - avaricious.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/05 - Word - avaricious.jpg",
+     "activity": "Ten Words",
+     "label": "avaricious",
+     "bytes": 28104
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/06 - Word - sinister.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/06 - Word - sinister.jpg",
+     "activity": "Ten Words",
+     "label": "sinister",
+     "bytes": 25823
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/07 - Word - apathy.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/07 - Word - apathy.jpg",
+     "activity": "Ten Words",
+     "label": "apathy",
+     "bytes": 25633
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/08 - Word - aghast.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/08 - Word - aghast.jpg",
+     "activity": "Ten Words",
+     "label": "aghast",
+     "bytes": 26853
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/09 - Word - fusillade.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/09 - Word - fusillade.jpg",
+     "activity": "Ten Words",
+     "label": "fusillade",
+     "bytes": 25360
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/10 - Word - reverberate.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/10 - Word - reverberate.jpg",
+     "activity": "Ten Words",
+     "label": "reverberate",
+     "bytes": 25078
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-laburnam-villa.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "Laburnam Villa",
+   "folder": "Week 2/Lesson 4 - Laburnam Villa",
+   "combined": {
+    "path": "Week 2/Lesson 4 - Laburnam Villa/Lesson 4 - all cards.pdf",
+    "bytes": 249671
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - Laburnam Villa/Header/01 - Header.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Laburnam Villa/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "a small parlour in an English house at night, a fire in the grate, a window with rain on it, a closed door",
+     "bytes": 231889
+    },
+    {
+     "path": "Week 2/Lesson 4 - Laburnam Villa/Walk/01 - Sign - The hearth.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Laburnam Villa/Walk/01 - Sign - The hearth.jpg",
+     "activity": "Laburnam Villa",
+     "label": "The hearth",
+     "bytes": 16661
+    },
+    {
+     "path": "Week 2/Lesson 4 - Laburnam Villa/Walk/02 - Sign - The table.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Laburnam Villa/Walk/02 - Sign - The table.jpg",
+     "activity": "Laburnam Villa",
+     "label": "The table",
+     "bytes": 17204
+    },
+    {
+     "path": "Week 2/Lesson 4 - Laburnam Villa/Walk/03 - Sign - The window.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Laburnam Villa/Walk/03 - Sign - The window.jpg",
+     "activity": "Laburnam Villa",
+     "label": "The window",
+     "bytes": 17094
+    },
+    {
+     "path": "Week 2/Lesson 4 - Laburnam Villa/Walk/04 - Sign - The stairs.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Laburnam Villa/Walk/04 - Sign - The stairs.jpg",
+     "activity": "Laburnam Villa",
+     "label": "The stairs",
+     "bytes": 16666
+    },
+    {
+     "path": "Week 2/Lesson 4 - Laburnam Villa/Walk/05 - Sign - The front do.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Laburnam Villa/Walk/05 - Sign - The front do.jpg",
+     "activity": "Laburnam Villa",
+     "label": "The front door",
+     "bytes": 16909
+    },
+    {
+     "path": "Week 2/Lesson 4 - Laburnam Villa/Walk/06 - Sign - The gate.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Laburnam Villa/Walk/06 - Sign - The gate.jpg",
+     "activity": "Laburnam Villa",
+     "label": "The gate",
+     "bytes": 17162
+    },
+    {
+     "path": "Week 2/Lesson 4 - Laburnam Villa/Walk/07 - Passage - Hearth.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Laburnam Villa/Walk/07 - Passage - Hearth.jpg",
+     "activity": "Laburnam Villa",
+     "label": null,
+     "bytes": 21925
+    },
+    {
+     "path": "Week 2/Lesson 4 - Laburnam Villa/Walk/08 - Passage - Table.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Laburnam Villa/Walk/08 - Passage - Table.jpg",
+     "activity": "Laburnam Villa",
+     "label": null,
+     "bytes": 23248
+    },
+    {
+     "path": "Week 2/Lesson 4 - Laburnam Villa/Walk/09 - Passage - Window.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Laburnam Villa/Walk/09 - Passage - Window.jpg",
+     "activity": "Laburnam Villa",
+     "label": null,
+     "bytes": 22214
+    },
+    {
+     "path": "Week 2/Lesson 4 - Laburnam Villa/Walk/10 - Passage - Stairs.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Laburnam Villa/Walk/10 - Passage - Stairs.jpg",
+     "activity": "Laburnam Villa",
+     "label": null,
+     "bytes": 23101
+    },
+    {
+     "path": "Week 2/Lesson 4 - Laburnam Villa/Walk/11 - Passage - Stairs.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Laburnam Villa/Walk/11 - Passage - Stairs.jpg",
+     "activity": "Laburnam Villa",
+     "label": null,
+     "bytes": 21392
+    },
+    {
+     "path": "Week 2/Lesson 4 - Laburnam Villa/Walk/12 - Passage - Door.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Laburnam Villa/Walk/12 - Passage - Door.jpg",
+     "activity": "Laburnam Villa",
+     "label": null,
+     "bytes": 23053
+    },
+    {
+     "path": "Week 2/Lesson 4 - Laburnam Villa/Walk/13 - Passage - Gate.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Laburnam Villa/Walk/13 - Passage - Gate.jpg",
+     "activity": "Laburnam Villa",
+     "label": null,
+     "bytes": 22082
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-the-kings-arena.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "The King's Arena",
+   "folder": "Week 3/Lesson 1 - The King's Arena",
+   "combined": {
+    "path": "Week 3/Lesson 1 - The King's Arena/Lesson 1 - all cards.pdf",
+    "bytes": 288298
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 1 - The King's Arena/Header/01 - Header.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The King's Arena/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "the empty sand floor of a walled stone arena, galleries all round, two matching doors in the far wall",
+     "bytes": 274326
+    },
+    {
+     "path": "Week 3/Lesson 1 - The King's Arena/The Arena/01 - Sign - The two door.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The King's Arena/The Arena/01 - Sign - The two door.jpg",
+     "activity": "The Arena, Drawn",
+     "label": "The two doors",
+     "bytes": 16720
+    },
+    {
+     "path": "Week 3/Lesson 1 - The King's Arena/The Arena/02 - Sign - Where the ac.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The King's Arena/The Arena/02 - Sign - Where the ac.jpg",
+     "activity": "The Arena, Drawn",
+     "label": "Where the accused enters",
+     "bytes": 17352
+    },
+    {
+     "path": "Week 3/Lesson 1 - The King's Arena/The Arena/03 - Sign - The king's s.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The King's Arena/The Arena/03 - Sign - The king's s.jpg",
+     "activity": "The Arena, Drawn",
+     "label": "The king’s seat",
+     "bytes": 16985
+    },
+    {
+     "path": "Week 3/Lesson 1 - The King's Arena/The Arena/04 - Sign - The gallerie.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The King's Arena/The Arena/04 - Sign - The gallerie.jpg",
+     "activity": "The Arena, Drawn",
+     "label": "The galleries",
+     "bytes": 16971
+    },
+    {
+     "path": "Week 3/Lesson 1 - The King's Arena/The Arena/05 - Moment 1 - sat high.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The King's Arena/The Arena/05 - Moment 1 - sat high.jpg",
+     "activity": "The Arena, Drawn",
+     "label": "sat high up on his throne of royal state on one side of the arena",
+     "bytes": 19392
+    },
+    {
+     "path": "Week 3/Lesson 1 - The King's Arena/The Arena/06 - Moment 2 - the accus.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The King's Arena/The Arena/06 - Moment 2 - the accus.jpg",
+     "activity": "The Arena, Drawn",
+     "label": "the accused subject stepped out into the amphitheatre",
+     "bytes": 19325
+    },
+    {
+     "path": "Week 3/Lesson 1 - The King's Arena/The Arena/07 - Moment 3 - two doors.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The King's Arena/The Arena/07 - Moment 3 - two doors.jpg",
+     "activity": "The Arena, Drawn",
+     "label": "two doors, exactly alike and side by side",
+     "bytes": 19252
+    },
+    {
+     "path": "Week 3/Lesson 1 - The King's Arena/The Arena/08 - Moment 4 - When all.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The King's Arena/The Arena/08 - Moment 4 - When all.jpg",
+     "activity": "The Arena, Drawn",
+     "label": "When all the people had assembled in the galleries",
+     "bytes": 19327
+    },
+    {
+     "path": "Week 3/Lesson 1 - The King's Arena/The Arena/09 - Moment 5 - walk.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The King's Arena/The Arena/09 - Moment 5 - walk.jpg",
+     "activity": "The Arena, Drawn",
+     "label": "walk directly to these doors and open one of them",
+     "bytes": 19900
+    },
+    {
+     "path": "Week 3/Lesson 1 - The King's Arena/The Arena/10 - Moment 6 - the peopl.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The King's Arena/The Arena/10 - Moment 6 - the peopl.jpg",
+     "activity": "The Arena, Drawn",
+     "label": "the people shouted glad hurrahs",
+     "bytes": 18987
+    },
+    {
+     "path": "Week 3/Lesson 1 - The King's Arena/The Arena/11 - Moment 7 - he gave a.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The King's Arena/The Arena/11 - Moment 7 - he gave a.jpg",
+     "activity": "The Arena, Drawn",
+     "label": "he gave a signal",
+     "bytes": 18041
+    },
+    {
+     "path": "Week 3/Lesson 1 - The King's Arena/The Arena/12 - Moment 8 - a door.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The King's Arena/The Arena/12 - Moment 8 - a door.jpg",
+     "activity": "The Arena, Drawn",
+     "label": "a door beneath him opened",
+     "bytes": 18422
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-which-door.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "Which Door?",
+   "folder": "Week 3/Lesson 2 - Which Door",
+   "combined": {
+    "path": "Week 3/Lesson 2 - Which Door/Lesson 2 - all cards.pdf",
+    "bytes": 258096
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 2 - Which Door/Header/01 - Header.pdf",
+     "thumb": "th/Week 3/Lesson 2 - Which Door/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "a cushioned stone parapet above an arena, two matching doors far below",
+     "bytes": 244324
+    },
+    {
+     "path": "Week 3/Lesson 2 - Which Door/Which Way the/01 - Sign - Her love win.pdf",
+     "thumb": "th/Week 3/Lesson 2 - Which Door/Which Way the/01 - Sign - Her love win.jpg",
+     "activity": "Which Way the Line Points",
+     "label": "Her love wins: the lady",
+     "bytes": 18955
+    },
+    {
+     "path": "Week 3/Lesson 2 - Which Door/Which Way the/02 - Sign - Her jealousy.pdf",
+     "thumb": "th/Week 3/Lesson 2 - Which Door/Which Way the/02 - Sign - Her jealousy.jpg",
+     "activity": "Which Way the Line Points",
+     "label": "Her jealousy wins: the tiger",
+     "bytes": 19443
+    },
+    {
+     "path": "Week 3/Lesson 2 - Which Door/Which Way the/03 - Moment 1 - started i.pdf",
+     "thumb": "th/Week 3/Lesson 2 - Which Door/Which Way the/03 - Moment 1 - started i.jpg",
+     "activity": "Which Way the Line Points",
+     "label": "started in wild horror, and covered her face with her hands",
+     "bytes": 18911
+    },
+    {
+     "path": "Week 3/Lesson 2 - Which Door/Which Way the/04 - Moment 2 - Her decis.pdf",
+     "thumb": "th/Week 3/Lesson 2 - Which Door/Which Way the/04 - Moment 2 - Her decis.jpg",
+     "activity": "Which Way the Line Points",
+     "label": "Her decision had been indicated in an instant, but it had been made after days and nights of anguished deliberation",
+     "bytes": 20393
+    },
+    {
+     "path": "Week 3/Lesson 2 - Which Door/Which Way the/05 - Moment 3 - And yet t.pdf",
+     "thumb": "th/Week 3/Lesson 2 - Which Door/Which Way the/05 - Moment 3 - And yet t.jpg",
+     "activity": "Which Way the Line Points",
+     "label": "And yet, that awful tiger, those shrieks, that blood!",
+     "bytes": 20554
+    },
+    {
+     "path": "Week 3/Lesson 2 - Which Door/Which Way the/06 - Moment 4 - she loved.pdf",
+     "thumb": "th/Week 3/Lesson 2 - Which Door/Which Way the/06 - Moment 4 - she loved.jpg",
+     "activity": "Which Way the Line Points",
+     "label": "she loved him with an ardor that had enough of barbarism in it to make it exceedingly warm and strong",
+     "bytes": 21379
+    },
+    {
+     "path": "Week 3/Lesson 2 - Which Door/Which Way the/07 - Moment 5 - she hated.pdf",
+     "thumb": "th/Week 3/Lesson 2 - Which Door/Which Way the/07 - Moment 5 - she hated.jpg",
+     "activity": "Which Way the Line Points",
+     "label": "she hated the woman who blushed and trembled behind that silent door",
+     "bytes": 19581
+    },
+    {
+     "path": "Week 3/Lesson 2 - Which Door/Which Way the/08 - Moment 6 - But how m.pdf",
+     "thumb": "th/Week 3/Lesson 2 - Which Door/Which Way the/08 - Moment 6 - But how m.jpg",
+     "activity": "Which Way the Line Points",
+     "label": "But how much oftener had she seen him at the other door!",
+     "bytes": 19856
+    },
+    {
+     "path": "Week 3/Lesson 2 - Which Door/Which Way the/09 - Moment 7 - Would it.pdf",
+     "thumb": "th/Week 3/Lesson 2 - Which Door/Which Way the/09 - Moment 7 - Would it.jpg",
+     "activity": "Which Way the Line Points",
+     "label": "Would it not be better for him to die at once, and go to wait for her in the blessed regions of semi-barbaric futurity?",
+     "bytes": 21245
+    },
+    {
+     "path": "Week 3/Lesson 2 - Which Door/Which Way the/10 - Moment 8 - had she.pdf",
+     "thumb": "th/Week 3/Lesson 2 - Which Door/Which Way the/10 - Moment 8 - had she.jpg",
+     "activity": "Which Way the Line Points",
+     "label": "had she gnashed her teeth, and torn her hair",
+     "bytes": 17917
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 3/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 3/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 243526
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Header/01 - Header.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "a plain wooden writing desk by a small arched window, a quill and loose sheets",
+     "bytes": 223892
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/01 - Word - barbaric.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/01 - Word - barbaric.jpg",
+     "activity": "Ten Words",
+     "label": "barbaric",
+     "bytes": 25455
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/02 - Word - incorruptible.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/02 - Word - incorruptible.jpg",
+     "activity": "Ten Words",
+     "label": "incorruptible",
+     "bytes": 27560
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/03 - Word - imperious.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/03 - Word - imperious.jpg",
+     "activity": "Ten Words",
+     "label": "imperious",
+     "bytes": 27415
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/04 - Word - devious.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/04 - Word - devious.jpg",
+     "activity": "Ten Words",
+     "label": "devious",
+     "bytes": 26901
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/05 - Word - moiety.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/05 - Word - moiety.jpg",
+     "activity": "Ten Words",
+     "label": "moiety",
+     "bytes": 23991
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/06 - Word - deliberation.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/06 - Word - deliberation.jpg",
+     "activity": "Ten Words",
+     "label": "deliberation",
+     "bytes": 24645
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/07 - Word - impartial.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/07 - Word - impartial.jpg",
+     "activity": "Ten Words",
+     "label": "impartial",
+     "bytes": 26596
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/08 - Word - emanate.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/08 - Word - emanate.jpg",
+     "activity": "Ten Words",
+     "label": "emanate",
+     "bytes": 24603
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/09 - Word - fervid.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/09 - Word - fervid.jpg",
+     "activity": "Ten Words",
+     "label": "fervid",
+     "bytes": 27164
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/10 - Word - aspire.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/10 - Word - aspire.jpg",
+     "activity": "Ten Words",
+     "label": "aspire",
+     "bytes": 26205
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-two-doors.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "Two Doors",
+   "folder": "Week 3/Lesson 4 - Two Doors",
+   "combined": {
+    "path": "Week 3/Lesson 4 - Two Doors/Lesson 4 - all cards.pdf",
+    "bytes": 296111
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 4 - Two Doors/Header/01 - Header.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Two Doors/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "two matching closed wooden doors in a high stone wall at the end of an empty sand arena",
+     "bytes": 282646
+    },
+    {
+     "path": "Week 3/Lesson 4 - Two Doors/Walk/01 - Sign - The arena wa.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Two Doors/Walk/01 - Sign - The arena wa.jpg",
+     "activity": "The King’s Arena",
+     "label": "The arena wall",
+     "bytes": 17720
+    },
+    {
+     "path": "Week 3/Lesson 4 - Two Doors/Walk/02 - Sign - The gallery.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Two Doors/Walk/02 - Sign - The gallery.jpg",
+     "activity": "The King’s Arena",
+     "label": "The gallery",
+     "bytes": 18134
+    },
+    {
+     "path": "Week 3/Lesson 4 - Two Doors/Walk/03 - Sign - The royal se.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Two Doors/Walk/03 - Sign - The royal se.jpg",
+     "activity": "The King’s Arena",
+     "label": "The royal seat",
+     "bytes": 17652
+    },
+    {
+     "path": "Week 3/Lesson 4 - Two Doors/Walk/04 - Sign - The two door.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Two Doors/Walk/04 - Sign - The two door.jpg",
+     "activity": "The King’s Arena",
+     "label": "The two doors",
+     "bytes": 17505
+    },
+    {
+     "path": "Week 3/Lesson 4 - Two Doors/Walk/05 - Passage - Arena.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Two Doors/Walk/05 - Passage - Arena.jpg",
+     "activity": "The King’s Arena",
+     "label": null,
+     "bytes": 23210
+    },
+    {
+     "path": "Week 3/Lesson 4 - Two Doors/Walk/06 - Passage - Gallery.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Two Doors/Walk/06 - Passage - Gallery.jpg",
+     "activity": "The King’s Arena",
+     "label": null,
+     "bytes": 22526
+    },
+    {
+     "path": "Week 3/Lesson 4 - Two Doors/Walk/07 - Passage - Seat.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Two Doors/Walk/07 - Passage - Seat.jpg",
+     "activity": "The King’s Arena",
+     "label": null,
+     "bytes": 23161
+    },
+    {
+     "path": "Week 3/Lesson 4 - Two Doors/Walk/08 - Passage - Doors.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Two Doors/Walk/08 - Passage - Doors.jpg",
+     "activity": "The King’s Arena",
+     "label": null,
+     "bytes": 23057
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-a-thousand-injuries.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "A Thousand Injuries",
+   "folder": "Week 4/Lesson 1 - A Thousand",
+   "combined": {
+    "path": "Week 4/Lesson 1 - A Thousand/Lesson 1 - all cards.pdf",
+    "bytes": 459555
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 1 - A Thousand/Header/01 - Header.pdf",
+     "thumb": "th/Week 4/Lesson 1 - A Thousand/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "a narrow stone street in an Italian city at dusk in carnival season, paper lanterns overhead, confetti and a dropped black mask on the paving",
+     "bytes": 259402
+    },
+    {
+     "path": "Week 4/Lesson 1 - A Thousand/Cover/01 - Cover - The Cask of.pdf",
+     "thumb": "th/Week 4/Lesson 1 - A Thousand/Cover/01 - Cover - The Cask of.jpg",
+     "activity": "Read",
+     "label": "The Cask of Amontillado",
+     "bytes": 206199
+    },
+    {
+     "path": "Week 4/Lesson 1 - A Thousand/On His Word or/01 - Sign - On his word.pdf",
+     "thumb": "th/Week 4/Lesson 1 - A Thousand/On His Word or/01 - Sign - On his word.jpg",
+     "activity": "On His Word, or in the Scene",
+     "label": "On his word alone",
+     "bytes": 17633
+    },
+    {
+     "path": "Week 4/Lesson 1 - A Thousand/On His Word or/02 - Sign - Said or done.pdf",
+     "thumb": "th/Week 4/Lesson 1 - A Thousand/On His Word or/02 - Sign - Said or done.jpg",
+     "activity": "On His Word, or in the Scene",
+     "label": "Said or done in the scene",
+     "bytes": 17256
+    },
+    {
+     "path": "Week 4/Lesson 1 - A Thousand/On His Word or/03 - Moment 1 - thousand.pdf",
+     "thumb": "th/Week 4/Lesson 1 - A Thousand/On His Word or/03 - Moment 1 - thousand.jpg",
+     "activity": "On His Word, or in the Scene",
+     "label": "thousand injuries of Fortunato I had borne as I best could",
+     "bytes": 18988
+    },
+    {
+     "path": "Week 4/Lesson 1 - A Thousand/On His Word or/04 - Moment 2 - neither b.pdf",
+     "thumb": "th/Week 4/Lesson 1 - A Thousand/On His Word or/04 - Moment 2 - neither b.jpg",
+     "activity": "On His Word, or in the Scene",
+     "label": "neither by word nor deed had I given Fortunato cause to doubt my good will",
+     "bytes": 20900
+    },
+    {
+     "path": "Week 4/Lesson 1 - A Thousand/On His Word or/05 - Moment 3 - he was a.pdf",
+     "thumb": "th/Week 4/Lesson 1 - A Thousand/On His Word or/05 - Moment 3 - he was a.jpg",
+     "activity": "On His Word, or in the Scene",
+     "label": "he was a man to be respected and even feared",
+     "bytes": 20020
+    },
+    {
+     "path": "Week 4/Lesson 1 - A Thousand/On His Word or/06 - Moment 4 - when he.pdf",
+     "thumb": "th/Week 4/Lesson 1 - A Thousand/On His Word or/06 - Moment 4 - when he.jpg",
+     "activity": "On His Word, or in the Scene",
+     "label": "when he ventured upon insult, I vowed revenge",
+     "bytes": 19201
+    },
+    {
+     "path": "Week 4/Lesson 1 - A Thousand/On His Word or/07 - Moment 5 - Luchesi.pdf",
+     "thumb": "th/Week 4/Lesson 1 - A Thousand/On His Word or/07 - Moment 5 - Luchesi.jpg",
+     "activity": "On His Word, or in the Scene",
+     "label": "Luchesi cannot tell Amontillado from Sherry.",
+     "bytes": 19816
+    },
+    {
+     "path": "Week 4/Lesson 1 - A Thousand/On His Word or/08 - Moment 6 - Let us go.pdf",
+     "thumb": "th/Week 4/Lesson 1 - A Thousand/On His Word or/08 - Moment 6 - Let us go.jpg",
+     "activity": "On His Word, or in the Scene",
+     "label": "Let us go, nevertheless. The cold is merely nothing.",
+     "bytes": 19551
+    },
+    {
+     "path": "Week 4/Lesson 1 - A Thousand/On His Word or/09 - Moment 7 - Thus.pdf",
+     "thumb": "th/Week 4/Lesson 1 - A Thousand/On His Word or/09 - Moment 7 - Thus.jpg",
+     "activity": "On His Word, or in the Scene",
+     "label": "Thus speaking, Fortunato possessed himself of my arm.",
+     "bytes": 20048
+    },
+    {
+     "path": "Week 4/Lesson 1 - A Thousand/On His Word or/10 - Moment 8 - And I to.pdf",
+     "thumb": "th/Week 4/Lesson 1 - A Thousand/On His Word or/10 - Moment 8 - And I to.jpg",
+     "activity": "On His Word, or in the Scene",
+     "label": "And I to your long life.",
+     "bytes": 18929
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-in-pace-requiescat.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "In Pace Requiescat",
+   "folder": "Week 4/Lesson 2 - In Pace Requiescat",
+   "combined": {
+    "path": "Week 4/Lesson 2 - In Pace Requiescat/Lesson 2 - all cards.pdf",
+    "bytes": 397082
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 2 - In Pace Requiescat/Header/01 - Header.pdf",
+     "thumb": "th/Week 4/Lesson 2 - In Pace Requiescat/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "a low vaulted wine cellar with rows of oak casks along stone walls, lit by one torch",
+     "bytes": 210007
+    },
+    {
+     "path": "Week 4/Lesson 2 - In Pace Requiescat/Cover/01 - Cover - The Cask of.pdf",
+     "thumb": "th/Week 4/Lesson 2 - In Pace Requiescat/Cover/01 - Cover - The Cask of.jpg",
+     "activity": "Read",
+     "label": "The Cask of Amontillado",
+     "bytes": 204826
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 4/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 4/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 183835
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Header/01 - Header.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A writing desk in an Italian study with a quill, an inkpot, loose sheets, a candle and a glass of sherry",
+     "bytes": 164304
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/01 - Word - impunity.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/01 - Word - impunity.jpg",
+     "activity": "Ten Words",
+     "label": "impunity",
+     "bytes": 25338
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/02 - Word - immolation.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/02 - Word - immolation.jpg",
+     "activity": "Ten Words",
+     "label": "immolation",
+     "bytes": 24400
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/03 - Word - accost.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/03 - Word - accost.jpg",
+     "activity": "Ten Words",
+     "label": "accost",
+     "bytes": 27213
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/04 - Word - virtuoso.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/04 - Word - virtuoso.jpg",
+     "activity": "Ten Words",
+     "label": "virtuoso",
+     "bytes": 28054
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/05 - Word - imposture.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/05 - Word - imposture.jpg",
+     "activity": "Ten Words",
+     "label": "imposture",
+     "bytes": 25718
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/06 - Word - preclude.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/06 - Word - preclude.jpg",
+     "activity": "Ten Words",
+     "label": "preclude",
+     "bytes": 26336
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/07 - Word - abscond.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/07 - Word - abscond.jpg",
+     "activity": "Ten Words",
+     "label": "abscond",
+     "bytes": 26349
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/08 - Word - catacomb.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/08 - Word - catacomb.jpg",
+     "activity": "Ten Words",
+     "label": "catacomb",
+     "bytes": 26943
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/09 - Word - ignoramus.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/09 - Word - ignoramus.jpg",
+     "activity": "Ten Words",
+     "label": "ignoramus",
+     "bytes": 24649
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/10 - Word - wont.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/10 - Word - wont.jpg",
+     "activity": "Ten Words",
+     "label": "wont",
+     "bytes": 26027
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-the-vaults.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "The Vaults",
+   "folder": "Week 4/Lesson 4 - The Vaults",
+   "combined": {
+    "path": "Week 4/Lesson 4 - The Vaults/Lesson 4 - all cards.pdf",
+    "bytes": 190780
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 4 - The Vaults/Header/01 - Header.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Vaults/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A winding stone staircase turning down into a dim vault, lit by one torch",
+     "bytes": 176089
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Vaults/Walk/01 - Sign - The palazzo.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Vaults/Walk/01 - Sign - The palazzo.jpg",
+     "activity": "The Vaults",
+     "label": "The palazzo",
+     "bytes": 16235
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Vaults/Walk/02 - Sign - The stair.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Vaults/Walk/02 - Sign - The stair.jpg",
+     "activity": "The Vaults",
+     "label": "The stair",
+     "bytes": 15337
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Vaults/Walk/03 - Sign - The nitre.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Vaults/Walk/03 - Sign - The nitre.jpg",
+     "activity": "The Vaults",
+     "label": "The nitre",
+     "bytes": 14892
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Vaults/Walk/04 - Sign - The crypt of.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Vaults/Walk/04 - Sign - The crypt of.jpg",
+     "activity": "The Vaults",
+     "label": "The crypt of bones",
+     "bytes": 16734
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Vaults/Walk/05 - Sign - The niche.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Vaults/Walk/05 - Sign - The niche.jpg",
+     "activity": "The Vaults",
+     "label": "The niche",
+     "bytes": 15199
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Vaults/Walk/06 - Passage - Palazzo.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Vaults/Walk/06 - Passage - Palazzo.jpg",
+     "activity": "The Vaults",
+     "label": null,
+     "bytes": 22424
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Vaults/Walk/07 - Passage - Stair.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Vaults/Walk/07 - Passage - Stair.jpg",
+     "activity": "The Vaults",
+     "label": null,
+     "bytes": 22536
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Vaults/Walk/08 - Passage - Nitre.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Vaults/Walk/08 - Passage - Nitre.jpg",
+     "activity": "The Vaults",
+     "label": null,
+     "bytes": 22258
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Vaults/Walk/09 - Passage - Crypt.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Vaults/Walk/09 - Passage - Crypt.jpg",
+     "activity": "The Vaults",
+     "label": null,
+     "bytes": 23770
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Vaults/Walk/10 - Passage - Niche.pdf",
+     "thumb": "th/Week 4/Lesson 4 - The Vaults/Walk/10 - Passage - Niche.jpg",
+     "activity": "The Vaults",
+     "label": null,
+     "bytes": 21938
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-the-bridge.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "The Bridge",
+   "folder": "Week 5/Lesson 1 - The Bridge",
+   "combined": {
+    "path": "Week 5/Lesson 1 - The Bridge/Lesson 1 - all cards.pdf",
+    "bytes": 542765
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 1 - The Bridge/Header/01 - Header.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Bridge/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A wooden railroad bridge over a swift creek in early morning mist, forest on one bank and a log stockade on the other",
+     "bytes": 267698
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Bridge/Cover/01 - Cover - An.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Bridge/Cover/01 - Cover - An.jpg",
+     "activity": "Read",
+     "label": "An Occurrence at Owl Creek Bridge",
+     "bytes": 282461
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Bridge/What the Clock/01 - Moment 1 - the two.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Bridge/What the Clock/01 - Moment 1 - the two.jpg",
+     "activity": "What the Clock Counts",
+     "label": "the two private soldiers stepped aside and each drew away the plank upon which he had been standing",
+     "bytes": 20700
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Bridge/What the Clock/02 - Moment 2 - How slowl.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Bridge/What the Clock/02 - Moment 2 - How slowl.jpg",
+     "activity": "What the Clock Counts",
+     "label": "How slowly it appeared to move! What a sluggish stream!",
+     "bytes": 21507
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Bridge/What the Clock/03 - Moment 3 - The serge.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Bridge/What the Clock/03 - Moment 3 - The serge.jpg",
+     "activity": "What the Clock Counts",
+     "label": "The sergeant turned to the captain, saluted and placed himself immediately behind that officer",
+     "bytes": 21259
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Bridge/What the Clock/04 - Moment 4 - The.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Bridge/What the Clock/04 - Moment 4 - The.jpg",
+     "activity": "What the Clock Counts",
+     "label": "The intervals of silence grew progressively longer; the delays became maddening.",
+     "bytes": 21558
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Bridge/What the Clock/05 - Moment 5 - He closed.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Bridge/What the Clock/05 - Moment 5 - He closed.jpg",
+     "activity": "What the Clock Counts",
+     "label": "He closed his eyes in order to fix his last thoughts upon his wife and children.",
+     "bytes": 21191
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Bridge/What the Clock/06 - Moment 6 - Its.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Bridge/What the Clock/06 - Moment 6 - Its.jpg",
+     "activity": "What the Clock Counts",
+     "label": "Its recurrence was regular, but as slow as the tolling of a death knell.",
+     "bytes": 20602
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Bridge/What the Clock/07 - Moment 7 - the capta.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Bridge/What the Clock/07 - Moment 7 - the capta.jpg",
+     "activity": "What the Clock Counts",
+     "label": "the captain nodded to the sergeant",
+     "bytes": 18785
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Bridge/What the Clock/08 - Moment 8 - A piece o.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Bridge/What the Clock/08 - Moment 8 - A piece o.jpg",
+     "activity": "What the Clock Counts",
+     "label": "A piece of dancing driftwood caught his attention and his eyes followed it down the current.",
+     "bytes": 20752
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-the-road-home.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "The Road Home",
+   "folder": "Week 5/Lesson 2 - The Road Home",
+   "combined": {
+    "path": "Week 5/Lesson 2 - The Road Home/Lesson 2 - all cards.pdf",
+    "bytes": 630725
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 2 - The Road Home/Header/01 - Header.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Road Home/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A straight, empty forest road at dusk between dark pines, a few stars overhead",
+     "bytes": 246337
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Road Home/Cover/01 - Cover - An.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Road Home/Cover/01 - Cover - An.jpg",
+     "activity": "Read",
+     "label": "An Occurrence at Owl Creek Bridge",
+     "bytes": 388769
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Road Home/The FairPlay/01 - Sign - Senses too s.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Road Home/The FairPlay/01 - Sign - Senses too s.jpg",
+     "activity": "The Fair-Play Ledger",
+     "label": "Senses too sharp for a body",
+     "bytes": 19357
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Road Home/The FairPlay/02 - Sign - A body still.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Road Home/The FairPlay/02 - Sign - A body still.jpg",
+     "activity": "The Fair-Play Ledger",
+     "label": "A body still reporting",
+     "bytes": 19316
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Road Home/The FairPlay/03 - Sign - A world that.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Road Home/The FairPlay/03 - Sign - A world that.jpg",
+     "activity": "The Fair-Play Ledger",
+     "label": "A world that follows a dream",
+     "bytes": 19350
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Road Home/The FairPlay/04 - Moment 1 - the leave.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Road Home/The FairPlay/04 - Moment 1 - the leave.jpg",
+     "activity": "The Fair-Play Ledger",
+     "label": "the leaves and the veining of each leaf",
+     "bytes": 19088
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Road Home/The FairPlay/05 - Moment 2 - found it.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Road Home/The FairPlay/05 - Moment 2 - found it.jpg",
+     "activity": "The Fair-Play Ledger",
+     "label": "found it horribly swollen",
+     "bytes": 19271
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Road Home/The FairPlay/06 - Moment 3 - great gol.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Road Home/The FairPlay/06 - Moment 3 - great gol.jpg",
+     "activity": "The Fair-Play Ledger",
+     "label": "great golden stars looking unfamiliar and grouped in strange constellations",
+     "bytes": 20305
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Road Home/The FairPlay/07 - Moment 4 - he heard.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Road Home/The FairPlay/07 - Moment 4 - he heard.jpg",
+     "activity": "The Fair-Play Ledger",
+     "label": "he heard the rush of its body parting the water",
+     "bytes": 20687
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Road Home/The FairPlay/08 - Moment 5 - His tongu.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Road Home/The FairPlay/08 - Moment 5 - His tongu.jpg",
+     "activity": "The Fair-Play Ledger",
+     "label": "His tongue was swollen with thirst",
+     "bytes": 19094
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Road Home/The FairPlay/09 - Moment 6 - It was as.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Road Home/The FairPlay/09 - Moment 6 - It was as.jpg",
+     "activity": "The Fair-Play Ledger",
+     "label": "It was as wide and straight as a city street, yet it seemed untraveled.",
+     "bytes": 21075
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Road Home/The FairPlay/10 - Moment 7 - saw the e.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Road Home/The FairPlay/10 - Moment 7 - saw the e.jpg",
+     "activity": "The Fair-Play Ledger",
+     "label": "saw the eye of the man on the bridge gazing into his own through the sights of the rifle",
+     "bytes": 21241
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Road Home/The FairPlay/11 - Moment 8 - he could.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Road Home/The FairPlay/11 - Moment 8 - he could.jpg",
+     "activity": "The Fair-Play Ledger",
+     "label": "he could no longer feel the roadway beneath his feet!",
+     "bytes": 20827
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Road Home/The FairPlay/12 - Moment 9 - he.pdf",
+     "thumb": "th/Week 5/Lesson 2 - The Road Home/The FairPlay/12 - Moment 9 - he.jpg",
+     "activity": "The Fair-Play Ledger",
+     "label": "he distinctly heard whispers in an unknown tongue",
+     "bytes": 20007
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 5/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 5/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 203113
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Header/01 - Header.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A plain wooden writing desk by a small window in early light, with a pocket watch, a pen, an ink pot and loose pages",
+     "bytes": 182895
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/01 - Word - etiquette.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/01 - Word - etiquette.jpg",
+     "activity": "Ten Words",
+     "label": "etiquette",
+     "bytes": 26509
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/02 - Word - acclivity.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/02 - Word - acclivity.jpg",
+     "activity": "Ten Words",
+     "label": "acclivity",
+     "bytes": 26298
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/03 - Word - deference.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/03 - Word - deference.jpg",
+     "activity": "Ten Words",
+     "label": "deference",
+     "bytes": 26640
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/04 - Word - malign.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/04 - Word - malign.jpg",
+     "activity": "Ten Words",
+     "label": "malign",
+     "bytes": 26557
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/05 - Word - efface.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/05 - Word - efface.jpg",
+     "activity": "Ten Words",
+     "label": "efface",
+     "bytes": 25453
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/06 - Word - poignant.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/06 - Word - poignant.jpg",
+     "activity": "Ten Words",
+     "label": "poignant",
+     "bytes": 26833
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/07 - Word - oscillation.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/07 - Word - oscillation.jpg",
+     "activity": "Ten Words",
+     "label": "oscillation",
+     "bytes": 27172
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/08 - Word - vortex.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/08 - Word - vortex.jpg",
+     "activity": "Ten Words",
+     "label": "vortex",
+     "bytes": 27251
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/09 - Word - ineffable.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/09 - Word - ineffable.jpg",
+     "activity": "Ten Words",
+     "label": "ineffable",
+     "bytes": 27826
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/10 - Word - delirium.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/10 - Word - delirium.jpg",
+     "activity": "Ten Words",
+     "label": "delirium",
+     "bytes": 26392
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-owl-creek.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "Owl Creek",
+   "folder": "Week 5/Lesson 4 - Owl Creek",
+   "combined": {
+    "path": "Week 5/Lesson 4 - Owl Creek/Lesson 4 - all cards.pdf",
+    "bytes": 396920
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 4 - Owl Creek/Header/01 - Header.pdf",
+     "thumb": "th/Week 5/Lesson 4 - Owl Creek/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A timber railroad bridge over a creek, gravel at the water's edge and forest beyond",
+     "bytes": 388230
+    },
+    {
+     "path": "Week 5/Lesson 4 - Owl Creek/Walk/01 - Sign - The bridge.pdf",
+     "thumb": "th/Week 5/Lesson 4 - Owl Creek/Walk/01 - Sign - The bridge.jpg",
+     "activity": "Owl Creek",
+     "label": "The bridge",
+     "bytes": 16624
+    },
+    {
+     "path": "Week 5/Lesson 4 - Owl Creek/Walk/02 - Sign - The stream.pdf",
+     "thumb": "th/Week 5/Lesson 4 - Owl Creek/Walk/02 - Sign - The stream.jpg",
+     "activity": "Owl Creek",
+     "label": "The stream",
+     "bytes": 16312
+    },
+    {
+     "path": "Week 5/Lesson 4 - Owl Creek/Walk/03 - Sign - The road.pdf",
+     "thumb": "th/Week 5/Lesson 4 - Owl Creek/Walk/03 - Sign - The road.jpg",
+     "activity": "Owl Creek",
+     "label": "The road",
+     "bytes": 16185
+    },
+    {
+     "path": "Week 5/Lesson 4 - Owl Creek/Walk/04 - Sign - The gate.pdf",
+     "thumb": "th/Week 5/Lesson 4 - Owl Creek/Walk/04 - Sign - The gate.jpg",
+     "activity": "Owl Creek",
+     "label": "The gate",
+     "bytes": 16317
+    },
+    {
+     "path": "Week 5/Lesson 4 - Owl Creek/Walk/05 - Passage - Bridge.pdf",
+     "thumb": "th/Week 5/Lesson 4 - Owl Creek/Walk/05 - Passage - Bridge.jpg",
+     "activity": "Owl Creek",
+     "label": null,
+     "bytes": 23485
+    },
+    {
+     "path": "Week 5/Lesson 4 - Owl Creek/Walk/06 - Passage - Gate.pdf",
+     "thumb": "th/Week 5/Lesson 4 - Owl Creek/Walk/06 - Passage - Gate.jpg",
+     "activity": "Owl Creek",
+     "label": null,
+     "bytes": 23434
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson1-the-invitation.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "The Invitation",
+   "folder": "Week 6/Lesson 1 - The Invitation",
+   "combined": {
+    "path": "Week 6/Lesson 1 - The Invitation/Lesson 1 - all cards.pdf",
+    "bytes": 345596
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 1 - The Invitation/Header/01 - Header.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Invitation/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "the plain sitting room of a clerk's flat in Paris, worn chairs, thin curtains, a round table with a soup tureen",
+     "bytes": 208980
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Invitation/Cover/01 - Cover - The Necklace.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Invitation/Cover/01 - Cover - The Necklace.jpg",
+     "activity": "Read",
+     "label": "The Necklace",
+     "bytes": 142173
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Invitation/The Ledger/01 - Sign - What she has.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Invitation/The Ledger/01 - Sign - What she has.jpg",
+     "activity": "The Ledger",
+     "label": "What she has",
+     "bytes": 15691
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Invitation/The Ledger/02 - Sign - What she wis.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Invitation/The Ledger/02 - Sign - What she wis.jpg",
+     "activity": "The Ledger",
+     "label": "What she wishes for",
+     "bytes": 16496
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Invitation/The Ledger/03 - Sign - What it cost.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Invitation/The Ledger/03 - Sign - What it cost.jpg",
+     "activity": "The Ledger",
+     "label": "What it costs",
+     "bytes": 16000
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Invitation/The Ledger/04 - Moment 1 - he was.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Invitation/The Ledger/04 - Moment 1 - he was.jpg",
+     "activity": "The Ledger",
+     "label": "he was laying aside just that amount to buy a gun",
+     "bytes": 20165
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Invitation/The Ledger/05 - Moment 2 - silent.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Invitation/The Ledger/05 - Moment 2 - silent.jpg",
+     "activity": "The Ledger",
+     "label": "silent ante-chambers hung with Oriental tapestry",
+     "bytes": 20184
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Invitation/The Ledger/06 - Moment 3 - the pover.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Invitation/The Ledger/06 - Moment 3 - the pover.jpg",
+     "activity": "The Ledger",
+     "label": "the poverty of her dwelling",
+     "bytes": 20056
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Invitation/The Ledger/07 - Moment 4 - to please.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Invitation/The Ledger/07 - Moment 4 - to please.jpg",
+     "activity": "The Ledger",
+     "label": "to please, to be envied, to be charming, to be sought after",
+     "bytes": 20254
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Invitation/The Ledger/08 - Moment 5 - because s.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Invitation/The Ledger/08 - Moment 5 - because s.jpg",
+     "activity": "The Ledger",
+     "label": "because she suffered so much when she came back",
+     "bytes": 19798
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Invitation/The Ledger/09 - Moment 6 - a.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Invitation/The Ledger/09 - Moment 6 - a.jpg",
+     "activity": "The Ledger",
+     "label": "a table-cloth three days old",
+     "bytes": 18791
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Invitation/The Ledger/10 - Moment 7 - dainty.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Invitation/The Ledger/10 - Moment 7 - dainty.jpg",
+     "activity": "The Ledger",
+     "label": "dainty dinners, of shining silverware",
+     "bytes": 20045
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Invitation/The Ledger/11 - Moment 8 - He had gr.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Invitation/The Ledger/11 - Moment 8 - He had gr.jpg",
+     "activity": "The Ledger",
+     "label": "He had grown a little pale",
+     "bytes": 19385
+    },
+    {
+     "path": "Week 6/Lesson 1 - The Invitation/The Ledger/12 - Moment 9 - the littl.pdf",
+     "thumb": "th/Week 6/Lesson 1 - The Invitation/The Ledger/12 - Moment 9 - the littl.jpg",
+     "activity": "The Ledger",
+     "label": "the little Breton peasant who did her humble housework",
+     "bytes": 19455
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson2-ten-years.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "Ten Years",
+   "folder": "Week 6/Lesson 2 - Ten Years",
+   "combined": {
+    "path": "Week 6/Lesson 2 - Ten Years/Lesson 2 - all cards.pdf",
+    "bytes": 464241
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 2 - Ten Years/Header/01 - Header.pdf",
+     "thumb": "th/Week 6/Lesson 2 - Ten Years/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A quay beside the Seine at night, wet cobbles, gas lamps and one empty horse-drawn cab",
+     "bytes": 256047
+    },
+    {
+     "path": "Week 6/Lesson 2 - Ten Years/Cover/01 - Cover - The Necklace.pdf",
+     "thumb": "th/Week 6/Lesson 2 - Ten Years/Cover/01 - Cover - The Necklace.jpg",
+     "activity": "Read",
+     "label": "The Necklace",
+     "bytes": 227306
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson3-writers-desk.html",
+   "week": 6,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 6/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 6/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 254000
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Header/01 - Header.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A plain wooden desk under a sloping attic window with an open account book, a pen and inkpot, a lamp and copied pages",
+     "bytes": 234121
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/01 - Word - ruinous.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/01 - Word - ruinous.jpg",
+     "activity": "Ten Words",
+     "label": "ruinous",
+     "bytes": 26808
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/02 - Word - disdain.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/02 - Word - disdain.jpg",
+     "activity": "Ten Words",
+     "label": "disdain",
+     "bytes": 26188
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/03 - Word - immoderate.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/03 - Word - immoderate.jpg",
+     "activity": "Ten Words",
+     "label": "immoderate",
+     "bytes": 27664
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/04 - Word - anguish.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/04 - Word - anguish.jpg",
+     "activity": "Ten Words",
+     "label": "anguish",
+     "bytes": 26144
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/05 - Word - intoxication.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/05 - Word - intoxication.jpg",
+     "activity": "Ten Words",
+     "label": "intoxication",
+     "bytes": 25001
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/06 - Word - privation.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/06 - Word - privation.jpg",
+     "activity": "Ten Words",
+     "label": "privation",
+     "bytes": 24915
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/07 - Word - usurer.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/07 - Word - usurer.jpg",
+     "activity": "Ten Words",
+     "label": "usurer",
+     "bytes": 27435
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/08 - Word - garret.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/08 - Word - garret.jpg",
+     "activity": "Ten Words",
+     "label": "garret",
+     "bytes": 26468
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/09 - Word - heroism.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/09 - Word - heroism.jpg",
+     "activity": "Ten Words",
+     "label": "heroism",
+     "bytes": 25404
+    },
+    {
+     "path": "Week 6/Lesson 3 - The Writer's Desk/Words/10 - Word - odious.pdf",
+     "thumb": "th/Week 6/Lesson 3 - The Writer's Desk/Words/10 - Word - odious.jpg",
+     "activity": "Ten Words",
+     "label": "odious",
+     "bytes": 26142
+    }
+   ]
+  },
+  {
+   "page": "w6-lesson4-mathildes-paris.html",
+   "week": 6,
+   "lesson": 4,
+   "title": "Mathilde's Paris",
+   "folder": "Week 6/Lesson 4 - Mathilde's Paris",
+   "combined": {
+    "path": "Week 6/Lesson 4 - Mathilde's Paris/Lesson 4 - all cards.pdf",
+    "bytes": 339171
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 4 - Mathilde's Paris/Header/01 - Header.pdf",
+     "thumb": "th/Week 6/Lesson 4 - Mathilde's Paris/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A wide Paris avenue in the afternoon with chestnut trees and carriages far off",
+     "bytes": 322102
+    },
+    {
+     "path": "Week 6/Lesson 4 - Mathilde's Paris/Walk/01 - Sign - The flat in.pdf",
+     "thumb": "th/Week 6/Lesson 4 - Mathilde's Paris/Walk/01 - Sign - The flat in.jpg",
+     "activity": "Mathilde’s Paris",
+     "label": "The flat in the Rue des Martyrs",
+     "bytes": 18539
+    },
+    {
+     "path": "Week 6/Lesson 4 - Mathilde's Paris/Walk/02 - Sign - The Ministry.pdf",
+     "thumb": "th/Week 6/Lesson 4 - Mathilde's Paris/Walk/02 - Sign - The Ministry.jpg",
+     "activity": "Mathilde’s Paris",
+     "label": "The Ministry ball",
+     "bytes": 17820
+    },
+    {
+     "path": "Week 6/Lesson 4 - Mathilde's Paris/Walk/03 - Sign - The jeweller.pdf",
+     "thumb": "th/Week 6/Lesson 4 - Mathilde's Paris/Walk/03 - Sign - The jeweller.jpg",
+     "activity": "Mathilde’s Paris",
+     "label": "The jeweller’s in the Palais Royal",
+     "bytes": 18249
+    },
+    {
+     "path": "Week 6/Lesson 4 - Mathilde's Paris/Walk/04 - Sign - The garret u.pdf",
+     "thumb": "th/Week 6/Lesson 4 - Mathilde's Paris/Walk/04 - Sign - The garret u.jpg",
+     "activity": "Mathilde’s Paris",
+     "label": "The garret under the roof",
+     "bytes": 18425
+    },
+    {
+     "path": "Week 6/Lesson 4 - Mathilde's Paris/Walk/05 - Sign - The Champs E.pdf",
+     "thumb": "th/Week 6/Lesson 4 - Mathilde's Paris/Walk/05 - Sign - The Champs E.jpg",
+     "activity": "Mathilde’s Paris",
+     "label": "The Champs Elysées",
+     "bytes": 18943
+    },
+    {
+     "path": "Week 6/Lesson 4 - Mathilde's Paris/Walk/06 - Passage - Flat.pdf",
+     "thumb": "th/Week 6/Lesson 4 - Mathilde's Paris/Walk/06 - Passage - Flat.jpg",
+     "activity": "Mathilde’s Paris",
+     "label": null,
+     "bytes": 23803
+    },
+    {
+     "path": "Week 6/Lesson 4 - Mathilde's Paris/Walk/07 - Passage - Ball.pdf",
+     "thumb": "th/Week 6/Lesson 4 - Mathilde's Paris/Walk/07 - Passage - Ball.jpg",
+     "activity": "Mathilde’s Paris",
+     "label": null,
+     "bytes": 24466
+    },
+    {
+     "path": "Week 6/Lesson 4 - Mathilde's Paris/Walk/08 - Passage - Jeweller.pdf",
+     "thumb": "th/Week 6/Lesson 4 - Mathilde's Paris/Walk/08 - Passage - Jeweller.jpg",
+     "activity": "Mathilde’s Paris",
+     "label": null,
+     "bytes": 23552
+    },
+    {
+     "path": "Week 6/Lesson 4 - Mathilde's Paris/Walk/09 - Passage - Garret.pdf",
+     "thumb": "th/Week 6/Lesson 4 - Mathilde's Paris/Walk/09 - Passage - Garret.jpg",
+     "activity": "Mathilde’s Paris",
+     "label": null,
+     "bytes": 24009
+    },
+    {
+     "path": "Week 6/Lesson 4 - Mathilde's Paris/Walk/10 - Passage - Avenue.pdf",
+     "thumb": "th/Week 6/Lesson 4 - Mathilde's Paris/Walk/10 - Passage - Avenue.jpg",
+     "activity": "Mathilde’s Paris",
+     "label": null,
+     "bytes": 24155
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson1-the-cell-of-a-bee.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "The Cell of a Bee",
+   "folder": "Week 7/Lesson 1 - The Cell of a Bee",
+   "combined": {
+    "path": "Week 7/Lesson 1 - The Cell of a Bee/Lesson 1 - all cards.pdf",
+    "bytes": 358171
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 1 - The Cell of a Bee/Header/01 - Header.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Cell of a Bee/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A small six-sided room with a single armchair and reading-desk, pale walls with rows of small buttons, no window",
+     "bytes": 186657
+    },
+    {
+     "path": "Week 7/Lesson 1 - The Cell of a Bee/Cover/01 - Cover - The Machine.pdf",
+     "thumb": "th/Week 7/Lesson 1 - The Cell of a Bee/Cover/01 - Cover - The Machine.jpg",
+     "activity": "Read",
+     "label": "The Machine Stops",
+     "bytes": 188898
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson2-the-machine-stops.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "The Machine Stops",
+   "folder": "Week 7/Lesson 2 - The Machine Stops",
+   "combined": {
+    "path": "Week 7/Lesson 2 - The Machine Stops/Lesson 2 - all cards.pdf",
+    "bytes": 495618
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 2 - The Machine Stops/Header/01 - Header.pdf",
+     "thumb": "th/Week 7/Lesson 2 - The Machine Stops/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A vast underground city seen from a gallery, tiers of lit platforms descending into shadow, a lift shaft and a railway tunnel",
+     "bytes": 254950
+    },
+    {
+     "path": "Week 7/Lesson 2 - The Machine Stops/Cover/01 - Cover - The Machine.pdf",
+     "thumb": "th/Week 7/Lesson 2 - The Machine Stops/Cover/01 - Cover - The Machine.jpg",
+     "activity": "Read",
+     "label": "The Machine Stops",
+     "bytes": 258135
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson3-writers-desk.html",
+   "week": 7,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 7/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 7/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 210828
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Header/01 - Header.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's Desk/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A writer's desk in an English study at dusk with an open notebook, a pen, an inkwell and a lamp",
+     "bytes": 191015
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Words/01 - Word - imponderable.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's Desk/Words/01 - Word - imponderable.jpg",
+     "activity": "Ten Words",
+     "label": "imponderable",
+     "bytes": 27184
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Words/02 - Word - acquiescence.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's Desk/Words/02 - Word - acquiescence.jpg",
+     "activity": "Ten Words",
+     "label": "acquiescence",
+     "bytes": 26014
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Words/03 - Word - dissuade.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's Desk/Words/03 - Word - dissuade.jpg",
+     "activity": "Ten Words",
+     "label": "dissuade",
+     "bytes": 26463
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Words/04 - Word - obsolete.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's Desk/Words/04 - Word - obsolete.jpg",
+     "activity": "Ten Words",
+     "label": "obsolete",
+     "bytes": 24924
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Words/05 - Word - subservient.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's Desk/Words/05 - Word - subservient.jpg",
+     "activity": "Ten Words",
+     "label": "subservient",
+     "bytes": 25349
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Words/06 - Word - atavism.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's Desk/Words/06 - Word - atavism.jpg",
+     "activity": "Ten Words",
+     "label": "atavism",
+     "bytes": 25454
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Words/07 - Word - contingency.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's Desk/Words/07 - Word - contingency.jpg",
+     "activity": "Ten Words",
+     "label": "contingency",
+     "bytes": 26746
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Words/08 - Word - intangible.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's Desk/Words/08 - Word - intangible.jpg",
+     "activity": "Ten Words",
+     "label": "intangible",
+     "bytes": 27287
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Words/09 - Word - omnipotent.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's Desk/Words/09 - Word - omnipotent.jpg",
+     "activity": "Ten Words",
+     "label": "omnipotent",
+     "bytes": 28852
+    },
+    {
+     "path": "Week 7/Lesson 3 - The Writer's Desk/Words/10 - Word - decadence.pdf",
+     "thumb": "th/Week 7/Lesson 3 - The Writer's Desk/Words/10 - Word - decadence.jpg",
+     "activity": "Ten Words",
+     "label": "decadence",
+     "bytes": 25711
+    }
+   ]
+  },
+  {
+   "page": "w7-lesson4-under-the-surface.html",
+   "week": 7,
+   "lesson": 4,
+   "title": "Under the Surface",
+   "folder": "Week 7/Lesson 4 - Under the Surface",
+   "combined": {
+    "path": "Week 7/Lesson 4 - Under the Surface/Lesson 4 - all cards.pdf",
+    "bytes": 306440
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 4 - Under the Surface/Header/01 - Header.pdf",
+     "thumb": "th/Week 7/Lesson 4 - Under the Surface/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A grassy hollow among low hills under marbled clouds, a stone-lined vent in the ground at the centre",
+     "bytes": 296754
+    },
+    {
+     "path": "Week 7/Lesson 4 - Under the Surface/Walk/01 - Sign - Vashti's roo.pdf",
+     "thumb": "th/Week 7/Lesson 4 - Under the Surface/Walk/01 - Sign - Vashti's roo.jpg",
+     "activity": "The Rooms Below",
+     "label": "Vashti’s room",
+     "bytes": 17088
+    },
+    {
+     "path": "Week 7/Lesson 4 - Under the Surface/Walk/02 - Sign - The air-ship.pdf",
+     "thumb": "th/Week 7/Lesson 4 - Under the Surface/Walk/02 - Sign - The air-ship.jpg",
+     "activity": "The Rooms Below",
+     "label": "The air-ship",
+     "bytes": 16601
+    },
+    {
+     "path": "Week 7/Lesson 4 - Under the Surface/Walk/03 - Passage - Room.pdf",
+     "thumb": "th/Week 7/Lesson 4 - Under the Surface/Walk/03 - Passage - Room.jpg",
+     "activity": "The Rooms Below",
+     "label": null,
+     "bytes": 22632
+    },
+    {
+     "path": "Week 7/Lesson 4 - Under the Surface/Walk/04 - Passage - Room.pdf",
+     "thumb": "th/Week 7/Lesson 4 - Under the Surface/Walk/04 - Passage - Room.jpg",
+     "activity": "The Rooms Below",
+     "label": null,
+     "bytes": 23016
+    },
+    {
+     "path": "Week 7/Lesson 4 - Under the Surface/Walk/05 - Passage - Air-ship.pdf",
+     "thumb": "th/Week 7/Lesson 4 - Under the Surface/Walk/05 - Passage - Air-ship.jpg",
+     "activity": "The Rooms Below",
+     "label": null,
+     "bytes": 23473
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson1-one-dollar-eighty-seven.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "One Dollar and Eighty-Seven Cents",
+   "folder": "Week 8/Lesson 1 - One Dollar and",
+   "combined": {
+    "path": "Week 8/Lesson 1 - One Dollar and/Lesson 1 - all cards.pdf",
+    "bytes": 424494
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 1 - One Dollar and/Header/01 - Header.pdf",
+     "thumb": "th/Week 8/Lesson 1 - One Dollar and/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "a small furnished flat in New York at dusk before Christmas, a worn couch, a tall mirror between two windows, no people",
+     "bytes": 204722
+    },
+    {
+     "path": "Week 8/Lesson 1 - One Dollar and/Cover/01 - Cover - The Gift of.pdf",
+     "thumb": "th/Week 8/Lesson 1 - One Dollar and/Cover/01 - Cover - The Gift of.jpg",
+     "activity": "Read",
+     "label": "The Gift of the Magi",
+     "bytes": 225157
+    },
+    {
+     "path": "Week 8/Lesson 1 - One Dollar and/Who Is Talking/01 - Sign - Inside the s.pdf",
+     "thumb": "th/Week 8/Lesson 1 - One Dollar and/Who Is Talking/01 - Sign - Inside the s.jpg",
+     "activity": "Who Is Talking?",
+     "label": "Inside the story",
+     "bytes": 17062
+    },
+    {
+     "path": "Week 8/Lesson 1 - One Dollar and/Who Is Talking/02 - Sign - The narrator.pdf",
+     "thumb": "th/Week 8/Lesson 1 - One Dollar and/Who Is Talking/02 - Sign - The narrator.jpg",
+     "activity": "Who Is Talking?",
+     "label": "The narrator, to you",
+     "bytes": 17645
+    },
+    {
+     "path": "Week 8/Lesson 1 - One Dollar and/Who Is Talking/03 - Moment 1 - Three tim.pdf",
+     "thumb": "th/Week 8/Lesson 1 - One Dollar and/Who Is Talking/03 - Moment 1 - Three tim.jpg",
+     "activity": "Who Is Talking?",
+     "label": "Three times Della counted it.",
+     "bytes": 18880
+    },
+    {
+     "path": "Week 8/Lesson 1 - One Dollar and/Who Is Talking/04 - Moment 2 - Perhaps y.pdf",
+     "thumb": "th/Week 8/Lesson 1 - One Dollar and/Who Is Talking/04 - Moment 2 - Perhaps y.jpg",
+     "activity": "Who Is Talking?",
+     "label": "Perhaps you have seen a pier-glass in an $8 flat.",
+     "bytes": 20025
+    },
+    {
+     "path": "Week 8/Lesson 1 - One Dollar and/Who Is Talking/05 - Moment 3 - She stood.pdf",
+     "thumb": "th/Week 8/Lesson 1 - One Dollar and/Who Is Talking/05 - Moment 3 - She stood.jpg",
+     "activity": "Who Is Talking?",
+     "label": "She stood by the window and looked out dully at a grey cat walking a grey fence in a grey backyard.",
+     "bytes": 20181
+    },
+    {
+     "path": "Week 8/Lesson 1 - One Dollar and/Who Is Talking/06 - Moment 4 - Forget th.pdf",
+     "thumb": "th/Week 8/Lesson 1 - One Dollar and/Who Is Talking/06 - Moment 4 - Forget th.jpg",
+     "activity": "Who Is Talking?",
+     "label": "Forget the hashed metaphor.",
+     "bytes": 18892
+    },
+    {
+     "path": "Week 8/Lesson 1 - One Dollar and/Who Is Talking/07 - Moment 5 - While the.pdf",
+     "thumb": "th/Week 8/Lesson 1 - One Dollar and/Who Is Talking/07 - Moment 5 - While the.jpg",
+     "activity": "Who Is Talking?",
+     "label": "While the mistress of the home is gradually subsiding from the first stage to the second, take a look at the home.",
+     "bytes": 20346
+    },
+    {
+     "path": "Week 8/Lesson 1 - One Dollar and/Who Is Talking/08 - Moment 6 - On went h.pdf",
+     "thumb": "th/Week 8/Lesson 1 - One Dollar and/Who Is Talking/08 - Moment 6 - On went h.jpg",
+     "activity": "Who Is Talking?",
+     "label": "On went her old brown jacket; on went her old brown hat.",
+     "bytes": 19362
+    },
+    {
+     "path": "Week 8/Lesson 1 - One Dollar and/Who Is Talking/09 - Moment 7 - Which.pdf",
+     "thumb": "th/Week 8/Lesson 1 - One Dollar and/Who Is Talking/09 - Moment 7 - Which.jpg",
+     "activity": "Who Is Talking?",
+     "label": "Which instigates the moral reflection that life is made up of sobs, sniffles, and smiles, with sniffles predominating.",
+     "bytes": 21047
+    },
+    {
+     "path": "Week 8/Lesson 1 - One Dollar and/Who Is Talking/10 - Moment 8 - Rapidly s.pdf",
+     "thumb": "th/Week 8/Lesson 1 - One Dollar and/Who Is Talking/10 - Moment 8 - Rapidly s.jpg",
+     "activity": "Who Is Talking?",
+     "label": "Rapidly she pulled down her hair and let it fall to its full length.",
+     "bytes": 19851
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson2-the-magi.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "The Magi",
+   "folder": "Week 8/Lesson 2 - The Magi",
+   "combined": {
+    "path": "Week 8/Lesson 2 - The Magi/Lesson 2 - all cards.pdf",
+    "bytes": 438125
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 2 - The Magi/Header/01 - Header.pdf",
+     "thumb": "th/Week 8/Lesson 2 - The Magi/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "a plain New York flat at evening, a table set with a coffee pot and a frying-pan on a small stove, a worn couch, no people",
+     "bytes": 221221
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Magi/Cover/01 - Cover - The Gift of.pdf",
+     "thumb": "th/Week 8/Lesson 2 - The Magi/Cover/01 - Cover - The Gift of.jpg",
+     "activity": "Read",
+     "label": "The Gift of the Magi",
+     "bytes": 226074
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Magi/Planted and/01 - Moment 1 - Cut it of.pdf",
+     "thumb": "th/Week 8/Lesson 2 - The Magi/Planted and/01 - Moment 1 - Cut it of.jpg",
+     "activity": "Planted and Paid",
+     "label": "Cut it off and sold it,” said Della.",
+     "bytes": 19654
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Magi/Planted and/02 - Moment 2 - I sold th.pdf",
+     "thumb": "th/Week 8/Lesson 2 - The Magi/Planted and/02 - Moment 2 - I sold th.jpg",
+     "activity": "Planted and Paid",
+     "label": "I sold the watch to get the money to buy your combs.",
+     "bytes": 20451
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Magi/Planted and/03 - Moment 3 - Beautiful.pdf",
+     "thumb": "th/Week 8/Lesson 2 - The Magi/Planted and/03 - Moment 3 - Beautiful.jpg",
+     "activity": "Planted and Paid",
+     "label": "Beautiful combs, pure tortoise shell, with jewelled rims—just the shade to wear in the beautiful vanished hair.",
+     "bytes": 22208
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Magi/Planted and/04 - Moment 4 - Give me y.pdf",
+     "thumb": "th/Week 8/Lesson 2 - The Magi/Planted and/04 - Moment 4 - Give me y.jpg",
+     "activity": "Planted and Paid",
+     "label": "Give me your watch. I want to see how it looks on it.",
+     "bytes": 20111
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Magi/Planted and/05 - Moment 5 - Of all wh.pdf",
+     "thumb": "th/Week 8/Lesson 2 - The Magi/Planted and/05 - Moment 5 - Of all wh.jpg",
+     "activity": "Planted and Paid",
+     "label": "Of all who give and receive gifts, such as they are wisest.",
+     "bytes": 20557
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Magi/Planted and/06 - Moment 6 - the.pdf",
+     "thumb": "th/Week 8/Lesson 2 - The Magi/Planted and/06 - Moment 6 - the.jpg",
+     "activity": "Planted and Paid",
+     "label": "the uneventful chronicle of two foolish children in a flat",
+     "bytes": 19777
+    },
+    {
+     "path": "Week 8/Lesson 2 - The Magi/Planted and/07 - Moment 7 - This dark.pdf",
+     "thumb": "th/Week 8/Lesson 2 - The Magi/Planted and/07 - Moment 7 - This dark.jpg",
+     "activity": "Planted and Paid",
+     "label": "This dark assertion will be illuminated later on.",
+     "bytes": 19435
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson3-writers-desk.html",
+   "week": 8,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 8/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 8/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 244921
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 3 - The Writer's Desk/Header/01 - Header.pdf",
+     "thumb": "th/Week 8/Lesson 3 - The Writer's Desk/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A plain writing desk by a window with a pen, loose pages, an inkwell and a small pile of books, snow falling outside",
+     "bytes": 224401
+    },
+    {
+     "path": "Week 8/Lesson 3 - The Writer's Desk/Words/01 - Word - ecstatic.pdf",
+     "thumb": "th/Week 8/Lesson 3 - The Writer's Desk/Words/01 - Word - ecstatic.jpg",
+     "activity": "Ten Words",
+     "label": "ecstatic",
+     "bytes": 27869
+    },
+    {
+     "path": "Week 8/Lesson 3 - The Writer's Desk/Words/02 - Word - instigate.pdf",
+     "thumb": "th/Week 8/Lesson 3 - The Writer's Desk/Words/02 - Word - instigate.jpg",
+     "activity": "Ten Words",
+     "label": "instigate",
+     "bytes": 25448
+    },
+    {
+     "path": "Week 8/Lesson 3 - The Writer's Desk/Words/03 - Word - cascade.pdf",
+     "thumb": "th/Week 8/Lesson 3 - The Writer's Desk/Words/03 - Word - cascade.jpg",
+     "activity": "Ten Words",
+     "label": "cascade",
+     "bytes": 27090
+    },
+    {
+     "path": "Week 8/Lesson 3 - The Writer's Desk/Words/04 - Word - depreciate.pdf",
+     "thumb": "th/Week 8/Lesson 3 - The Writer's Desk/Words/04 - Word - depreciate.jpg",
+     "activity": "Ten Words",
+     "label": "depreciate",
+     "bytes": 26112
+    },
+    {
+     "path": "Week 8/Lesson 3 - The Writer's Desk/Words/05 - Word - meretricious.pdf",
+     "thumb": "th/Week 8/Lesson 3 - The Writer's Desk/Words/05 - Word - meretricious.jpg",
+     "activity": "Ten Words",
+     "label": "meretricious",
+     "bytes": 26642
+    },
+    {
+     "path": "Week 8/Lesson 3 - The Writer's Desk/Words/06 - Word - ravages.pdf",
+     "thumb": "th/Week 8/Lesson 3 - The Writer's Desk/Words/06 - Word - ravages.jpg",
+     "activity": "Ten Words",
+     "label": "ravages",
+     "bytes": 25153
+    },
+    {
+     "path": "Week 8/Lesson 3 - The Writer's Desk/Words/07 - Word - covet.pdf",
+     "thumb": "th/Week 8/Lesson 3 - The Writer's Desk/Words/07 - Word - covet.jpg",
+     "activity": "Ten Words",
+     "label": "covet",
+     "bytes": 25872
+    },
+    {
+     "path": "Week 8/Lesson 3 - The Writer's Desk/Words/08 - Word - scrutiny.pdf",
+     "thumb": "th/Week 8/Lesson 3 - The Writer's Desk/Words/08 - Word - scrutiny.jpg",
+     "activity": "Ten Words",
+     "label": "scrutiny",
+     "bytes": 26347
+    },
+    {
+     "path": "Week 8/Lesson 3 - The Writer's Desk/Words/09 - Word - ardent.pdf",
+     "thumb": "th/Week 8/Lesson 3 - The Writer's Desk/Words/09 - Word - ardent.jpg",
+     "activity": "Ten Words",
+     "label": "ardent",
+     "bytes": 28871
+    },
+    {
+     "path": "Week 8/Lesson 3 - The Writer's Desk/Words/10 - Word - patent.pdf",
+     "thumb": "th/Week 8/Lesson 3 - The Writer's Desk/Words/10 - Word - patent.jpg",
+     "activity": "Ten Words",
+     "label": "patent",
+     "bytes": 25958
+    }
+   ]
+  },
+  {
+   "page": "w8-lesson4-the-flat.html",
+   "week": 8,
+   "lesson": 4,
+   "title": "The Flat",
+   "folder": "Week 8/Lesson 4 - The Flat",
+   "combined": {
+    "path": "Week 8/Lesson 4 - The Flat/Lesson 4 - all cards.pdf",
+    "bytes": 241253
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 4 - The Flat/Header/01 - Header.pdf",
+     "thumb": "th/Week 8/Lesson 4 - The Flat/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "The street door and narrow vestibule of a plain apartment house at Christmas, brass letter-boxes, a bell button, snow on the step",
+     "bytes": 227006
+    },
+    {
+     "path": "Week 8/Lesson 4 - The Flat/Walk/01 - Sign - The $8 flat.pdf",
+     "thumb": "th/Week 8/Lesson 4 - The Flat/Walk/01 - Sign - The $8 flat.jpg",
+     "activity": "The Flat",
+     "label": "The $8 flat",
+     "bytes": 16380
+    },
+    {
+     "path": "Week 8/Lesson 4 - The Flat/Walk/02 - Sign - Mme. Sofroni.pdf",
+     "thumb": "th/Week 8/Lesson 4 - The Flat/Walk/02 - Sign - Mme. Sofroni.jpg",
+     "activity": "The Flat",
+     "label": "Mme. Sofronie's",
+     "bytes": 16345
+    },
+    {
+     "path": "Week 8/Lesson 4 - The Flat/Walk/03 - Sign - The Broadway.pdf",
+     "thumb": "th/Week 8/Lesson 4 - The Flat/Walk/03 - Sign - The Broadway.jpg",
+     "activity": "The Flat",
+     "label": "The Broadway window",
+     "bytes": 17203
+    },
+    {
+     "path": "Week 8/Lesson 4 - The Flat/Walk/04 - Sign - The stove at.pdf",
+     "thumb": "th/Week 8/Lesson 4 - The Flat/Walk/04 - Sign - The stove at.jpg",
+     "activity": "The Flat",
+     "label": "The stove at seven o'clock",
+     "bytes": 16411
+    },
+    {
+     "path": "Week 8/Lesson 4 - The Flat/Walk/05 - Passage - Flat.pdf",
+     "thumb": "th/Week 8/Lesson 4 - The Flat/Walk/05 - Passage - Flat.jpg",
+     "activity": "The Flat",
+     "label": null,
+     "bytes": 24623
+    },
+    {
+     "path": "Week 8/Lesson 4 - The Flat/Walk/06 - Passage - Madame.pdf",
+     "thumb": "th/Week 8/Lesson 4 - The Flat/Walk/06 - Passage - Madame.jpg",
+     "activity": "The Flat",
+     "label": null,
+     "bytes": 24802
+    },
+    {
+     "path": "Week 8/Lesson 4 - The Flat/Walk/07 - Passage - Window.pdf",
+     "thumb": "th/Week 8/Lesson 4 - The Flat/Walk/07 - Passage - Window.jpg",
+     "activity": "The Flat",
+     "label": null,
+     "bytes": 25047
+    },
+    {
+     "path": "Week 8/Lesson 4 - The Flat/Walk/08 - Passage - Stove.pdf",
+     "thumb": "th/Week 8/Lesson 4 - The Flat/Walk/08 - Passage - Stove.jpg",
+     "activity": "The Flat",
+     "label": null,
+     "bytes": 25549
+    }
+   ]
+  }
+ ]
+}
