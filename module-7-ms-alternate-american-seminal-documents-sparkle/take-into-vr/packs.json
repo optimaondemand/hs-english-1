@@ -1,0 +1,1555 @@
+{
+ "module": "American Seminal Documents",
+ "look": {
+  "accent": "#8C5E14",
+  "paper": "#FBFAF7",
+  "ink": "#1F2A33",
+  "muted": "#4A5057"
+ },
+ "lessons": [
+  {
+   "page": "w1-lesson1-what-a-declaration-does.html",
+   "title": "What a Declaration Does",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The engrossed parchment copy of the Declaration of Independence at the National Archives",
+       "credit": "Header: public-domain image, National Archives",
+       "alt": "The engrossed parchment copy of the Declaration of Independence at the National Archives",
+       "short": "Header"
+      }
+     ],
+     "folder": "Pics",
+     "verify": [
+      "Header: public-domain image, National Archives"
+     ]
+    },
+    {
+     "name": "The Cover",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "The Declaration of Independence",
+       "caption": "Second Continental Congress, 1776",
+       "credit": "Cover: public-domain image, Library of Congress",
+       "alt": "A printed copy of the Declaration of Independence from 1776",
+       "short": "Cover"
+      }
+     ],
+     "folder": "Cover",
+     "verify": [
+      "The Declaration of Independence"
+     ]
+    },
+    {
+     "name": "The Four Parts",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The opening"
+      },
+      {
+       "type": "sign",
+       "label": "The principle"
+      },
+      {
+       "type": "sign",
+       "label": "The grievances"
+      },
+      {
+       "type": "sign",
+       "label": "The conclusion"
+      },
+      {
+       "type": "moment",
+       "text": "For imposing Taxes on us without our Consent",
+       "cite": "(Declaration of Independence)",
+       "short": "For"
+      },
+      {
+       "type": "moment",
+       "text": "For depriving us in many cases, of the benefits of Trial by Jury",
+       "cite": "(Declaration of Independence)",
+       "short": "For"
+      },
+      {
+       "type": "moment",
+       "text": "that all men are created equal",
+       "cite": "(Declaration of Independence)",
+       "short": "that all"
+      },
+      {
+       "type": "moment",
+       "text": "that among these are Life, Liberty and the pursuit of Happiness",
+       "cite": "(Declaration of Independence)",
+       "short": "that"
+      },
+      {
+       "type": "moment",
+       "text": "we mutually pledge to each other our Lives, our Fortunes and our sacred Honor",
+       "cite": "(Declaration of Independence)",
+       "short": "we"
+      },
+      {
+       "type": "moment",
+       "text": "these United Colonies are, and of Right ought to be Free and Independent States",
+       "cite": "(Declaration of Independence)",
+       "short": "these"
+      },
+      {
+       "type": "moment",
+       "text": "a decent respect to the opinions of mankind requires that they should declare the causes which impel them to the separation",
+       "cite": "(Declaration of Independence)",
+       "short": "a decent"
+      },
+      {
+       "type": "moment",
+       "text": "it becomes necessary for one people to dissolve the political bands which have connected them with another",
+       "cite": "(Declaration of Independence)",
+       "short": "it"
+      }
+     ],
+     "folder": "Parts"
+    }
+   ],
+   "ftitle": "Parts",
+   "week": 1,
+   "lesson": 1
+  },
+  {
+   "page": "w1-lesson2-the-grievances-as-evidence.html",
+   "title": "The Grievances as Evidence",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The engrossed parchment of the Declaration of Independence",
+       "credit": "Header: public-domain image, National Archives",
+       "alt": "The engrossed parchment of the Declaration of Independence",
+       "short": "Header"
+      }
+     ],
+     "folder": "Pics",
+     "verify": [
+      "Header: public-domain image, National Archives"
+     ]
+    },
+    {
+     "name": "The Cover",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "The Grievances",
+       "caption": "In Congress, 4 July 1776",
+       "credit": "Cover: public-domain image, National Archives",
+       "alt": "The grievance columns of the engrossed Declaration of Independence",
+       "short": "Cover"
+      }
+     ],
+     "folder": "Cover",
+     "verify": [
+      "The Grievances"
+     ]
+    },
+    {
+     "name": "The Bill of Charges",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Consent of the governed"
+      },
+      {
+       "type": "sign",
+       "label": "Liberty"
+      },
+      {
+       "type": "sign",
+       "label": "Life"
+      },
+      {
+       "type": "moment",
+       "text": "He has dissolved Representative Houses repeatedly, for opposing with manly firmness his invasions on the rights of the people.",
+       "cite": "(Declaration of Independence)",
+       "short": "He has"
+      },
+      {
+       "type": "moment",
+       "text": "For depriving us in many cases, of the benefits of Trial by Jury",
+       "cite": "(Declaration of Independence)",
+       "short": "For"
+      },
+      {
+       "type": "moment",
+       "text": "He has plundered our seas, ravaged our Coasts, burnt our towns, and destroyed the lives of our people.",
+       "cite": "(Declaration of Independence)",
+       "short": "He has"
+      },
+      {
+       "type": "moment",
+       "text": "For imposing Taxes on us without our Consent",
+       "cite": "(Declaration of Independence)",
+       "short": "For"
+      },
+      {
+       "type": "moment",
+       "text": "For transporting us beyond Seas to be tried for pretended offences",
+       "cite": "(Declaration of Independence)",
+       "short": "For"
+      },
+      {
+       "type": "moment",
+       "text": "For suspending our own Legislatures, and declaring themselves invested with power to legislate for us in all cases whatsoever.",
+       "cite": "(Declaration of Independence)",
+       "short": "For"
+      },
+      {
+       "type": "moment",
+       "text": "He is at this time transporting large Armies of foreign Mercenaries to compleat the works of death, desolation and tyranny",
+       "cite": "(Declaration of Independence)",
+       "short": "He is at"
+      }
+     ],
+     "folder": "Charges"
+    }
+   ],
+   "ftitle": "Evidence",
+   "week": 1,
+   "lesson": 2
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Detail of the opening lines of the engrossed Declaration of Independence",
+       "credit": "Header: public-domain image, National Archives",
+       "alt": "Detail of the opening lines of the engrossed Declaration of Independence",
+       "short": "Header"
+      }
+     ],
+     "folder": "Pics",
+     "verify": [
+      "Header: public-domain image, National Archives"
+     ]
+    },
+    {
+     "name": "Ten Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "unalienable",
+       "pos": "adjective",
+       "text": "Not to be separated, given away, or taken away; inalienable",
+       "short": "unalienable"
+      },
+      {
+       "type": "word",
+       "label": "usurpation",
+       "pos": "noun",
+       "text": "A wrongful seizure or exercise of authority or privilege belonging to another; an encroachment",
+       "short": "usurpation"
+      },
+      {
+       "type": "word",
+       "label": "transient",
+       "pos": "adjective",
+       "text": "Passing with time; transitory",
+       "short": "transient"
+      },
+      {
+       "type": "word",
+       "label": "evince",
+       "pos": "verb",
+       "text": "To show or demonstrate clearly; manifest",
+       "short": "evince"
+      },
+      {
+       "type": "word",
+       "label": "relinquish",
+       "pos": "verb",
+       "text": "To give up or abandon (control of something or a claim, for example).",
+       "short": "relinquish"
+      },
+      {
+       "type": "word",
+       "label": "formidable",
+       "pos": "adjective",
+       "text": "Arousing fear, dread, or alarm",
+       "short": "formidable"
+      },
+      {
+       "type": "word",
+       "label": "acquiesce",
+       "pos": "verb",
+       "text": "To consent or comply passively or without protest",
+       "short": "acquiesce"
+      },
+      {
+       "type": "word",
+       "label": "rectitude",
+       "pos": "noun",
+       "text": "Moral uprightness; righteousness.",
+       "short": "rectitude"
+      },
+      {
+       "type": "word",
+       "label": "sufferance",
+       "pos": "noun",
+       "text": "Patient endurance, especially of pain or distress.",
+       "short": "sufferance"
+      },
+      {
+       "type": "word",
+       "label": "perfidy",
+       "pos": "noun",
+       "text": "Deliberate breach of faith; calculated violation of trust; treachery",
+       "short": "perfidy"
+      }
+     ],
+     "folder": "Words"
+    }
+   ],
+   "ftitle": "Writing",
+   "week": 1,
+   "lesson": 3
+  },
+  {
+   "page": "w1-lesson4-the-room-where-it-was-signed.html",
+   "title": "The Room Where It Was Signed",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The Assembly Room of Independence Hall in Philadelphia: a wide, plain room with tables, chairs and tall windows",
+       "credit": "Header: public-domain image, Library of Congress",
+       "alt": "The Assembly Room of Independence Hall in Philadelphia: a wide, plain room with tables, chairs and tall windows",
+       "short": "Header"
+      }
+     ],
+     "folder": "Pics",
+     "verify": [
+      "Header: public-domain image, Library of Congress"
+     ]
+    },
+    {
+     "name": "Assembly Room, Pennsylvania State House, 1776",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The door"
+      },
+      {
+       "type": "sign",
+       "label": "The President’s chair"
+      },
+      {
+       "type": "sign",
+       "label": "The delegates’ tables"
+      },
+      {
+       "type": "sign",
+       "label": "The window to the yard"
+      },
+      {
+       "type": "passage",
+       "place": "The door",
+       "paras": [
+        "When in the Course of human events, it becomes necessary for one people to dissolve the political bands which have connected them with another, and to assume among the powers of the earth, the separate and equal station to which the Laws of Nature and of Nature's God entitle them, a decent respect to the opinions of mankind requires that they should declare the causes which impel them to the separation."
+       ],
+       "cite": "From the document: Declaration of Independence: The Opening and the Principle",
+       "short": "Door"
+      },
+      {
+       "type": "passage",
+       "place": "The President’s chair",
+       "paras": [
+        "We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness.--That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed"
+       ],
+       "cite": "From the document: Declaration of Independence: The Opening and the Principle",
+       "short": "Chair"
+      },
+      {
+       "type": "passage",
+       "place": "The delegates’ tables",
+       "paras": [
+        "He has refused his Assent to Laws, the most wholesome and necessary for the public good.",
+        "He has forbidden his Governors to pass Laws of immediate and pressing importance, unless suspended in their operation till his Assent should be obtained; and when so suspended, he has utterly neglected to attend to them.",
+        "He has refused to pass other Laws for the accommodation of large districts of people, unless those people would relinquish the right of Representation in the Legislature, a right inestimable to them and formidable to tyrants only."
+       ],
+       "cite": "From the document: Declaration of Independence: The Grievances and the Conclusion",
+       "short": "Tables"
+      },
+      {
+       "type": "passage",
+       "place": "The window to the yard",
+       "paras": [
+        "solemnly publish and declare, That these United Colonies are, and of Right ought to be Free and Independent States",
+        "And for the support of this Declaration, with a firm reliance on the protection of divine Providence, we mutually pledge to each other our Lives, our Fortunes and our sacred Honor."
+       ],
+       "cite": "From the document: Declaration of Independence: The Grievances and the Conclusion",
+       "short": "Window"
+      }
+     ],
+     "folder": "Walk",
+     "verify": [
+      "Assembly Room, Pennsylvania State House, 1776"
+     ]
+    }
+   ],
+   "ftitle": "Signing",
+   "week": 1,
+   "lesson": 4
+  },
+  {
+   "page": "w2-lesson1-a-promise-written-as-procedure.html",
+   "title": "A Promise Written as Procedure",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The Preamble on the engrossed parchment of the Constitution at the National Archives",
+       "credit": "Header: public-domain image, National Archives",
+       "alt": "The Preamble on the engrossed parchment of the Constitution at the National Archives",
+       "short": "Header"
+      }
+     ],
+     "folder": "Pics",
+     "verify": [
+      "Header: public-domain image, National Archives"
+     ]
+    },
+    {
+     "name": "The Cover",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "The Preamble and the Bill of Rights",
+       "caption": "The Constitution of the United States",
+       "credit": "Cover: public-domain image, National Archives",
+       "alt": "The Bill of Rights on parchment at the National Archives",
+       "short": "Cover"
+      }
+     ],
+     "folder": "Cover",
+     "verify": [
+      "The Preamble and the Bill of Rights"
+     ]
+    },
+    {
+     "name": "Purpose to Procedure",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "form a more perfect Union"
+      },
+      {
+       "type": "sign",
+       "label": "establish Justice"
+      },
+      {
+       "type": "sign",
+       "label": "insure domestic Tranquility"
+      },
+      {
+       "type": "sign",
+       "label": "provide for the common defence"
+      },
+      {
+       "type": "sign",
+       "label": "promote the general Welfare"
+      },
+      {
+       "type": "sign",
+       "label": "secure the Blessings of Liberty"
+      },
+      {
+       "type": "moment",
+       "text": "respecting an establishment of religion, or prohibiting the free exercise thereof",
+       "cite": "(U.S. Constitution)",
+       "short": "respectin"
+      },
+      {
+       "type": "moment",
+       "text": "A well regulated Militia, being necessary to the security of a free State",
+       "cite": "(U.S. Constitution)",
+       "short": "A well"
+      },
+      {
+       "type": "moment",
+       "text": "No Soldier shall, in time of peace be quartered in any house, without the consent of the Owner",
+       "cite": "(U.S. Constitution)",
+       "short": "No"
+      },
+      {
+       "type": "moment",
+       "text": "to be informed of the nature and cause of the accusation",
+       "cite": "(U.S. Constitution)",
+       "short": "to be"
+      },
+      {
+       "type": "moment",
+       "text": "abridging the freedom of speech, or of the press",
+       "cite": "(U.S. Constitution)",
+       "short": "abridging"
+      },
+      {
+       "type": "moment",
+       "text": "Excessive bail shall not be required, nor excessive fines imposed",
+       "cite": "(U.S. Constitution)",
+       "short": "Excessive"
+      }
+     ],
+     "folder": "Aims"
+    }
+   ],
+   "ftitle": "Promise",
+   "week": 2,
+   "lesson": 1
+  },
+  {
+   "page": "w2-lesson2-watching-a-writer-define-a-word.html",
+   "title": "Watching a Writer Define a Word",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "An early printing of The Federalist",
+       "credit": "Header: public-domain image, Library of Congress",
+       "alt": "An early printing of The Federalist",
+       "short": "Header"
+      }
+     ],
+     "folder": "Pics",
+     "verify": [
+      "Header: public-domain image, Library of Congress"
+     ]
+    },
+    {
+     "name": "The Cover",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "Federalist No. 10",
+       "caption": "James Madison, 1787",
+       "credit": "Cover: public-domain image, Library of Congress",
+       "alt": "An early printed page of The Federalist",
+       "short": "Cover"
+      }
+     ],
+     "folder": "Cover",
+     "verify": [
+      "Federalist No. 10"
+     ]
+    },
+    {
+     "name": "The Fork",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Destroy liberty"
+      },
+      {
+       "type": "sign",
+       "label": "Give everyone the same opinions"
+      },
+      {
+       "type": "sign",
+       "label": "Control the effects"
+      },
+      {
+       "type": "moment",
+       "text": "Liberty is to faction what air is to fire, an aliment without which it instantly expires.",
+       "cite": "(Madison)",
+       "short": "Liberty"
+      },
+      {
+       "type": "moment",
+       "text": "The second expedient is as impracticable as the first would be unwise.",
+       "cite": "(Madison)",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "relief is only to be sought in the means of controlling its EFFECTS.",
+       "cite": "(Madison)",
+       "short": "relief is"
+      },
+      {
+       "type": "moment",
+       "text": "It could never be more truly said than of the first remedy, that it was worse than the disease.",
+       "cite": "(Madison)",
+       "short": "It could"
+      },
+      {
+       "type": "moment",
+       "text": "As long as the reason of man continues fallible, and he is at liberty to exercise it, different opinions will be formed.",
+       "cite": "(Madison)",
+       "short": "As long"
+      },
+      {
+       "type": "moment",
+       "text": "Extend the sphere, and you take in a greater variety of parties and interests",
+       "cite": "(Madison)",
+       "short": "Extend"
+      },
+      {
+       "type": "moment",
+       "text": "A republic, by which I mean a government in which the scheme of representation takes place, opens a different prospect, and promises the cure for which we are seeking.",
+       "cite": "(Madison)",
+       "short": "A"
+      }
+     ],
+     "folder": "Fork"
+    }
+   ],
+   "ftitle": "Defining",
+   "week": 2,
+   "lesson": 2
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The opening lines of the Preamble on the engrossed Constitution",
+       "credit": "Header: public-domain image, National Archives",
+       "alt": "The opening lines of the Preamble on the engrossed Constitution",
+       "short": "Header"
+      }
+     ],
+     "folder": "Pics",
+     "verify": [
+      "Header: public-domain image, National Archives"
+     ]
+    },
+    {
+     "name": "Ten Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "tranquility",
+       "pos": "noun",
+       "text": "The quality or state of being tranquil; serenity.",
+       "short": "tranquility"
+      },
+      {
+       "type": "word",
+       "label": "posterity",
+       "pos": "noun",
+       "text": "All of a person's descendants.",
+       "short": "posterity"
+      },
+      {
+       "type": "word",
+       "label": "faction",
+       "pos": "noun",
+       "text": "A group of persons forming a cohesive, usually contentious minority within a larger group.",
+       "short": "faction"
+      },
+      {
+       "type": "word",
+       "label": "impracticable",
+       "pos": "adjective",
+       "text": "Impossible to do or carry out",
+       "short": "impracticable"
+      },
+      {
+       "type": "word",
+       "label": "propensity",
+       "pos": "noun",
+       "text": "An innate inclination; a tendency.",
+       "short": "propensity"
+      },
+      {
+       "type": "word",
+       "label": "disparage",
+       "pos": "verb",
+       "text": "To speak of in a slighting or disrespectful way.",
+       "short": "disparage"
+      },
+      {
+       "type": "word",
+       "label": "jeopardy",
+       "pos": "noun",
+       "text": "A defendant's risk or danger of conviction when put on trial.",
+       "short": "jeopardy"
+      },
+      {
+       "type": "word",
+       "label": "animosity",
+       "pos": "noun",
+       "text": "Bitter hostility or open enmity; active hatred.",
+       "short": "animosity"
+      },
+      {
+       "type": "word",
+       "label": "infringe",
+       "pos": "verb",
+       "text": "To transgress or exceed the limits of; violate",
+       "short": "infringe"
+      },
+      {
+       "type": "word",
+       "label": "predominant",
+       "pos": "adjective",
+       "text": "Having the most importance, influence, or force",
+       "short": "predominant"
+      }
+     ],
+     "folder": "Words"
+    }
+   ],
+   "ftitle": "Writing",
+   "week": 2,
+   "lesson": 3
+  },
+  {
+   "page": "w2-lesson4-the-hall-where-congress-met.html",
+   "title": "The Hall Where Congress Met",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Federal Hall in New York in 1789",
+       "credit": "Header: public-domain image, Library of Congress",
+       "alt": "Federal Hall in New York in 1789",
+       "short": "Header"
+      }
+     ],
+     "folder": "Pics",
+     "verify": [
+      "Header: public-domain image, Library of Congress"
+     ]
+    },
+    {
+     "name": "Federal Hall, New York, 1789",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The balcony window"
+      },
+      {
+       "type": "sign",
+       "label": "The Senate chamber"
+      },
+      {
+       "type": "sign",
+       "label": "The House chamber"
+      },
+      {
+       "type": "sign",
+       "label": "The street door"
+      },
+      {
+       "type": "passage",
+       "place": "The balcony window",
+       "paras": [
+        "We the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America."
+       ],
+       "cite": "From the document: Preamble to the Constitution of the United States",
+       "short": "Balcony"
+      },
+      {
+       "type": "passage",
+       "place": "The Senate chamber",
+       "paras": [
+        "By a faction, I understand a number of citizens, whether amounting to a majority or a minority of the whole, who are united and actuated by some common impulse of passion, or of interest, adversed to the rights of other citizens, or to the permanent and aggregate interests of the community."
+       ],
+       "cite": "From the document: Federalist No. 10: The Union as a Safeguard Against Domestic Faction and Insurrection",
+       "short": "Senate"
+      },
+      {
+       "type": "passage",
+       "place": "The House chamber",
+       "paras": [
+        "Amendment I",
+        "Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances."
+       ],
+       "cite": "From the document: The Bill of Rights: Amendments I to X",
+       "short": "House"
+      },
+      {
+       "type": "passage",
+       "place": "The street door",
+       "paras": [
+        "Amendment IX",
+        "The enumeration in the Constitution, of certain rights, shall not be construed to deny or disparage others retained by the people."
+       ],
+       "cite": "From the document: The Bill of Rights: Amendments I to X",
+       "short": "Door"
+      }
+     ],
+     "folder": "Walk",
+     "verify": [
+      "Federal Hall, New York, 1789"
+     ]
+    }
+   ],
+   "ftitle": "Congress",
+   "week": 2,
+   "lesson": 4
+  },
+  {
+   "page": "w3-lesson1-a-speech-for-a-cemetery.html",
+   "title": "A Speech for a Cemetery",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A crowd gathered on the hillside at Gettysburg in November 1863",
+       "credit": "Header: public-domain image, National Archives",
+       "alt": "A crowd gathered on the hillside at Gettysburg in November 1863",
+       "short": "Header"
+      }
+     ],
+     "folder": "Pics",
+     "verify": [
+      "Header: public-domain image, National Archives"
+     ]
+    },
+    {
+     "name": "The Cover",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "The Gettysburg Address",
+       "caption": "Abraham Lincoln, 1863",
+       "credit": "Cover: public-domain image, Library of Congress",
+       "alt": "A photograph of Gettysburg, Pennsylvania, in November 1863",
+       "short": "Cover"
+      }
+     ],
+     "folder": "Cover",
+     "verify": [
+      "The Gettysburg Address"
+     ]
+    },
+    {
+     "name": "Then, Now, and the Larger Sense",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Then"
+      },
+      {
+       "type": "sign",
+       "label": "Now"
+      },
+      {
+       "type": "sign",
+       "label": "The larger sense"
+      },
+      {
+       "type": "moment",
+       "text": "Fourscore and seven years ago our fathers",
+       "cite": "(Lincoln, \"Gettysburg Address\")",
+       "short": "Fourscore"
+      },
+      {
+       "type": "moment",
+       "text": "Now we are engaged in a great civil war",
+       "cite": "(Lincoln, \"Gettysburg Address\")",
+       "short": "Now we"
+      },
+      {
+       "type": "moment",
+       "text": "We are met on a great battlefield of that war",
+       "cite": "(Lincoln, \"Gettysburg Address\")",
+       "short": "We are"
+      },
+      {
+       "type": "moment",
+       "text": "We have come to dedicate a portion of that field as a final resting-place",
+       "cite": "(Lincoln, \"Gettysburg Address\")",
+       "short": "We have"
+      },
+      {
+       "type": "moment",
+       "text": "It is altogether fitting and proper that we should do this",
+       "cite": "(Lincoln, \"Gettysburg Address\")",
+       "short": "It is"
+      },
+      {
+       "type": "moment",
+       "text": "But in a larger sense, we cannot dedicate, we cannot consecrate, we cannot hallow this ground",
+       "cite": "(Lincoln, \"Gettysburg Address\")",
+       "short": "But in a"
+      },
+      {
+       "type": "moment",
+       "text": "The brave men, living and dead who struggled here have consecrated it",
+       "cite": "(Lincoln, \"Gettysburg Address\")",
+       "short": "The brave"
+      },
+      {
+       "type": "moment",
+       "text": "The world will little note nor long remember what we say here",
+       "cite": "(Lincoln, \"Gettysburg Address\")",
+       "short": "The world"
+      },
+      {
+       "type": "moment",
+       "text": "It is for us the living rather to be dedicated here to the unfinished work",
+       "cite": "(Lincoln, \"Gettysburg Address\")",
+       "short": "It is for"
+      },
+      {
+       "type": "moment",
+       "text": "It is rather for us to be here dedicated to the great task remaining before us",
+       "cite": "(Lincoln, \"Gettysburg Address\")",
+       "short": "It is"
+      }
+     ],
+     "folder": "Then Now"
+    },
+    {
+     "name": "Three Uses of Dedicate",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Ground set apart"
+      },
+      {
+       "type": "sign",
+       "label": "A nation given to an idea"
+      },
+      {
+       "type": "sign",
+       "label": "People pledged to a task"
+      },
+      {
+       "type": "moment",
+       "text": "dedicated to the proposition that all men are created equal",
+       "cite": "(Lincoln, \"Gettysburg Address\")",
+       "short": "dedicated"
+      },
+      {
+       "type": "moment",
+       "text": "to dedicate a portion of that field as a final resting-place",
+       "cite": "(Lincoln, \"Gettysburg Address\")",
+       "short": "to"
+      },
+      {
+       "type": "moment",
+       "text": "to be dedicated here to the unfinished work",
+       "cite": "(Lincoln, \"Gettysburg Address\")",
+       "short": "to be"
+      }
+     ],
+     "folder": "Dedicate"
+    }
+   ],
+   "ftitle": "Cemetery",
+   "week": 3,
+   "lesson": 1
+  },
+  {
+   "page": "w3-lesson2-speeches-that-refuse-to-celebrate.html",
+   "title": "Speeches That Refuse to Celebrate",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The crowd gathered at the Capitol for the Second Inaugural, March 1865",
+       "credit": "Header: public-domain image, Library of Congress",
+       "alt": "The crowd gathered at the Capitol for the Second Inaugural, March 1865",
+       "short": "Header"
+      }
+     ],
+     "folder": "Pics",
+     "verify": [
+      "Header: public-domain image, Library of Congress"
+     ]
+    },
+    {
+     "name": "The Cover",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "Two Speeches",
+       "caption": "Washington, 1796 · Lincoln, 1865",
+       "credit": "Cover: public-domain image, Library of Congress",
+       "alt": "A printed page of Washington's Farewell Address from 1796",
+       "short": "Cover"
+      }
+     ],
+     "folder": "Cover",
+     "verify": [
+      "Two Speeches"
+     ]
+    },
+    {
+     "name": "Advice and the Reason Under It",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Advice: keep the union"
+      },
+      {
+       "type": "sign",
+       "label": "Advice: beware the spirit of party"
+      },
+      {
+       "type": "sign",
+       "label": "Advice: few political ties with other nations"
+      },
+      {
+       "type": "moment",
+       "text": "they must derive from union an exemption from those broils and wars between themselves",
+       "cite": "(Washington)",
+       "short": "they must"
+      },
+      {
+       "type": "moment",
+       "text": "they will avoid the necessity of those overgrown military establishments",
+       "cite": "(Washington)",
+       "short": "they will"
+      },
+      {
+       "type": "moment",
+       "text": "turns this disposition to the purposes of his own elevation, on the ruins of public liberty",
+       "cite": "(Washington)",
+       "short": "turns"
+      },
+      {
+       "type": "moment",
+       "text": "in those of the popular form, it is seen in its greatest rankness, and is truly their worst enemy",
+       "cite": "(Washington)",
+       "short": "in those"
+      },
+      {
+       "type": "moment",
+       "text": "Europe has a set of primary interests which to us have none; or a very remote relation.",
+       "cite": "(Washington)",
+       "short": "Europe"
+      },
+      {
+       "type": "moment",
+       "text": "betrays the former into a participation in the quarrels and wars of the latter without adequate inducement or justification",
+       "cite": "(Washington)",
+       "short": "betrays"
+      }
+     ],
+     "folder": "Advice"
+    }
+   ],
+   "ftitle": "Speeches",
+   "week": 3,
+   "lesson": 2
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The crowd, platform and flag at the Capitol for the Second Inaugural, March 1865",
+       "credit": "Header: public-domain image, Library of Congress",
+       "alt": "The crowd, platform and flag at the Capitol for the Second Inaugural, March 1865",
+       "short": "Header"
+      }
+     ],
+     "folder": "Pics",
+     "verify": [
+      "Header: public-domain image, Library of Congress"
+     ]
+    },
+    {
+     "name": "Ten Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "consecrate",
+       "pos": "verb",
+       "text": "To declare or set apart as sacred",
+       "short": "consecrate"
+      },
+      {
+       "type": "word",
+       "label": "detract",
+       "pos": "verb",
+       "text": "To reduce the value, importance, or quality of something. Often used with from",
+       "short": "detract"
+      },
+      {
+       "type": "word",
+       "label": "insurgent",
+       "pos": "adjective",
+       "text": "Rising in revolt against a government or other established authority.",
+       "short": "insurgent"
+      },
+      {
+       "type": "word",
+       "label": "deprecate",
+       "pos": "verb",
+       "text": "To express disapproval of; deplore.",
+       "short": "deprecate"
+      },
+      {
+       "type": "word",
+       "label": "scourge",
+       "pos": "noun",
+       "text": "A source of widespread dreadful affliction and devastation such as that caused by pestilence or war.",
+       "short": "scourge"
+      },
+      {
+       "type": "word",
+       "label": "engross",
+       "pos": "verb",
+       "text": "To occupy exclusively; absorb",
+       "short": "engross"
+      },
+      {
+       "type": "word",
+       "label": "palladium",
+       "pos": "noun",
+       "text": "A safeguard, especially one viewed as a guarantee of the integrity of social institutions",
+       "short": "palladium"
+      },
+      {
+       "type": "word",
+       "label": "vicissitude",
+       "pos": "noun",
+       "text": "A change or variation",
+       "short": "vicissitude"
+      },
+      {
+       "type": "word",
+       "label": "indispensable",
+       "pos": "adjective",
+       "text": "Absolutely necessary; essential.",
+       "short": "indispensable"
+      },
+      {
+       "type": "word",
+       "label": "alienate",
+       "pos": "verb",
+       "text": "To cause to become unfriendly or hostile; estrange",
+       "short": "alienate"
+      }
+     ],
+     "folder": "Words"
+    }
+   ],
+   "ftitle": "Writing",
+   "week": 3,
+   "lesson": 3
+  },
+  {
+   "page": "w3-lesson4-the-cemetery-on-the-hill.html",
+   "title": "The Cemetery on the Hill",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A 1913 panoramic photograph of the Soldiers' National Cemetery at Gettysburg, with curved rows of graves marked by small flags and a monument among the trees",
+       "credit": "Header: public-domain image, Library of Congress",
+       "alt": "A 1913 panoramic photograph of the Soldiers' National Cemetery at Gettysburg, with curved rows of graves marked by small flags and a monument among the trees",
+       "short": "Header"
+      }
+     ],
+     "folder": "Pics",
+     "verify": [
+      "Header: public-domain image, Library of Congress"
+     ]
+    },
+    {
+     "name": "Soldiers’ National Cemetery, Gettysburg, November 1863",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The road from town"
+      },
+      {
+       "type": "sign",
+       "label": "The speakers’ seats"
+      },
+      {
+       "type": "sign",
+       "label": "The rows of graves"
+      },
+      {
+       "type": "sign",
+       "label": "The view to the fields"
+      },
+      {
+       "type": "passage",
+       "place": "The road from town",
+       "paras": [
+        "We are met on a great battlefield of that war. We have come to dedicate a portion of that field as a final resting-place for those who here gave their lives that that nation might live."
+       ],
+       "cite": "From the document: The Gettysburg Address",
+       "short": "Road"
+      },
+      {
+       "type": "passage",
+       "place": "The speakers’ seats",
+       "paras": [
+        "Fourscore and seven years ago our fathers brought forth on this continent a new nation, conceived in liberty and dedicated to the proposition that all men are created equal. Now we are engaged in a great civil war, testing whether that nation or any nation so conceived and so dedicated can long endure."
+       ],
+       "cite": "From the document: The Gettysburg Address",
+       "short": "Seats"
+      },
+      {
+       "type": "passage",
+       "place": "The rows of graves",
+       "paras": [
+        "But in a larger sense, we cannot dedicate, we cannot consecrate, we cannot hallow this ground. The brave men, living and dead who struggled here have consecrated it far above our poor power to add or detract."
+       ],
+       "cite": "From the document: The Gettysburg Address",
+       "short": "Graves"
+      },
+      {
+       "type": "passage",
+       "place": "The view to the fields",
+       "paras": [
+        "It is for us the living rather to be dedicated here to the unfinished work which they who fought here have thus far so nobly advanced. It is rather for us to be here dedicated to the great task remaining before us--that from these honored dead we take increased devotion to that cause for which they gave the last full measure of devotion--that we here highly resolve that these dead shall not have died in vain, that this nation under God shall have a new birth of freedom, and that government of the people, by the people, for the people shall not perish from the earth."
+       ],
+       "cite": "From the document: The Gettysburg Address",
+       "short": "Fields"
+      }
+     ],
+     "folder": "Walk",
+     "verify": [
+      "Soldiers’ National Cemetery, Gettysburg, November 1863"
+     ]
+    }
+   ],
+   "ftitle": "The Hill",
+   "week": 3,
+   "lesson": 4
+  },
+  {
+   "page": "w4-lesson1-the-four-freedoms.html",
+   "title": "The Four Freedoms",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The first page of President Roosevelt's annual message to Congress, January 6, 1941",
+       "credit": "Header: public-domain image, National Archives",
+       "alt": "The first page of President Roosevelt's annual message to Congress, January 6, 1941",
+       "short": "Header"
+      }
+     ],
+     "folder": "Pics",
+     "verify": [
+      "Header: public-domain image, National Archives"
+     ]
+    },
+    {
+     "name": "The Cover",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cover",
+       "label": "The Four Freedoms",
+       "caption": "Franklin D. Roosevelt, 1941",
+       "credit": "Cover: public-domain image, Library of Congress",
+       "alt": "The United States Capitol, Washington, D.C.",
+       "short": "Cover"
+      }
+     ],
+     "folder": "Cover",
+     "verify": [
+      "The Four Freedoms"
+     ]
+    },
+    {
+     "name": "Free To, Free From",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Free to"
+      },
+      {
+       "type": "sign",
+       "label": "Free from"
+      },
+      {
+       "type": "moment",
+       "text": "freedom of speech and expression",
+       "cite": "(Roosevelt)",
+       "short": "freedom"
+      },
+      {
+       "type": "moment",
+       "text": "no nation will be in a position to commit an act of physical aggression against any neighbor",
+       "cite": "(Roosevelt)",
+       "short": "no nation"
+      },
+      {
+       "type": "moment",
+       "text": "freedom of every person to worship God in his own way",
+       "cite": "(Roosevelt)",
+       "short": "freedom"
+      },
+      {
+       "type": "moment",
+       "text": "economic understandings which will secure to every nation a healthy peacetime life for its inhabitants",
+       "cite": "(Roosevelt)",
+       "short": "economic"
+      }
+     ],
+     "folder": "Free"
+    }
+   ],
+   "ftitle": "Freedoms",
+   "week": 4,
+   "lesson": 1
+  },
+  {
+   "page": "w4-lesson2-answering-the-objections.html",
+   "title": "Answering the Objections",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "An AI-generated image of an empty jail cell: a metal bunk, a barred window with grey daylight, and a wooden stool holding a small stack of paper and a pencil.",
+       "credit": "Header: AI-generated image",
+       "alt": "An AI-generated image of an empty jail cell: a metal bunk, a barred window with grey daylight, and a wooden stool holding a small stack of paper and a pencil.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Pics",
+     "verify": [
+      "Header: AI-generated image"
+     ]
+    }
+   ],
+   "ftitle": "Objections",
+   "week": 4,
+   "lesson": 2
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The U.S. Capitol dome and building in Washington, D.C., seen from the lawn in a black-and-white photograph from 1939",
+       "credit": "Header: public-domain image, Library of Congress",
+       "alt": "The U.S. Capitol dome and building in Washington, D.C., seen from the lawn in a black-and-white photograph from 1939",
+       "short": "Header"
+      }
+     ],
+     "folder": "Pics",
+     "verify": [
+      "Header: public-domain image, Library of Congress"
+     ]
+    },
+    {
+     "name": "Ten Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "antithesis",
+       "pos": "noun",
+       "text": "The direct or exact opposite",
+       "short": "antithesis"
+      },
+      {
+       "type": "word",
+       "label": "aggression",
+       "pos": "noun",
+       "text": "A hostile act or military attack",
+       "short": "aggression"
+      },
+      {
+       "type": "word",
+       "label": "armament",
+       "pos": "noun",
+       "text": "All the military forces and war equipment of a country.",
+       "short": "armament"
+      },
+      {
+       "type": "word",
+       "label": "inhabitant",
+       "pos": "noun",
+       "text": "One that inhabits a place, especially as a permanent resident",
+       "short": "inhabitant"
+      },
+      {
+       "type": "word",
+       "label": "millennium",
+       "pos": "noun",
+       "text": "A hoped-for period of joy, serenity, prosperity, and justice.",
+       "short": "millennium"
+      },
+      {
+       "type": "word",
+       "label": "supremacy",
+       "pos": "noun",
+       "text": "Supreme power or authority.",
+       "short": "supremacy"
+      },
+      {
+       "type": "word",
+       "label": "domination",
+       "pos": "noun",
+       "text": "Control or power over another or others.",
+       "short": "domination"
+      },
+      {
+       "type": "word",
+       "label": "conception",
+       "pos": "noun",
+       "text": "Something conceived in the mind or believed by a group of people; a concept, thought, or belief",
+       "short": "conception"
+      },
+      {
+       "type": "word",
+       "label": "tyranny",
+       "pos": "noun",
+       "text": "Unjust or oppressive governmental power",
+       "short": "tyranny"
+      },
+      {
+       "type": "word",
+       "label": "destiny",
+       "pos": "noun",
+       "text": "The inevitable or necessary fate to which a particular person or thing is destined; one's lot.",
+       "short": "destiny"
+      }
+     ],
+     "folder": "Words"
+    }
+   ],
+   "ftitle": "Writing",
+   "week": 4,
+   "lesson": 3
+  },
+  {
+   "page": "w4-lesson4-making-two-texts-talk.html",
+   "title": "Making Two Texts Talk",
+   "activities": [
+    {
+     "name": "Rotunda for the Charters of Freedom, National Archives",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Declaration case"
+      },
+      {
+       "type": "sign",
+       "label": "The Constitution cases"
+      },
+      {
+       "type": "sign",
+       "label": "The Bill of Rights case"
+      },
+      {
+       "type": "sign",
+       "label": "The murals"
+      },
+      {
+       "type": "passage",
+       "place": "The Declaration case",
+       "paras": [
+        "We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness.--That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed, --That whenever any Form of Government becomes destructive of these ends, it is the Right of the People to alter or to abolish it, and to institute new Government, laying its foundation on such principles and organizing its powers in such form, as to them shall seem most likely to effect their Safety and Happiness."
+       ],
+       "cite": "From the document: Declaration of Independence: The Opening and the Principle",
+       "short": "Declaration"
+      },
+      {
+       "type": "passage",
+       "place": "The Constitution cases",
+       "paras": [
+        "We the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America."
+       ],
+       "cite": "From the document: Preamble to the Constitution of the United States",
+       "short": "Constitution"
+      },
+      {
+       "type": "passage",
+       "place": "The Bill of Rights case",
+       "paras": [
+        "Amendment I",
+        "Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances.",
+        "Amendment IX",
+        "The enumeration in the Constitution, of certain rights, shall not be construed to deny or disparage others retained by the people."
+       ],
+       "cite": "From the document: The Bill of Rights: Amendments I to X",
+       "short": "Rights"
+      },
+      {
+       "type": "passage",
+       "place": "The murals",
+       "paras": [
+        "The history of the present King of Great Britain is a history of repeated injuries and usurpations, all having in direct object the establishment of an absolute Tyranny over these States. To prove this, let Facts be submitted to a candid world."
+       ],
+       "cite": "From the document: Declaration of Independence: The Opening and the Principle",
+       "short": "Murals"
+      }
+     ],
+     "folder": "Walk",
+     "verify": [
+      "Rotunda for the Charters of Freedom, National Archives"
+     ]
+    }
+   ],
+   "ftitle": "Two Texts",
+   "week": 4,
+   "lesson": 4
+  }
+ ],
+ "note": "Header and cover pictures (public domain, credited on each card; one AI-generated header), the sign of each sorting place, lines of the documents word for word with their citation, the four walks' places and passages, and the Word Study words with their dictionary definitions. Nothing from the letter that is still in copyright, nothing from a play."
+}

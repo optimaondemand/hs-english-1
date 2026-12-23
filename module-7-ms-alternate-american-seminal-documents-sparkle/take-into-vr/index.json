@@ -1,0 +1,1419 @@
+{
+ "version": 1,
+ "module": "American Seminal Documents",
+ "made": "2026-12-23",
+ "lessons": [
+  {
+   "page": "w1-lesson1-what-a-declaration-does.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "What a Declaration Does",
+   "folder": "Week 1/Lesson 1 - Parts",
+   "combined": {
+    "path": "Week 1/Lesson 1 - Parts/Lesson 1 - all cards.pdf",
+    "bytes": 358906
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - Parts/Pics/01 - Header.pdf",
+     "thumb": "th/1-1/01.jpg",
+     "activity": "Header Picture",
+     "label": "The engrossed parchment copy of the Declaration of Independence at the National Archives",
+     "bytes": 200980
+    },
+    {
+     "path": "Week 1/Lesson 1 - Parts/Cover/01 - Cover.pdf",
+     "thumb": "th/1-1/02.jpg",
+     "activity": "The Cover",
+     "label": "The Declaration of Independence",
+     "bytes": 163972
+    },
+    {
+     "path": "Week 1/Lesson 1 - Parts/Parts/01 - The open.pdf",
+     "thumb": "th/1-1/03.jpg",
+     "activity": "The Four Parts",
+     "label": "The opening",
+     "bytes": 18775
+    },
+    {
+     "path": "Week 1/Lesson 1 - Parts/Parts/02 - The prin.pdf",
+     "thumb": "th/1-1/04.jpg",
+     "activity": "The Four Parts",
+     "label": "The principle",
+     "bytes": 18283
+    },
+    {
+     "path": "Week 1/Lesson 1 - Parts/Parts/03 - The grie.pdf",
+     "thumb": "th/1-1/05.jpg",
+     "activity": "The Four Parts",
+     "label": "The grievances",
+     "bytes": 18696
+    },
+    {
+     "path": "Week 1/Lesson 1 - Parts/Parts/04 - The conc.pdf",
+     "thumb": "th/1-1/06.jpg",
+     "activity": "The Four Parts",
+     "label": "The conclusion",
+     "bytes": 17897
+    },
+    {
+     "path": "Week 1/Lesson 1 - Parts/Parts/05 - For.pdf",
+     "thumb": "th/1-1/07.jpg",
+     "activity": "The Four Parts",
+     "label": "For imposing Taxes on us without our Consent",
+     "bytes": 21240
+    },
+    {
+     "path": "Week 1/Lesson 1 - Parts/Parts/06 - For.pdf",
+     "thumb": "th/1-1/08.jpg",
+     "activity": "The Four Parts",
+     "label": "For depriving us in many cases, of the benefits of Trial by Jury",
+     "bytes": 21707
+    },
+    {
+     "path": "Week 1/Lesson 1 - Parts/Parts/07 - that all.pdf",
+     "thumb": "th/1-1/09.jpg",
+     "activity": "The Four Parts",
+     "label": "that all men are created equal",
+     "bytes": 20241
+    },
+    {
+     "path": "Week 1/Lesson 1 - Parts/Parts/08 - that.pdf",
+     "thumb": "th/1-1/10.jpg",
+     "activity": "The Four Parts",
+     "label": "that among these are Life, Liberty and the pursuit of Happiness",
+     "bytes": 21456
+    },
+    {
+     "path": "Week 1/Lesson 1 - Parts/Parts/09 - we.pdf",
+     "thumb": "th/1-1/11.jpg",
+     "activity": "The Four Parts",
+     "label": "we mutually pledge to each other our Lives, our Fortunes and our sacred Honor",
+     "bytes": 22061
+    },
+    {
+     "path": "Week 1/Lesson 1 - Parts/Parts/10 - these.pdf",
+     "thumb": "th/1-1/12.jpg",
+     "activity": "The Four Parts",
+     "label": "these United Colonies are, and of Right ought to be Free and Independent States",
+     "bytes": 21805
+    },
+    {
+     "path": "Week 1/Lesson 1 - Parts/Parts/11 - a decent.pdf",
+     "thumb": "th/1-1/13.jpg",
+     "activity": "The Four Parts",
+     "label": "a decent respect to the opinions of mankind requires that they should declare the causes which impel them to the separation",
+     "bytes": 21081
+    },
+    {
+     "path": "Week 1/Lesson 1 - Parts/Parts/12 - it.pdf",
+     "thumb": "th/1-1/14.jpg",
+     "activity": "The Four Parts",
+     "label": "it becomes necessary for one people to dissolve the political bands which have connected them with another",
+     "bytes": 21041
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-the-grievances-as-evidence.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "The Grievances as Evidence",
+   "folder": "Week 1/Lesson 2 - Evidence",
+   "combined": {
+    "path": "Week 1/Lesson 2 - Evidence/Lesson 2 - all cards.pdf",
+    "bytes": 333821
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - Evidence/Pics/01 - Header.pdf",
+     "thumb": "th/1-2/01.jpg",
+     "activity": "Header Picture",
+     "label": "The engrossed parchment of the Declaration of Independence",
+     "bytes": 208594
+    },
+    {
+     "path": "Week 1/Lesson 2 - Evidence/Cover/01 - Cover.pdf",
+     "thumb": "th/1-2/02.jpg",
+     "activity": "The Cover",
+     "label": "The Grievances",
+     "bytes": 133698
+    },
+    {
+     "path": "Week 1/Lesson 2 - Evidence/Charges/01 - Consent.pdf",
+     "thumb": "th/1-2/03.jpg",
+     "activity": "The Bill of Charges",
+     "label": "Consent of the governed",
+     "bytes": 20302
+    },
+    {
+     "path": "Week 1/Lesson 2 - Evidence/Charges/02 - Liberty.pdf",
+     "thumb": "th/1-2/04.jpg",
+     "activity": "The Bill of Charges",
+     "label": "Liberty",
+     "bytes": 19271
+    },
+    {
+     "path": "Week 1/Lesson 2 - Evidence/Charges/03 - Life.pdf",
+     "thumb": "th/1-2/05.jpg",
+     "activity": "The Bill of Charges",
+     "label": "Life",
+     "bytes": 18807
+    },
+    {
+     "path": "Week 1/Lesson 2 - Evidence/Charges/04 - He has.pdf",
+     "thumb": "th/1-2/06.jpg",
+     "activity": "The Bill of Charges",
+     "label": "He has dissolved Representative Houses repeatedly, for opposing with manly firmness his invasions on the rights of the people.",
+     "bytes": 22096
+    },
+    {
+     "path": "Week 1/Lesson 2 - Evidence/Charges/05 - For.pdf",
+     "thumb": "th/1-2/07.jpg",
+     "activity": "The Bill of Charges",
+     "label": "For depriving us in many cases, of the benefits of Trial by Jury",
+     "bytes": 21509
+    },
+    {
+     "path": "Week 1/Lesson 2 - Evidence/Charges/06 - He has.pdf",
+     "thumb": "th/1-2/08.jpg",
+     "activity": "The Bill of Charges",
+     "label": "He has plundered our seas, ravaged our Coasts, burnt our towns, and destroyed the lives of our people.",
+     "bytes": 22743
+    },
+    {
+     "path": "Week 1/Lesson 2 - Evidence/Charges/07 - For.pdf",
+     "thumb": "th/1-2/09.jpg",
+     "activity": "The Bill of Charges",
+     "label": "For imposing Taxes on us without our Consent",
+     "bytes": 21575
+    },
+    {
+     "path": "Week 1/Lesson 2 - Evidence/Charges/08 - For.pdf",
+     "thumb": "th/1-2/10.jpg",
+     "activity": "The Bill of Charges",
+     "label": "For transporting us beyond Seas to be tried for pretended offences",
+     "bytes": 20954
+    },
+    {
+     "path": "Week 1/Lesson 2 - Evidence/Charges/09 - For.pdf",
+     "thumb": "th/1-2/11.jpg",
+     "activity": "The Bill of Charges",
+     "label": "For suspending our own Legislatures, and declaring themselves invested with power to legislate for us in all cases whatsoever.",
+     "bytes": 21416
+    },
+    {
+     "path": "Week 1/Lesson 2 - Evidence/Charges/10 - He is at.pdf",
+     "thumb": "th/1-2/12.jpg",
+     "activity": "The Bill of Charges",
+     "label": "He is at this time transporting large Armies of foreign Mercenaries to compleat the works of death, desolation and tyranny",
+     "bytes": 21493
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 1/Lesson 3 - Writing",
+   "combined": {
+    "path": "Week 1/Lesson 3 - Writing/Lesson 3 - all cards.pdf",
+    "bytes": 222708
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 3 - Writing/Pics/01 - Header.pdf",
+     "thumb": "th/1-3/01.jpg",
+     "activity": "Header Picture",
+     "label": "Detail of the opening lines of the engrossed Declaration of Independence",
+     "bytes": 201937
+    },
+    {
+     "path": "Week 1/Lesson 3 - Writing/Words/01 - unalienabl.pdf",
+     "thumb": "th/1-3/02.jpg",
+     "activity": "Ten Words",
+     "label": "unalienable",
+     "bytes": 28439
+    },
+    {
+     "path": "Week 1/Lesson 3 - Writing/Words/02 - usurpation.pdf",
+     "thumb": "th/1-3/03.jpg",
+     "activity": "Ten Words",
+     "label": "usurpation",
+     "bytes": 27899
+    },
+    {
+     "path": "Week 1/Lesson 3 - Writing/Words/03 - transient.pdf",
+     "thumb": "th/1-3/04.jpg",
+     "activity": "Ten Words",
+     "label": "transient",
+     "bytes": 27467
+    },
+    {
+     "path": "Week 1/Lesson 3 - Writing/Words/04 - evince.pdf",
+     "thumb": "th/1-3/05.jpg",
+     "activity": "Ten Words",
+     "label": "evince",
+     "bytes": 26563
+    },
+    {
+     "path": "Week 1/Lesson 3 - Writing/Words/05 - relinquish.pdf",
+     "thumb": "th/1-3/06.jpg",
+     "activity": "Ten Words",
+     "label": "relinquish",
+     "bytes": 28088
+    },
+    {
+     "path": "Week 1/Lesson 3 - Writing/Words/06 - formidable.pdf",
+     "thumb": "th/1-3/07.jpg",
+     "activity": "Ten Words",
+     "label": "formidable",
+     "bytes": 26952
+    },
+    {
+     "path": "Week 1/Lesson 3 - Writing/Words/07 - acquiesce.pdf",
+     "thumb": "th/1-3/08.jpg",
+     "activity": "Ten Words",
+     "label": "acquiesce",
+     "bytes": 26473
+    },
+    {
+     "path": "Week 1/Lesson 3 - Writing/Words/08 - rectitude.pdf",
+     "thumb": "th/1-3/09.jpg",
+     "activity": "Ten Words",
+     "label": "rectitude",
+     "bytes": 26036
+    },
+    {
+     "path": "Week 1/Lesson 3 - Writing/Words/09 - sufferance.pdf",
+     "thumb": "th/1-3/10.jpg",
+     "activity": "Ten Words",
+     "label": "sufferance",
+     "bytes": 25816
+    },
+    {
+     "path": "Week 1/Lesson 3 - Writing/Words/10 - perfidy.pdf",
+     "thumb": "th/1-3/11.jpg",
+     "activity": "Ten Words",
+     "label": "perfidy",
+     "bytes": 26497
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-the-room-where-it-was-signed.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "The Room Where It Was Signed",
+   "folder": "Week 1/Lesson 4 - Signing",
+   "combined": {
+    "path": "Week 1/Lesson 4 - Signing/Lesson 4 - all cards.pdf",
+    "bytes": 209376
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - Signing/Pics/01 - Header.pdf",
+     "thumb": "th/1-4/01.jpg",
+     "activity": "Header Picture",
+     "label": "The Assembly Room of Independence Hall in Philadelphia: a wide, plain room with tables, chairs and tall windows",
+     "bytes": 196907
+    },
+    {
+     "path": "Week 1/Lesson 4 - Signing/Walk/01 - The door.pdf",
+     "thumb": "th/1-4/02.jpg",
+     "activity": "Assembly Room, Pennsylvania State House, 1776",
+     "label": "The door",
+     "bytes": 21091
+    },
+    {
+     "path": "Week 1/Lesson 4 - Signing/Walk/02 - The Pres.pdf",
+     "thumb": "th/1-4/03.jpg",
+     "activity": "Assembly Room, Pennsylvania State House, 1776",
+     "label": "The President’s chair",
+     "bytes": 21314
+    },
+    {
+     "path": "Week 1/Lesson 4 - Signing/Walk/03 - The dele.pdf",
+     "thumb": "th/1-4/04.jpg",
+     "activity": "Assembly Room, Pennsylvania State House, 1776",
+     "label": "The delegates’ tables",
+     "bytes": 22126
+    },
+    {
+     "path": "Week 1/Lesson 4 - Signing/Walk/04 - The wind.pdf",
+     "thumb": "th/1-4/05.jpg",
+     "activity": "Assembly Room, Pennsylvania State House, 1776",
+     "label": "The window to the yard",
+     "bytes": 21992
+    },
+    {
+     "path": "Week 1/Lesson 4 - Signing/Walk/05 - Door.pdf",
+     "thumb": "th/1-4/06.jpg",
+     "activity": "Assembly Room, Pennsylvania State House, 1776",
+     "label": null,
+     "bytes": 23170
+    },
+    {
+     "path": "Week 1/Lesson 4 - Signing/Walk/06 - Chair.pdf",
+     "thumb": "th/1-4/07.jpg",
+     "activity": "Assembly Room, Pennsylvania State House, 1776",
+     "label": null,
+     "bytes": 23963
+    },
+    {
+     "path": "Week 1/Lesson 4 - Signing/Walk/07 - Tables.pdf",
+     "thumb": "th/1-4/08.jpg",
+     "activity": "Assembly Room, Pennsylvania State House, 1776",
+     "label": null,
+     "bytes": 23091
+    },
+    {
+     "path": "Week 1/Lesson 4 - Signing/Walk/08 - Window.pdf",
+     "thumb": "th/1-4/09.jpg",
+     "activity": "Assembly Room, Pennsylvania State House, 1776",
+     "label": null,
+     "bytes": 23375
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-a-promise-written-as-procedure.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "A Promise Written as Procedure",
+   "folder": "Week 2/Lesson 1 - Promise",
+   "combined": {
+    "path": "Week 2/Lesson 1 - Promise/Lesson 1 - all cards.pdf",
+    "bytes": 357427
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - Promise/Pics/01 - Header.pdf",
+     "thumb": "th/2-1/01.jpg",
+     "activity": "Header Picture",
+     "label": "The Preamble on the engrossed parchment of the Constitution at the National Archives",
+     "bytes": 202723
+    },
+    {
+     "path": "Week 2/Lesson 1 - Promise/Cover/01 - Cover.pdf",
+     "thumb": "th/2-1/02.jpg",
+     "activity": "The Cover",
+     "label": "The Preamble and the Bill of Rights",
+     "bytes": 161316
+    },
+    {
+     "path": "Week 2/Lesson 1 - Promise/Aims/01 - form a m.pdf",
+     "thumb": "th/2-1/03.jpg",
+     "activity": "Purpose to Procedure",
+     "label": "form a more perfect Union",
+     "bytes": 18304
+    },
+    {
+     "path": "Week 2/Lesson 1 - Promise/Aims/02 - establis.pdf",
+     "thumb": "th/2-1/04.jpg",
+     "activity": "Purpose to Procedure",
+     "label": "establish Justice",
+     "bytes": 18503
+    },
+    {
+     "path": "Week 2/Lesson 1 - Promise/Aims/03 - insure d.pdf",
+     "thumb": "th/2-1/05.jpg",
+     "activity": "Purpose to Procedure",
+     "label": "insure domestic Tranquility",
+     "bytes": 18773
+    },
+    {
+     "path": "Week 2/Lesson 1 - Promise/Aims/04 - provide.pdf",
+     "thumb": "th/2-1/06.jpg",
+     "activity": "Purpose to Procedure",
+     "label": "provide for the common defence",
+     "bytes": 19248
+    },
+    {
+     "path": "Week 2/Lesson 1 - Promise/Aims/05 - promote.pdf",
+     "thumb": "th/2-1/07.jpg",
+     "activity": "Purpose to Procedure",
+     "label": "promote the general Welfare",
+     "bytes": 19078
+    },
+    {
+     "path": "Week 2/Lesson 1 - Promise/Aims/06 - secure t.pdf",
+     "thumb": "th/2-1/08.jpg",
+     "activity": "Purpose to Procedure",
+     "label": "secure the Blessings of Liberty",
+     "bytes": 19849
+    },
+    {
+     "path": "Week 2/Lesson 1 - Promise/Aims/07 - respecti.pdf",
+     "thumb": "th/2-1/09.jpg",
+     "activity": "Purpose to Procedure",
+     "label": "respecting an establishment of religion, or prohibiting the free exercise thereof",
+     "bytes": 21229
+    },
+    {
+     "path": "Week 2/Lesson 1 - Promise/Aims/08 - A well.pdf",
+     "thumb": "th/2-1/10.jpg",
+     "activity": "Purpose to Procedure",
+     "label": "A well regulated Militia, being necessary to the security of a free State",
+     "bytes": 21597
+    },
+    {
+     "path": "Week 2/Lesson 1 - Promise/Aims/09 - No.pdf",
+     "thumb": "th/2-1/11.jpg",
+     "activity": "Purpose to Procedure",
+     "label": "No Soldier shall, in time of peace be quartered in any house, without the consent of the Owner",
+     "bytes": 22278
+    },
+    {
+     "path": "Week 2/Lesson 1 - Promise/Aims/10 - to be.pdf",
+     "thumb": "th/2-1/12.jpg",
+     "activity": "Purpose to Procedure",
+     "label": "to be informed of the nature and cause of the accusation",
+     "bytes": 20253
+    },
+    {
+     "path": "Week 2/Lesson 1 - Promise/Aims/11 - abridgin.pdf",
+     "thumb": "th/2-1/13.jpg",
+     "activity": "Purpose to Procedure",
+     "label": "abridging the freedom of speech, or of the press",
+     "bytes": 21472
+    },
+    {
+     "path": "Week 2/Lesson 1 - Promise/Aims/12 - Excessiv.pdf",
+     "thumb": "th/2-1/14.jpg",
+     "activity": "Purpose to Procedure",
+     "label": "Excessive bail shall not be required, nor excessive fines imposed",
+     "bytes": 21702
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-watching-a-writer-define-a-word.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "Watching a Writer Define a Word",
+   "folder": "Week 2/Lesson 2 - Defining",
+   "combined": {
+    "path": "Week 2/Lesson 2 - Defining/Lesson 2 - all cards.pdf",
+    "bytes": 230133
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2 - Defining/Pics/01 - Header.pdf",
+     "thumb": "th/2-2/01.jpg",
+     "activity": "Header Picture",
+     "label": "An early printing of The Federalist",
+     "bytes": 93317
+    },
+    {
+     "path": "Week 2/Lesson 2 - Defining/Cover/01 - Cover.pdf",
+     "thumb": "th/2-2/02.jpg",
+     "activity": "The Cover",
+     "label": "Federalist No. 10",
+     "bytes": 144940
+    },
+    {
+     "path": "Week 2/Lesson 2 - Defining/Fork/01 - Destroy.pdf",
+     "thumb": "th/2-2/03.jpg",
+     "activity": "The Fork",
+     "label": "Destroy liberty",
+     "bytes": 18188
+    },
+    {
+     "path": "Week 2/Lesson 2 - Defining/Fork/02 - Give eve.pdf",
+     "thumb": "th/2-2/04.jpg",
+     "activity": "The Fork",
+     "label": "Give everyone the same opinions",
+     "bytes": 19195
+    },
+    {
+     "path": "Week 2/Lesson 2 - Defining/Fork/03 - Control.pdf",
+     "thumb": "th/2-2/05.jpg",
+     "activity": "The Fork",
+     "label": "Control the effects",
+     "bytes": 18311
+    },
+    {
+     "path": "Week 2/Lesson 2 - Defining/Fork/04 - Liberty.pdf",
+     "thumb": "th/2-2/06.jpg",
+     "activity": "The Fork",
+     "label": "Liberty is to faction what air is to fire, an aliment without which it instantly expires.",
+     "bytes": 21212
+    },
+    {
+     "path": "Week 2/Lesson 2 - Defining/Fork/05 - The.pdf",
+     "thumb": "th/2-2/07.jpg",
+     "activity": "The Fork",
+     "label": "The second expedient is as impracticable as the first would be unwise.",
+     "bytes": 20403
+    },
+    {
+     "path": "Week 2/Lesson 2 - Defining/Fork/06 - relief i.pdf",
+     "thumb": "th/2-2/08.jpg",
+     "activity": "The Fork",
+     "label": "relief is only to be sought in the means of controlling its EFFECTS.",
+     "bytes": 20707
+    },
+    {
+     "path": "Week 2/Lesson 2 - Defining/Fork/07 - It could.pdf",
+     "thumb": "th/2-2/09.jpg",
+     "activity": "The Fork",
+     "label": "It could never be more truly said than of the first remedy, that it was worse than the disease.",
+     "bytes": 20911
+    },
+    {
+     "path": "Week 2/Lesson 2 - Defining/Fork/08 - As long.pdf",
+     "thumb": "th/2-2/10.jpg",
+     "activity": "The Fork",
+     "label": "As long as the reason of man continues fallible, and he is at liberty to exercise it, different opinions will be formed.",
+     "bytes": 21937
+    },
+    {
+     "path": "Week 2/Lesson 2 - Defining/Fork/09 - Extend.pdf",
+     "thumb": "th/2-2/11.jpg",
+     "activity": "The Fork",
+     "label": "Extend the sphere, and you take in a greater variety of parties and interests",
+     "bytes": 21305
+    },
+    {
+     "path": "Week 2/Lesson 2 - Defining/Fork/10 - A.pdf",
+     "thumb": "th/2-2/12.jpg",
+     "activity": "The Fork",
+     "label": "A republic, by which I mean a government in which the scheme of representation takes place, opens a different prospect, and promises the cure for which we are seeking.",
+     "bytes": 21589
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 2/Lesson 3 - Writing",
+   "combined": {
+    "path": "Week 2/Lesson 3 - Writing/Lesson 3 - all cards.pdf",
+    "bytes": 219266
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 3 - Writing/Pics/01 - Header.pdf",
+     "thumb": "th/2-3/01.jpg",
+     "activity": "Header Picture",
+     "label": "The opening lines of the Preamble on the engrossed Constitution",
+     "bytes": 198743
+    },
+    {
+     "path": "Week 2/Lesson 3 - Writing/Words/01 - tranquilit.pdf",
+     "thumb": "th/2-3/02.jpg",
+     "activity": "Ten Words",
+     "label": "tranquility",
+     "bytes": 26424
+    },
+    {
+     "path": "Week 2/Lesson 3 - Writing/Words/02 - posterity.pdf",
+     "thumb": "th/2-3/03.jpg",
+     "activity": "Ten Words",
+     "label": "posterity",
+     "bytes": 25574
+    },
+    {
+     "path": "Week 2/Lesson 3 - Writing/Words/03 - faction.pdf",
+     "thumb": "th/2-3/04.jpg",
+     "activity": "Ten Words",
+     "label": "faction",
+     "bytes": 26841
+    },
+    {
+     "path": "Week 2/Lesson 3 - Writing/Words/04 - impractica.pdf",
+     "thumb": "th/2-3/05.jpg",
+     "activity": "Ten Words",
+     "label": "impracticable",
+     "bytes": 27085
+    },
+    {
+     "path": "Week 2/Lesson 3 - Writing/Words/05 - propensity.pdf",
+     "thumb": "th/2-3/06.jpg",
+     "activity": "Ten Words",
+     "label": "propensity",
+     "bytes": 25364
+    },
+    {
+     "path": "Week 2/Lesson 3 - Writing/Words/06 - disparage.pdf",
+     "thumb": "th/2-3/07.jpg",
+     "activity": "Ten Words",
+     "label": "disparage",
+     "bytes": 27065
+    },
+    {
+     "path": "Week 2/Lesson 3 - Writing/Words/07 - jeopardy.pdf",
+     "thumb": "th/2-3/08.jpg",
+     "activity": "Ten Words",
+     "label": "jeopardy",
+     "bytes": 27452
+    },
+    {
+     "path": "Week 2/Lesson 3 - Writing/Words/08 - animosity.pdf",
+     "thumb": "th/2-3/09.jpg",
+     "activity": "Ten Words",
+     "label": "animosity",
+     "bytes": 26354
+    },
+    {
+     "path": "Week 2/Lesson 3 - Writing/Words/09 - infringe.pdf",
+     "thumb": "th/2-3/10.jpg",
+     "activity": "Ten Words",
+     "label": "infringe",
+     "bytes": 26717
+    },
+    {
+     "path": "Week 2/Lesson 3 - Writing/Words/10 - predominan.pdf",
+     "thumb": "th/2-3/11.jpg",
+     "activity": "Ten Words",
+     "label": "predominant",
+     "bytes": 27995
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-the-hall-where-congress-met.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "The Hall Where Congress Met",
+   "folder": "Week 2/Lesson 4 - Congress",
+   "combined": {
+    "path": "Week 2/Lesson 4 - Congress/Lesson 4 - all cards.pdf",
+    "bytes": 200756
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - Congress/Pics/01 - Header.pdf",
+     "thumb": "th/2-4/01.jpg",
+     "activity": "Header Picture",
+     "label": "Federal Hall in New York in 1789",
+     "bytes": 188826
+    },
+    {
+     "path": "Week 2/Lesson 4 - Congress/Walk/01 - The balc.pdf",
+     "thumb": "th/2-4/02.jpg",
+     "activity": "Federal Hall, New York, 1789",
+     "label": "The balcony window",
+     "bytes": 21734
+    },
+    {
+     "path": "Week 2/Lesson 4 - Congress/Walk/02 - The Sena.pdf",
+     "thumb": "th/2-4/03.jpg",
+     "activity": "Federal Hall, New York, 1789",
+     "label": "The Senate chamber",
+     "bytes": 20483
+    },
+    {
+     "path": "Week 2/Lesson 4 - Congress/Walk/03 - The Hous.pdf",
+     "thumb": "th/2-4/04.jpg",
+     "activity": "Federal Hall, New York, 1789",
+     "label": "The House chamber",
+     "bytes": 20487
+    },
+    {
+     "path": "Week 2/Lesson 4 - Congress/Walk/04 - The stre.pdf",
+     "thumb": "th/2-4/05.jpg",
+     "activity": "Federal Hall, New York, 1789",
+     "label": "The street door",
+     "bytes": 20514
+    },
+    {
+     "path": "Week 2/Lesson 4 - Congress/Walk/05 - Balcony.pdf",
+     "thumb": "th/2-4/06.jpg",
+     "activity": "Federal Hall, New York, 1789",
+     "label": null,
+     "bytes": 23325
+    },
+    {
+     "path": "Week 2/Lesson 4 - Congress/Walk/06 - Senate.pdf",
+     "thumb": "th/2-4/07.jpg",
+     "activity": "Federal Hall, New York, 1789",
+     "label": null,
+     "bytes": 23988
+    },
+    {
+     "path": "Week 2/Lesson 4 - Congress/Walk/07 - House.pdf",
+     "thumb": "th/2-4/08.jpg",
+     "activity": "Federal Hall, New York, 1789",
+     "label": null,
+     "bytes": 24351
+    },
+    {
+     "path": "Week 2/Lesson 4 - Congress/Walk/08 - Door.pdf",
+     "thumb": "th/2-4/09.jpg",
+     "activity": "Federal Hall, New York, 1789",
+     "label": null,
+     "bytes": 21838
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-a-speech-for-a-cemetery.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "A Speech for a Cemetery",
+   "folder": "Week 3/Lesson 1 - Cemetery",
+   "combined": {
+    "path": "Week 3/Lesson 1 - Cemetery/Lesson 1 - all cards.pdf",
+    "bytes": 235939
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Pics/01 - Header.pdf",
+     "thumb": "th/3-1/01.jpg",
+     "activity": "Header Picture",
+     "label": "A crowd gathered on the hillside at Gettysburg in November 1863",
+     "bytes": 181523
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Cover/01 - Cover.pdf",
+     "thumb": "th/3-1/02.jpg",
+     "activity": "The Cover",
+     "label": "The Gettysburg Address",
+     "bytes": 56261
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Then Now/01 - Then.pdf",
+     "thumb": "th/3-1/03.jpg",
+     "activity": "Then, Now, and the Larger Sense",
+     "label": "Then",
+     "bytes": 18334
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Then Now/02 - Now.pdf",
+     "thumb": "th/3-1/04.jpg",
+     "activity": "Then, Now, and the Larger Sense",
+     "label": "Now",
+     "bytes": 18525
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Then Now/03 - The larg.pdf",
+     "thumb": "th/3-1/05.jpg",
+     "activity": "Then, Now, and the Larger Sense",
+     "label": "The larger sense",
+     "bytes": 18831
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Then Now/04 - Fourscor.pdf",
+     "thumb": "th/3-1/06.jpg",
+     "activity": "Then, Now, and the Larger Sense",
+     "label": "Fourscore and seven years ago our fathers",
+     "bytes": 21328
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Then Now/05 - Now we.pdf",
+     "thumb": "th/3-1/07.jpg",
+     "activity": "Then, Now, and the Larger Sense",
+     "label": "Now we are engaged in a great civil war",
+     "bytes": 21476
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Then Now/06 - We are.pdf",
+     "thumb": "th/3-1/08.jpg",
+     "activity": "Then, Now, and the Larger Sense",
+     "label": "We are met on a great battlefield of that war",
+     "bytes": 21538
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Then Now/07 - We have.pdf",
+     "thumb": "th/3-1/09.jpg",
+     "activity": "Then, Now, and the Larger Sense",
+     "label": "We have come to dedicate a portion of that field as a final resting-place",
+     "bytes": 22090
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Then Now/08 - It is.pdf",
+     "thumb": "th/3-1/10.jpg",
+     "activity": "Then, Now, and the Larger Sense",
+     "label": "It is altogether fitting and proper that we should do this",
+     "bytes": 22570
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Then Now/09 - But in a.pdf",
+     "thumb": "th/3-1/11.jpg",
+     "activity": "Then, Now, and the Larger Sense",
+     "label": "But in a larger sense, we cannot dedicate, we cannot consecrate, we cannot hallow this ground",
+     "bytes": 22025
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Then Now/10 - The brav.pdf",
+     "thumb": "th/3-1/12.jpg",
+     "activity": "Then, Now, and the Larger Sense",
+     "label": "The brave men, living and dead who struggled here have consecrated it",
+     "bytes": 21799
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Then Now/11 - The worl.pdf",
+     "thumb": "th/3-1/13.jpg",
+     "activity": "Then, Now, and the Larger Sense",
+     "label": "The world will little note nor long remember what we say here",
+     "bytes": 21719
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Then Now/12 - It is fo.pdf",
+     "thumb": "th/3-1/14.jpg",
+     "activity": "Then, Now, and the Larger Sense",
+     "label": "It is for us the living rather to be dedicated here to the unfinished work",
+     "bytes": 22405
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Then Now/13 - It is.pdf",
+     "thumb": "th/3-1/15.jpg",
+     "activity": "Then, Now, and the Larger Sense",
+     "label": "It is rather for us to be here dedicated to the great task remaining before us",
+     "bytes": 21334
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Dedicate/01 - Ground s.pdf",
+     "thumb": "th/3-1/16.jpg",
+     "activity": "Three Uses of Dedicate",
+     "label": "Ground set apart",
+     "bytes": 19427
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Dedicate/02 - A nation.pdf",
+     "thumb": "th/3-1/17.jpg",
+     "activity": "Three Uses of Dedicate",
+     "label": "A nation given to an idea",
+     "bytes": 19540
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Dedicate/03 - People p.pdf",
+     "thumb": "th/3-1/18.jpg",
+     "activity": "Three Uses of Dedicate",
+     "label": "People pledged to a task",
+     "bytes": 19854
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Dedicate/04 - dedicate.pdf",
+     "thumb": "th/3-1/19.jpg",
+     "activity": "Three Uses of Dedicate",
+     "label": "dedicated to the proposition that all men are created equal",
+     "bytes": 21311
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Dedicate/05 - to.pdf",
+     "thumb": "th/3-1/20.jpg",
+     "activity": "Three Uses of Dedicate",
+     "label": "to dedicate a portion of that field as a final resting-place",
+     "bytes": 21586
+    },
+    {
+     "path": "Week 3/Lesson 1 - Cemetery/Dedicate/06 - to be.pdf",
+     "thumb": "th/3-1/21.jpg",
+     "activity": "Three Uses of Dedicate",
+     "label": "to be dedicated here to the unfinished work",
+     "bytes": 21308
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-speeches-that-refuse-to-celebrate.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "Speeches That Refuse to Celebrate",
+   "folder": "Week 3/Lesson 2 - Speeches",
+   "combined": {
+    "path": "Week 3/Lesson 2 - Speeches/Lesson 2 - all cards.pdf",
+    "bytes": 300033
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 2 - Speeches/Pics/01 - Header.pdf",
+     "thumb": "th/3-2/01.jpg",
+     "activity": "Header Picture",
+     "label": "The crowd gathered at the Capitol for the Second Inaugural, March 1865",
+     "bytes": 213063
+    },
+    {
+     "path": "Week 3/Lesson 2 - Speeches/Cover/01 - Cover.pdf",
+     "thumb": "th/3-2/02.jpg",
+     "activity": "The Cover",
+     "label": "Two Speeches",
+     "bytes": 98860
+    },
+    {
+     "path": "Week 3/Lesson 2 - Speeches/Advice/01 - Advice k.pdf",
+     "thumb": "th/3-2/03.jpg",
+     "activity": "Advice and the Reason Under It",
+     "label": "Advice: keep the union",
+     "bytes": 20260
+    },
+    {
+     "path": "Week 3/Lesson 2 - Speeches/Advice/02 - Advice b.pdf",
+     "thumb": "th/3-2/04.jpg",
+     "activity": "Advice and the Reason Under It",
+     "label": "Advice: beware the spirit of party",
+     "bytes": 21766
+    },
+    {
+     "path": "Week 3/Lesson 2 - Speeches/Advice/03 - Advice f.pdf",
+     "thumb": "th/3-2/05.jpg",
+     "activity": "Advice and the Reason Under It",
+     "label": "Advice: few political ties with other nations",
+     "bytes": 21075
+    },
+    {
+     "path": "Week 3/Lesson 2 - Speeches/Advice/04 - they mus.pdf",
+     "thumb": "th/3-2/06.jpg",
+     "activity": "Advice and the Reason Under It",
+     "label": "they must derive from union an exemption from those broils and wars between themselves",
+     "bytes": 22248
+    },
+    {
+     "path": "Week 3/Lesson 2 - Speeches/Advice/05 - they wil.pdf",
+     "thumb": "th/3-2/07.jpg",
+     "activity": "Advice and the Reason Under It",
+     "label": "they will avoid the necessity of those overgrown military establishments",
+     "bytes": 21247
+    },
+    {
+     "path": "Week 3/Lesson 2 - Speeches/Advice/06 - turns.pdf",
+     "thumb": "th/3-2/08.jpg",
+     "activity": "Advice and the Reason Under It",
+     "label": "turns this disposition to the purposes of his own elevation, on the ruins of public liberty",
+     "bytes": 21784
+    },
+    {
+     "path": "Week 3/Lesson 2 - Speeches/Advice/07 - in those.pdf",
+     "thumb": "th/3-2/09.jpg",
+     "activity": "Advice and the Reason Under It",
+     "label": "in those of the popular form, it is seen in its greatest rankness, and is truly their worst enemy",
+     "bytes": 21467
+    },
+    {
+     "path": "Week 3/Lesson 2 - Speeches/Advice/08 - Europe.pdf",
+     "thumb": "th/3-2/10.jpg",
+     "activity": "Advice and the Reason Under It",
+     "label": "Europe has a set of primary interests which to us have none; or a very remote relation.",
+     "bytes": 21621
+    },
+    {
+     "path": "Week 3/Lesson 2 - Speeches/Advice/09 - betrays.pdf",
+     "thumb": "th/3-2/11.jpg",
+     "activity": "Advice and the Reason Under It",
+     "label": "betrays the former into a participation in the quarrels and wars of the latter without adequate inducement or justification",
+     "bytes": 22032
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 3/Lesson 3 - Writing",
+   "combined": {
+    "path": "Week 3/Lesson 3 - Writing/Lesson 3 - all cards.pdf",
+    "bytes": 208276
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 3 - Writing/Pics/01 - Header.pdf",
+     "thumb": "th/3-3/01.jpg",
+     "activity": "Header Picture",
+     "label": "The crowd, platform and flag at the Capitol for the Second Inaugural, March 1865",
+     "bytes": 188759
+    },
+    {
+     "path": "Week 3/Lesson 3 - Writing/Words/01 - consecrate.pdf",
+     "thumb": "th/3-3/02.jpg",
+     "activity": "Ten Words",
+     "label": "consecrate",
+     "bytes": 24748
+    },
+    {
+     "path": "Week 3/Lesson 3 - Writing/Words/02 - detract.pdf",
+     "thumb": "th/3-3/03.jpg",
+     "activity": "Ten Words",
+     "label": "detract",
+     "bytes": 27637
+    },
+    {
+     "path": "Week 3/Lesson 3 - Writing/Words/03 - insurgent.pdf",
+     "thumb": "th/3-3/04.jpg",
+     "activity": "Ten Words",
+     "label": "insurgent",
+     "bytes": 27335
+    },
+    {
+     "path": "Week 3/Lesson 3 - Writing/Words/04 - deprecate.pdf",
+     "thumb": "th/3-3/05.jpg",
+     "activity": "Ten Words",
+     "label": "deprecate",
+     "bytes": 26089
+    },
+    {
+     "path": "Week 3/Lesson 3 - Writing/Words/05 - scourge.pdf",
+     "thumb": "th/3-3/06.jpg",
+     "activity": "Ten Words",
+     "label": "scourge",
+     "bytes": 27123
+    },
+    {
+     "path": "Week 3/Lesson 3 - Writing/Words/06 - engross.pdf",
+     "thumb": "th/3-3/07.jpg",
+     "activity": "Ten Words",
+     "label": "engross",
+     "bytes": 26617
+    },
+    {
+     "path": "Week 3/Lesson 3 - Writing/Words/07 - palladium.pdf",
+     "thumb": "th/3-3/08.jpg",
+     "activity": "Ten Words",
+     "label": "palladium",
+     "bytes": 26927
+    },
+    {
+     "path": "Week 3/Lesson 3 - Writing/Words/08 - vicissitud.pdf",
+     "thumb": "th/3-3/09.jpg",
+     "activity": "Ten Words",
+     "label": "vicissitude",
+     "bytes": 25123
+    },
+    {
+     "path": "Week 3/Lesson 3 - Writing/Words/09 - indispensa.pdf",
+     "thumb": "th/3-3/10.jpg",
+     "activity": "Ten Words",
+     "label": "indispensable",
+     "bytes": 26838
+    },
+    {
+     "path": "Week 3/Lesson 3 - Writing/Words/10 - alienate.pdf",
+     "thumb": "th/3-3/11.jpg",
+     "activity": "Ten Words",
+     "label": "alienate",
+     "bytes": 26429
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-the-cemetery-on-the-hill.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "The Cemetery on the Hill",
+   "folder": "Week 3/Lesson 4 - The Hill",
+   "combined": {
+    "path": "Week 3/Lesson 4 - The Hill/Lesson 4 - all cards.pdf",
+    "bytes": 200204
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 4 - The Hill/Pics/01 - Header.pdf",
+     "thumb": "th/3-4/01.jpg",
+     "activity": "Header Picture",
+     "label": "A 1913 panoramic photograph of the Soldiers' National Cemetery at Gettysburg, with curved rows of graves marked by small flags and a monument among the trees",
+     "bytes": 188972
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hill/Walk/01 - The road.pdf",
+     "thumb": "th/3-4/02.jpg",
+     "activity": "Soldiers’ National Cemetery, Gettysburg, November 1863",
+     "label": "The road from town",
+     "bytes": 22794
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hill/Walk/02 - The spea.pdf",
+     "thumb": "th/3-4/03.jpg",
+     "activity": "Soldiers’ National Cemetery, Gettysburg, November 1863",
+     "label": "The speakers’ seats",
+     "bytes": 22074
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hill/Walk/03 - The rows.pdf",
+     "thumb": "th/3-4/04.jpg",
+     "activity": "Soldiers’ National Cemetery, Gettysburg, November 1863",
+     "label": "The rows of graves",
+     "bytes": 23197
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hill/Walk/04 - The view.pdf",
+     "thumb": "th/3-4/05.jpg",
+     "activity": "Soldiers’ National Cemetery, Gettysburg, November 1863",
+     "label": "The view to the fields",
+     "bytes": 23072
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hill/Walk/05 - Road.pdf",
+     "thumb": "th/3-4/06.jpg",
+     "activity": "Soldiers’ National Cemetery, Gettysburg, November 1863",
+     "label": null,
+     "bytes": 22374
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hill/Walk/06 - Seats.pdf",
+     "thumb": "th/3-4/07.jpg",
+     "activity": "Soldiers’ National Cemetery, Gettysburg, November 1863",
+     "label": null,
+     "bytes": 23047
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hill/Walk/07 - Graves.pdf",
+     "thumb": "th/3-4/08.jpg",
+     "activity": "Soldiers’ National Cemetery, Gettysburg, November 1863",
+     "label": null,
+     "bytes": 22449
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Hill/Walk/08 - Fields.pdf",
+     "thumb": "th/3-4/09.jpg",
+     "activity": "Soldiers’ National Cemetery, Gettysburg, November 1863",
+     "label": null,
+     "bytes": 22291
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-four-freedoms.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "The Four Freedoms",
+   "folder": "Week 4/Lesson 1 - Freedoms",
+   "combined": {
+    "path": "Week 4/Lesson 1 - Freedoms/Lesson 1 - all cards.pdf",
+    "bytes": 162828
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 1 - Freedoms/Pics/01 - Header.pdf",
+     "thumb": "th/4-1/01.jpg",
+     "activity": "Header Picture",
+     "label": "The first page of President Roosevelt's annual message to Congress, January 6, 1941",
+     "bytes": 80284
+    },
+    {
+     "path": "Week 4/Lesson 1 - Freedoms/Cover/01 - Cover.pdf",
+     "thumb": "th/4-1/02.jpg",
+     "activity": "The Cover",
+     "label": "The Four Freedoms",
+     "bytes": 95654
+    },
+    {
+     "path": "Week 4/Lesson 1 - Freedoms/Free/01 - Free to.pdf",
+     "thumb": "th/4-1/03.jpg",
+     "activity": "Free To, Free From",
+     "label": "Free to",
+     "bytes": 17453
+    },
+    {
+     "path": "Week 4/Lesson 1 - Freedoms/Free/02 - Free fro.pdf",
+     "thumb": "th/4-1/04.jpg",
+     "activity": "Free To, Free From",
+     "label": "Free from",
+     "bytes": 17764
+    },
+    {
+     "path": "Week 4/Lesson 1 - Freedoms/Free/03 - freedom.pdf",
+     "thumb": "th/4-1/05.jpg",
+     "activity": "Free To, Free From",
+     "label": "freedom of speech and expression",
+     "bytes": 20111
+    },
+    {
+     "path": "Week 4/Lesson 1 - Freedoms/Free/04 - no natio.pdf",
+     "thumb": "th/4-1/06.jpg",
+     "activity": "Free To, Free From",
+     "label": "no nation will be in a position to commit an act of physical aggression against any neighbor",
+     "bytes": 21315
+    },
+    {
+     "path": "Week 4/Lesson 1 - Freedoms/Free/05 - freedom.pdf",
+     "thumb": "th/4-1/07.jpg",
+     "activity": "Free To, Free From",
+     "label": "freedom of every person to worship God in his own way",
+     "bytes": 21349
+    },
+    {
+     "path": "Week 4/Lesson 1 - Freedoms/Free/06 - economic.pdf",
+     "thumb": "th/4-1/08.jpg",
+     "activity": "Free To, Free From",
+     "label": "economic understandings which will secure to every nation a healthy peacetime life for its inhabitants",
+     "bytes": 21409
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-answering-the-objections.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "Answering the Objections",
+   "folder": "Week 4/Lesson 2 - Objections",
+   "combined": {
+    "path": "Week 4/Lesson 2 - Objections/Lesson 2 - all cards.pdf",
+    "bytes": 140565
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 2 - Objections/Pics/01 - Header.pdf",
+     "thumb": "th/4-2/01.jpg",
+     "activity": "Header Picture",
+     "label": "An AI-generated image of an empty jail cell: a metal bunk, a barred window with grey daylight, and a wooden stool holding a small stack of paper and a pencil.",
+     "bytes": 140565
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 4/Lesson 3 - Writing",
+   "combined": {
+    "path": "Week 4/Lesson 3 - Writing/Lesson 3 - all cards.pdf",
+    "bytes": 195756
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 3 - Writing/Pics/01 - Header.pdf",
+     "thumb": "th/4-3/01.jpg",
+     "activity": "Header Picture",
+     "label": "The U.S. Capitol dome and building in Washington, D.C., seen from the lawn in a black-and-white photograph from 1939",
+     "bytes": 178614
+    },
+    {
+     "path": "Week 4/Lesson 3 - Writing/Words/01 - antithesis.pdf",
+     "thumb": "th/4-3/02.jpg",
+     "activity": "Ten Words",
+     "label": "antithesis",
+     "bytes": 25455
+    },
+    {
+     "path": "Week 4/Lesson 3 - Writing/Words/02 - aggression.pdf",
+     "thumb": "th/4-3/03.jpg",
+     "activity": "Ten Words",
+     "label": "aggression",
+     "bytes": 25144
+    },
+    {
+     "path": "Week 4/Lesson 3 - Writing/Words/03 - armament.pdf",
+     "thumb": "th/4-3/04.jpg",
+     "activity": "Ten Words",
+     "label": "armament",
+     "bytes": 26593
+    },
+    {
+     "path": "Week 4/Lesson 3 - Writing/Words/04 - inhabitant.pdf",
+     "thumb": "th/4-3/05.jpg",
+     "activity": "Ten Words",
+     "label": "inhabitant",
+     "bytes": 25915
+    },
+    {
+     "path": "Week 4/Lesson 3 - Writing/Words/05 - millennium.pdf",
+     "thumb": "th/4-3/06.jpg",
+     "activity": "Ten Words",
+     "label": "millennium",
+     "bytes": 26262
+    },
+    {
+     "path": "Week 4/Lesson 3 - Writing/Words/06 - supremacy.pdf",
+     "thumb": "th/4-3/07.jpg",
+     "activity": "Ten Words",
+     "label": "supremacy",
+     "bytes": 25558
+    },
+    {
+     "path": "Week 4/Lesson 3 - Writing/Words/07 - domination.pdf",
+     "thumb": "th/4-3/08.jpg",
+     "activity": "Ten Words",
+     "label": "domination",
+     "bytes": 26072
+    },
+    {
+     "path": "Week 4/Lesson 3 - Writing/Words/08 - conception.pdf",
+     "thumb": "th/4-3/09.jpg",
+     "activity": "Ten Words",
+     "label": "conception",
+     "bytes": 27192
+    },
+    {
+     "path": "Week 4/Lesson 3 - Writing/Words/09 - tyranny.pdf",
+     "thumb": "th/4-3/10.jpg",
+     "activity": "Ten Words",
+     "label": "tyranny",
+     "bytes": 26626
+    },
+    {
+     "path": "Week 4/Lesson 3 - Writing/Words/10 - destiny.pdf",
+     "thumb": "th/4-3/11.jpg",
+     "activity": "Ten Words",
+     "label": "destiny",
+     "bytes": 27721
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-making-two-texts-talk.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "Making Two Texts Talk",
+   "folder": "Week 4/Lesson 4 - Two Texts",
+   "combined": {
+    "path": "Week 4/Lesson 4 - Two Texts/Lesson 4 - all cards.pdf",
+    "bytes": 33367
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 4 - Two Texts/Walk/01 - The Decl.pdf",
+     "thumb": "th/4-4/01.jpg",
+     "activity": "Rotunda for the Charters of Freedom, National Archives",
+     "label": "The Declaration case",
+     "bytes": 19448
+    },
+    {
+     "path": "Week 4/Lesson 4 - Two Texts/Walk/02 - The Cons.pdf",
+     "thumb": "th/4-4/02.jpg",
+     "activity": "Rotunda for the Charters of Freedom, National Archives",
+     "label": "The Constitution cases",
+     "bytes": 19453
+    },
+    {
+     "path": "Week 4/Lesson 4 - Two Texts/Walk/03 - The Bill.pdf",
+     "thumb": "th/4-4/03.jpg",
+     "activity": "Rotunda for the Charters of Freedom, National Archives",
+     "label": "The Bill of Rights case",
+     "bytes": 20691
+    },
+    {
+     "path": "Week 4/Lesson 4 - Two Texts/Walk/04 - The mura.pdf",
+     "thumb": "th/4-4/04.jpg",
+     "activity": "Rotunda for the Charters of Freedom, National Archives",
+     "label": "The murals",
+     "bytes": 19435
+    },
+    {
+     "path": "Week 4/Lesson 4 - Two Texts/Walk/05 - Declarat.pdf",
+     "thumb": "th/4-4/05.jpg",
+     "activity": "Rotunda for the Charters of Freedom, National Archives",
+     "label": null,
+     "bytes": 24064
+    },
+    {
+     "path": "Week 4/Lesson 4 - Two Texts/Walk/06 - Constitu.pdf",
+     "thumb": "th/4-4/06.jpg",
+     "activity": "Rotunda for the Charters of Freedom, National Archives",
+     "label": null,
+     "bytes": 22705
+    },
+    {
+     "path": "Week 4/Lesson 4 - Two Texts/Walk/07 - Rights.pdf",
+     "thumb": "th/4-4/07.jpg",
+     "activity": "Rotunda for the Charters of Freedom, National Archives",
+     "label": null,
+     "bytes": 23469
+    },
+    {
+     "path": "Week 4/Lesson 4 - Two Texts/Walk/08 - Murals.pdf",
+     "thumb": "th/4-4/08.jpg",
+     "activity": "Rotunda for the Charters of Freedom, National Archives",
+     "label": null,
+     "bytes": 23555
+    }
+   ]
+  }
+ ]
+}
