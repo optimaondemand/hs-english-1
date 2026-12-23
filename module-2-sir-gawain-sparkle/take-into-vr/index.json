@@ -1,0 +1,2734 @@
+{
+ "version": 1,
+ "module": "Sir Gawain and the Green Knight",
+ "made": "2026-12-23",
+ "lessons": [
+  {
+   "page": "w1-lesson1-a-stranger-at-the-feast.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "A Stranger at the Feast",
+   "folder": "Week 1/Lesson 1 - A Stranger at",
+   "combined": {
+    "path": "Week 1/Lesson 1 - A Stranger at/Lesson 1 - all cards.pdf",
+    "bytes": 63871
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Shelves/01 - Sign - The poem.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Shelves/01 - Sign - The poem.jpg",
+     "activity": "Two Shelves",
+     "label": "The poem",
+     "bytes": 19684
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Shelves/02 - Sign - Weston's pre.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Shelves/02 - Sign - Weston's pre.jpg",
+     "activity": "Two Shelves",
+     "label": "Weston’s preface",
+     "bytes": 19567
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Shelves/03 - Card - The color of.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Shelves/03 - Card - The color of.jpg",
+     "activity": "Two Shelves",
+     "label": "The color of the stranger’s beard",
+     "bytes": 18542
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Shelves/04 - Card - How many.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Shelves/04 - Card - How many.jpg",
+     "activity": "Two Shelves",
+     "label": "How many lines the poem has",
+     "bytes": 18737
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Shelves/05 - Card - What Arthur.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Shelves/05 - Card - What Arthur.jpg",
+     "activity": "Two Shelves",
+     "label": "What Arthur says to a stranger",
+     "bytes": 18361
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Shelves/06 - Card - Which.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Shelves/06 - Card - Which.jpg",
+     "activity": "Two Shelves",
+     "label": "Which dialect the poet wrote in",
+     "bytes": 18093
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Shelves/07 - Card - What Arthur.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Shelves/07 - Card - What Arthur.jpg",
+     "activity": "Two Shelves",
+     "label": "What Arthur waits for before he eats",
+     "bytes": 18598
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Shelves/08 - Card - Why the.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Shelves/08 - Card - Why the.jpg",
+     "activity": "Two Shelves",
+     "label": "Why the translator made a prose version",
+     "bytes": 19023
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Table/01 - Sign - End of the t.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Table/01 - Sign - End of the t.jpg",
+     "activity": "The High Table",
+     "label": "End of the table",
+     "bytes": 18309
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Table/02 - Sign - Next to the.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Table/02 - Sign - Next to the.jpg",
+     "activity": "The High Table",
+     "label": "Next to the queen",
+     "bytes": 19065
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Table/03 - Sign - Under the ca.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Table/03 - Sign - Under the ca.jpg",
+     "activity": "The High Table",
+     "label": "Under the canopy",
+     "bytes": 18975
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Table/04 - Sign - The queen's.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Table/04 - Sign - The queen's.jpg",
+     "activity": "The High Table",
+     "label": "The queen’s other side",
+     "bytes": 18506
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Table/05 - Sign - Other side,.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Table/05 - Sign - Other side,.jpg",
+     "activity": "The High Table",
+     "label": "Other side, by himself",
+     "bytes": 19677
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Table/06 - Sign - Before the h.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Table/06 - Sign - Before the h.jpg",
+     "activity": "The High Table",
+     "label": "Before the high tables",
+     "bytes": 18320
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Table/07 - Sign - The lower ta.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Table/07 - Sign - The lower ta.jpg",
+     "activity": "The High Table",
+     "label": "The lower tables",
+     "bytes": 18025
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Table/08 - Sign - The hall doo.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Table/08 - Sign - The hall doo.jpg",
+     "activity": "The High Table",
+     "label": "The hall door",
+     "bytes": 17667
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Table/09 - Card - Guinevere.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Table/09 - Card - Guinevere.jpg",
+     "activity": "The High Table",
+     "label": "Guinevere",
+     "bytes": 18283
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Table/10 - Card - Arthur.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Table/10 - Card - Arthur.jpg",
+     "activity": "The High Table",
+     "label": "Arthur",
+     "bytes": 17989
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Table/11 - Card - Gawain.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Table/11 - Card - Gawain.jpg",
+     "activity": "The High Table",
+     "label": "Gawain",
+     "bytes": 17602
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Table/12 - Card - Agravain.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Table/12 - Card - Agravain.jpg",
+     "activity": "The High Table",
+     "label": "Agravain",
+     "bytes": 17929
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Table/13 - Card - Bishop.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Table/13 - Card - Bishop.jpg",
+     "activity": "The High Table",
+     "label": "Bishop Bawdewyn",
+     "bytes": 18460
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Table/14 - Card - Ywain.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Table/14 - Card - Ywain.jpg",
+     "activity": "The High Table",
+     "label": "Ywain",
+     "bytes": 17983
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Table/15 - Card - Many knights.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Table/15 - Card - Many knights.jpg",
+     "activity": "The High Table",
+     "label": "Many knights",
+     "bytes": 18447
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Table/16 - Card - The stranger.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Table/16 - Card - The stranger.jpg",
+     "activity": "The High Table",
+     "label": "The stranger",
+     "bytes": 17613
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Built/01 - Sign - Color.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Built/01 - Sign - Color.jpg",
+     "activity": "How He Is Built",
+     "label": "Color",
+     "bytes": 18295
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Built/02 - Sign - Size.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Built/02 - Sign - Size.jpg",
+     "activity": "How He Is Built",
+     "label": "Size",
+     "bytes": 18099
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Built/03 - Sign - Dress.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Built/03 - Sign - Dress.jpg",
+     "activity": "How He Is Built",
+     "label": "Dress",
+     "bytes": 18126
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Built/04 - Sign - Horse.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Built/04 - Sign - Horse.jpg",
+     "activity": "How He Is Built",
+     "label": "Horse",
+     "bytes": 17812
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Built/05 - Sign - What he carr.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Built/05 - Sign - What he carr.jpg",
+     "activity": "How He Is Built",
+     "label": "What he carries",
+     "bytes": 18103
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Built/06 - Line - yet was.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Built/06 - Line - yet was.jpg",
+     "activity": "How He Is Built",
+     "label": "“yet was green all over”",
+     "bytes": 28452
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Built/07 - Line - such a hue.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Built/07 - Line - such a hue.jpg",
+     "activity": "How He Is Built",
+     "label": "“such a hue as the green grass”",
+     "bytes": 28210
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Built/08 - Line - of stature.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Built/08 - Line - of stature.jpg",
+     "activity": "How He Is Built",
+     "label": "“of stature greater than any on earth”",
+     "bytes": 28642
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Built/09 - Line - limbs so.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Built/09 - Line - limbs so.jpg",
+     "activity": "How He Is Built",
+     "label": "“limbs so long and so great”",
+     "bytes": 28558
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Built/10 - Line - a straight.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Built/10 - Line - a straight.jpg",
+     "activity": "How He Is Built",
+     "label": "“a straight coat, and a mantle above”",
+     "bytes": 29214
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Built/11 - Line - spurs of.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Built/11 - Line - spurs of.jpg",
+     "activity": "How He Is Built",
+     "label": "“spurs of bright gold”",
+     "bytes": 29162
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Built/12 - Line - great and.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Built/12 - Line - great and.jpg",
+     "activity": "How He Is Built",
+     "label": "“great and strong, and hard to hold”",
+     "bytes": 27755
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Built/13 - Line - mane was.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Built/13 - Line - mane was.jpg",
+     "activity": "How He Is Built",
+     "label": "“mane was crisp and plaited”",
+     "bytes": 28921
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Built/14 - Line - in one hand.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Built/14 - Line - in one hand.jpg",
+     "activity": "How He Is Built",
+     "label": "“in one hand he had a holly-bough”",
+     "bytes": 29001
+    },
+    {
+     "path": "Week 1/Lesson 1 - A Stranger at/Built/15 - Line - the blade.pdf",
+     "thumb": "th/Week 1/Lesson 1 - A Stranger at/Built/15 - Line - the blade.jpg",
+     "activity": "How He Is Built",
+     "label": "“the blade burnished bright, with a broad edge”",
+     "bytes": 28482
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-a-bargain-struck.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "A Bargain Struck",
+   "folder": "Week 1/Lesson 2 - A Bargain Struck",
+   "combined": {
+    "path": "Week 1/Lesson 2 - A Bargain Struck/Lesson 2 - all cards.pdf",
+    "bytes": 42693
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - A Bargain Struck/Terms/01 - Sign - Who strikes.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Bargain Struck/Terms/01 - Sign - Who strikes.jpg",
+     "activity": "The Terms of the Game",
+     "label": "Who strikes first?",
+     "bytes": 19007
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Bargain Struck/Terms/02 - Sign - With what we.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Bargain Struck/Terms/02 - Sign - With what we.jpg",
+     "activity": "The Terms of the Game",
+     "label": "With what weapon?",
+     "bytes": 19119
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Bargain Struck/Terms/03 - Sign - Who strikes.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Bargain Struck/Terms/03 - Sign - Who strikes.jpg",
+     "activity": "The Terms of the Game",
+     "label": "Who strikes back?",
+     "bytes": 19353
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Bargain Struck/Terms/04 - Sign - With what we.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Bargain Struck/Terms/04 - Sign - With what we.jpg",
+     "activity": "The Terms of the Game",
+     "label": "With what weapon in return?",
+     "bytes": 19513
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Bargain Struck/Terms/05 - Sign - When is the.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Bargain Struck/Terms/05 - Sign - When is the.jpg",
+     "activity": "The Terms of the Game",
+     "label": "When is the return blow?",
+     "bytes": 19649
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Bargain Struck/Terms/06 - Sign - What must Ga.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Bargain Struck/Terms/06 - Sign - What must Ga.jpg",
+     "activity": "The Terms of the Game",
+     "label": "What must Gawain do first?",
+     "bytes": 19867
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Bargain Struck/Terms/07 - Sign - Where must h.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Bargain Struck/Terms/07 - Sign - Where must h.jpg",
+     "activity": "The Terms of the Game",
+     "label": "Where must he go?",
+     "bytes": 19595
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Bargain Struck/Terms/08 - Card - Gawain.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Bargain Struck/Terms/08 - Card - Gawain.jpg",
+     "activity": "The Terms of the Game",
+     "label": "Gawain",
+     "bytes": 18541
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Bargain Struck/Terms/09 - Card - The.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Bargain Struck/Terms/09 - Card - The.jpg",
+     "activity": "The Terms of the Game",
+     "label": "The stranger’s own axe",
+     "bytes": 19265
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Bargain Struck/Terms/10 - Card - The Green.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Bargain Struck/Terms/10 - Card - The Green.jpg",
+     "activity": "The Terms of the Game",
+     "label": "The Green Knight",
+     "bytes": 18541
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Bargain Struck/Terms/11 - Line - whatsoever.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Bargain Struck/Terms/11 - Line - whatsoever.jpg",
+     "activity": "The Terms of the Game",
+     "label": "“whatsoever weapon thou wilt”",
+     "bytes": 29385
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Bargain Struck/Terms/12 - Line - at this time.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Bargain Struck/Terms/12 - Line - at this time.jpg",
+     "activity": "The Terms of the Game",
+     "label": "“at this time twelvemonth”",
+     "bytes": 29081
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Bargain Struck/Terms/13 - Line - seek me.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Bargain Struck/Terms/13 - Line - seek me.jpg",
+     "activity": "The Terms of the Game",
+     "label": "“seek me thyself”",
+     "bytes": 29481
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Bargain Struck/Terms/14 - Line - to the Green.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Bargain Struck/Terms/14 - Line - to the Green.jpg",
+     "activity": "The Terms of the Game",
+     "label": "“to the Green Chapel”",
+     "bytes": 28977
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "The Writer’s Desk",
+   "folder": "Week 1/Lesson 3 - The Writer's",
+   "combined": {
+    "path": "Week 1/Lesson 3 - The Writer's/Lesson 3 - all cards.pdf",
+    "bytes": 39899
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/01 - Word - valiant.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/01 - Word - valiant.jpg",
+     "activity": "Ten Words",
+     "label": "valiant",
+     "bytes": 27848
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/02 - Word - comely.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/02 - Word - comely.jpg",
+     "activity": "Ten Words",
+     "label": "comely",
+     "bytes": 28639
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/03 - Word - stature.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/03 - Word - stature.jpg",
+     "activity": "Ten Words",
+     "label": "stature",
+     "bytes": 26386
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/04 - Word - burnish.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/04 - Word - burnish.jpg",
+     "activity": "Ten Words",
+     "label": "burnish",
+     "bytes": 27420
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/05 - Word - errand.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/05 - Word - errand.jpg",
+     "activity": "Ten Words",
+     "label": "errand",
+     "bytes": 26489
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/06 - Word - boon.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/06 - Word - boon.jpg",
+     "activity": "Ten Words",
+     "label": "boon",
+     "bytes": 26516
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/07 - Word - mockery.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/07 - Word - mockery.jpg",
+     "activity": "Ten Words",
+     "label": "mockery",
+     "bytes": 27353
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/08 - Word - seemly.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/08 - Word - seemly.jpg",
+     "activity": "Ten Words",
+     "label": "seemly",
+     "bytes": 29006
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/09 - Word - dismay.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/09 - Word - dismay.jpg",
+     "activity": "Ten Words",
+     "label": "dismay",
+     "bytes": 26645
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's/Words/10 - Word - recreant.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's/Words/10 - Word - recreant.jpg",
+     "activity": "Ten Words",
+     "label": "recreant",
+     "bytes": 28502
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-who-will-answer.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "Who Will Answer?",
+   "folder": "Week 1/Lesson 4 - Who Will Answer",
+   "combined": {
+    "path": "Week 1/Lesson 4 - Who Will Answer/Lesson 4 - all cards.pdf",
+    "bytes": 41194
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - Who Will Answer/Places/01 - Sign - The high dai.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Will Answer/Places/01 - Sign - The high dai.jpg",
+     "activity": "The Hall at Camelot",
+     "label": "The high dais",
+     "bytes": 18083
+    },
+    {
+     "path": "Week 1/Lesson 4 - Who Will Answer/Places/02 - Sign - The hall doo.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Will Answer/Places/02 - Sign - The hall doo.jpg",
+     "activity": "The Hall at Camelot",
+     "label": "The hall door",
+     "bytes": 18274
+    },
+    {
+     "path": "Week 1/Lesson 4 - Who Will Answer/Places/03 - Sign - The benches.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Will Answer/Places/03 - Sign - The benches.jpg",
+     "activity": "The Hall at Camelot",
+     "label": "The benches",
+     "bytes": 18700
+    },
+    {
+     "path": "Week 1/Lesson 4 - Who Will Answer/Places/04 - Sign - The floor be.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Will Answer/Places/04 - Sign - The floor be.jpg",
+     "activity": "The Hall at Camelot",
+     "label": "The floor before the dais",
+     "bytes": 18924
+    },
+    {
+     "path": "Week 1/Lesson 4 - Who Will Answer/Passages/01 - Passage - Dais.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Will Answer/Passages/01 - Passage - Dais.jpg",
+     "activity": "The Hall at Camelot",
+     "label": "Then Gawain, who sat by the queen, leaned forward to the king and spake, \"I bese",
+     "bytes": 31292
+    },
+    {
+     "path": "Week 1/Lesson 4 - Who Will Answer/Passages/02 - Passage - Door.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Will Answer/Passages/02 - Passage - Door.jpg",
+     "activity": "The Hall at Camelot",
+     "label": "Now I will say no more of the service, but that ye may know there was no lack, f",
+     "bytes": 31900
+    },
+    {
+     "path": "Week 1/Lesson 4 - Who Will Answer/Passages/03 - Passage - Benches.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Will Answer/Passages/03 - Passage - Benches.jpg",
+     "activity": "The Hall at Camelot",
+     "label": "Then was there great gazing to behold that chief, for each man marvelled what it",
+     "bytes": 31971
+    },
+    {
+     "path": "Week 1/Lesson 4 - Who Will Answer/Passages/04 - Passage - Floor.pdf",
+     "thumb": "th/Week 1/Lesson 4 - Who Will Answer/Passages/04 - Passage - Floor.jpg",
+     "activity": "The Hall at Camelot",
+     "label": "Then Arthur took the axe and gripped the haft, and swung it round, ready to stri",
+     "bytes": 31709
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-the-five-fives.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "The Five Fives",
+   "folder": "Week 2/Lesson 1 - The Five Fives",
+   "combined": {
+    "path": "Week 2/Lesson 1 - The Five Fives/Lesson 1 - all cards.pdf",
+    "bytes": 56680
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Knot/01 - Sign - First.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Knot/01 - Sign - First.jpg",
+     "activity": "The Endless Knot",
+     "label": "First",
+     "bytes": 18004
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Knot/02 - Sign - Second.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Knot/02 - Sign - Second.jpg",
+     "activity": "The Endless Knot",
+     "label": "Second",
+     "bytes": 18012
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Knot/03 - Sign - Third.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Knot/03 - Sign - Third.jpg",
+     "activity": "The Endless Knot",
+     "label": "Third",
+     "bytes": 17713
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Knot/04 - Sign - Fourth.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Knot/04 - Sign - Fourth.jpg",
+     "activity": "The Endless Knot",
+     "label": "Fourth",
+     "bytes": 18376
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Knot/05 - Sign - Fifth.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Knot/05 - Sign - Fifth.jpg",
+     "activity": "The Endless Knot",
+     "label": "Fifth",
+     "bytes": 18281
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Knot/06 - Card - the wounds.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Knot/06 - Card - the wounds.jpg",
+     "activity": "The Endless Knot",
+     "label": "the wounds that Christ bare on the cross",
+     "bytes": 19173
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Knot/07 - Card - his senses.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Knot/07 - Card - his senses.jpg",
+     "activity": "The Endless Knot",
+     "label": "his senses",
+     "bytes": 17847
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Knot/08 - Card - his virtues.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Knot/08 - Card - his virtues.jpg",
+     "activity": "The Endless Knot",
+     "label": "his virtues",
+     "bytes": 18520
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Knot/09 - Card - his fingers.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Knot/09 - Card - his fingers.jpg",
+     "activity": "The Endless Knot",
+     "label": "his fingers",
+     "bytes": 18136
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Knot/10 - Card - the joys the.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Knot/10 - Card - the joys the.jpg",
+     "activity": "The Endless Knot",
+     "label": "the joys the Queen of Heaven had of her Child",
+     "bytes": 20250
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Five/01 - Sign - In Weston's.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Five/01 - Sign - In Weston's.jpg",
+     "activity": "The Fifth Five",
+     "label": "In Weston’s five",
+     "bytes": 18372
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Five/02 - Sign - Not one of h.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Five/02 - Sign - Not one of h.jpg",
+     "activity": "The Fifth Five",
+     "label": "Not one of her words",
+     "bytes": 18195
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Five/03 - Card - frankness.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Five/03 - Card - frankness.jpg",
+     "activity": "The Fifth Five",
+     "label": "frankness",
+     "bytes": 17979
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Five/04 - Card - courage.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Five/04 - Card - courage.jpg",
+     "activity": "The Fifth Five",
+     "label": "courage",
+     "bytes": 18348
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Five/05 - Card - fellowship.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Five/05 - Card - fellowship.jpg",
+     "activity": "The Fifth Five",
+     "label": "fellowship",
+     "bytes": 18572
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Five/06 - Card - honesty.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Five/06 - Card - honesty.jpg",
+     "activity": "The Fifth Five",
+     "label": "honesty",
+     "bytes": 18117
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Five/07 - Card - purity.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Five/07 - Card - purity.jpg",
+     "activity": "The Fifth Five",
+     "label": "purity",
+     "bytes": 18872
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Five/08 - Card - courtesy.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Five/08 - Card - courtesy.jpg",
+     "activity": "The Fifth Five",
+     "label": "courtesy",
+     "bytes": 18763
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Five/09 - Card - loyalty.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Five/09 - Card - loyalty.jpg",
+     "activity": "The Fifth Five",
+     "label": "loyalty",
+     "bytes": 18301
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Five/10 - Card - compassion.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Five/10 - Card - compassion.jpg",
+     "activity": "The Fifth Five",
+     "label": "compassion",
+     "bytes": 18860
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Winter/01 - Sign - Bitter cold.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Winter/01 - Sign - Bitter cold.jpg",
+     "activity": "Winter on the Page",
+     "label": "Bitter cold",
+     "bytes": 19406
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Winter/02 - Sign - Danger.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Winter/02 - Sign - Danger.jpg",
+     "activity": "Winter on the Page",
+     "label": "Danger",
+     "bytes": 18822
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Winter/03 - Sign - Loneliness.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Winter/03 - Sign - Loneliness.jpg",
+     "activity": "Winter on the Page",
+     "label": "Loneliness",
+     "bytes": 18715
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Winter/04 - Line - froze ere it.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Winter/04 - Line - froze ere it.jpg",
+     "activity": "Winter on the Page",
+     "label": "froze ere it fell on the fallow ground",
+     "bytes": 28992
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Winter/05 - Line - fought with.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Winter/05 - Line - fought with.jpg",
+     "activity": "Winter on the Page",
+     "label": "fought with dragons and wolves",
+     "bytes": 28994
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Winter/06 - Line - No comrade.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Winter/06 - Line - No comrade.jpg",
+     "activity": "Winter on the Page",
+     "label": "No comrade had he save his steed",
+     "bytes": 28938
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Winter/07 - Line - the birds.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Winter/07 - Line - the birds.jpg",
+     "activity": "Winter on the Page",
+     "label": "the birds chirped piteously, for pain of the cold",
+     "bytes": 30153
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Winter/08 - Line - he found a.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Winter/08 - Line - he found a.jpg",
+     "activity": "Winter on the Page",
+     "label": "he found a foe before him",
+     "bytes": 29353
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Winter/09 - Line - afar from.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Winter/09 - Line - afar from.jpg",
+     "activity": "Winter on the Page",
+     "label": "afar from his friends he rode as a stranger",
+     "bytes": 28625
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Winter/10 - Line - hung in hard.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Winter/10 - Line - hung in hard.jpg",
+     "activity": "Winter on the Page",
+     "label": "hung in hard icicles over his head",
+     "bytes": 28996
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Five Fives/Winter/11 - Line - giants of.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Five Fives/Winter/11 - Line - giants of.jpg",
+     "activity": "Winter on the Page",
+     "label": "giants of the high moorland that drew near to him",
+     "bytes": 28806
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-a-castle-in-the-wood.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "A Castle in the Wood",
+   "folder": "Week 2/Lesson 2 - A Castle in the",
+   "combined": {
+    "path": "Week 2/Lesson 2 - A Castle in the/Lesson 2 - all cards.pdf",
+    "bytes": 47958
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Bargain/01 - Sign - The host giv.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Bargain/01 - Sign - The host giv.jpg",
+     "activity": "A Second Bargain",
+     "label": "The host gives",
+     "bytes": 19104
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Bargain/02 - Sign - The guest gi.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Bargain/02 - Sign - The guest gi.jpg",
+     "activity": "A Second Bargain",
+     "label": "The guest gives",
+     "bytes": 19461
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Bargain/03 - Sign - Where the ho.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Bargain/03 - Sign - Where the ho.jpg",
+     "activity": "A Second Bargain",
+     "label": "Where the host will be",
+     "bytes": 19071
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Bargain/04 - Sign - Where the gu.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Bargain/04 - Sign - Where the gu.jpg",
+     "activity": "A Second Bargain",
+     "label": "Where the guest will be",
+     "bytes": 19456
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Bargain/05 - Sign - It holds.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Bargain/05 - Sign - It holds.jpg",
+     "activity": "A Second Bargain",
+     "label": "It holds",
+     "bytes": 18709
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Bargain/06 - Sign - Sealed by.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Bargain/06 - Sign - Sealed by.jpg",
+     "activity": "A Second Bargain",
+     "label": "Sealed by",
+     "bytes": 19480
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Bargain/07 - Line - lie at your.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Bargain/07 - Line - lie at your.jpg",
+     "activity": "A Second Bargain",
+     "label": "lie at your ease tomorrow at Mass-tide",
+     "bytes": 29771
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Bargain/08 - Line - Whatsoever I.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Bargain/08 - Line - Whatsoever I.jpg",
+     "activity": "A Second Bargain",
+     "label": "Whatsoever I win in the wood shall be yours",
+     "bytes": 29464
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Bargain/09 - Line - drank of the.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Bargain/09 - Line - drank of the.jpg",
+     "activity": "A Second Bargain",
+     "label": "drank of the wine",
+     "bytes": 28068
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Bargain/10 - Line - whatever may.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Bargain/10 - Line - whatever may.jpg",
+     "activity": "A Second Bargain",
+     "label": "whatever may fall to your share, that shall ye exchange for it",
+     "bytes": 30598
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Bargain/11 - Line - for worse or.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Bargain/11 - Line - for worse or.jpg",
+     "activity": "A Second Bargain",
+     "label": "for worse or for better",
+     "bytes": 28430
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Bargain/12 - Line - I shall rise.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Bargain/12 - Line - I shall rise.jpg",
+     "activity": "A Second Bargain",
+     "label": "I shall rise early and go forth to the chase",
+     "bytes": 29039
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Ladies/01 - Sign - The younger.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Ladies/01 - Sign - The younger.jpg",
+     "activity": "Two Ladies",
+     "label": "The younger lady",
+     "bytes": 18466
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Ladies/02 - Sign - The elder la.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Ladies/02 - Sign - The elder la.jpg",
+     "activity": "Two Ladies",
+     "label": "The elder lady",
+     "bytes": 18099
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Ladies/03 - Line - fairer even.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Ladies/03 - Line - fairer even.jpg",
+     "activity": "Two Ladies",
+     "label": "fairer even than Guinevere",
+     "bytes": 27676
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Ladies/04 - Line - rough and.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Ladies/04 - Line - rough and.jpg",
+     "activity": "Two Ladies",
+     "label": "rough and wrinkled",
+     "bytes": 27299
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Ladies/05 - Line - whiter than.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Ladies/05 - Line - whiter than.jpg",
+     "activity": "Two Ladies",
+     "label": "whiter than the snow that lies on the hills",
+     "bytes": 26950
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Ladies/06 - Line - swathed in a.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Ladies/06 - Line - swathed in a.jpg",
+     "activity": "Two Ladies",
+     "label": "swathed in a gorget",
+     "bytes": 26732
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Ladies/07 - Line - broidered.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Ladies/07 - Line - broidered.jpg",
+     "activity": "Two Ladies",
+     "label": "broidered with many glistening pearls",
+     "bytes": 28601
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Ladies/08 - Line - a white.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Ladies/08 - Line - a white.jpg",
+     "activity": "Two Ladies",
+     "label": "a white wimple over her black chin",
+     "bytes": 28755
+    },
+    {
+     "path": "Week 2/Lesson 2 - A Castle in the/Ladies/09 - Line - short and.pdf",
+     "thumb": "th/Week 2/Lesson 2 - A Castle in the/Ladies/09 - Line - short and.jpg",
+     "activity": "Two Ladies",
+     "label": "short and broad",
+     "bytes": 27081
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 2/Lesson 3 - The Writer's",
+   "combined": {
+    "path": "Week 2/Lesson 3 - The Writer's/Lesson 3 - all cards.pdf",
+    "bytes": 39986
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/01 - Word - diligent.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/01 - Word - diligent.jpg",
+     "activity": "Ten Words",
+     "label": "diligent",
+     "bytes": 28616
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/02 - Word - betoken.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/02 - Word - betoken.jpg",
+     "activity": "Ten Words",
+     "label": "betoken",
+     "bytes": 26008
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/03 - Word - endow.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/03 - Word - endow.jpg",
+     "activity": "Ten Words",
+     "label": "endow",
+     "bytes": 26799
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/04 - Word - fellowship.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/04 - Word - fellowship.jpg",
+     "activity": "Ten Words",
+     "label": "fellowship",
+     "bytes": 26816
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/05 - Word - mirth.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/05 - Word - mirth.jpg",
+     "activity": "Ten Words",
+     "label": "mirth",
+     "bytes": 27866
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/06 - Word - stalwart.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/06 - Word - stalwart.jpg",
+     "activity": "Ten Words",
+     "label": "stalwart",
+     "bytes": 27168
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/07 - Word - solemn.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/07 - Word - solemn.jpg",
+     "activity": "Ten Words",
+     "label": "solemn",
+     "bytes": 28905
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/08 - Word - covenant.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/08 - Word - covenant.jpg",
+     "activity": "Ten Words",
+     "label": "covenant",
+     "bytes": 27135
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/09 - Word - beholden.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/09 - Word - beholden.jpg",
+     "activity": "Ten Words",
+     "label": "beholden",
+     "bytes": 28140
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's/Words/10 - Word - tarry.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's/Words/10 - Word - tarry.jpg",
+     "activity": "Ten Words",
+     "label": "tarry",
+     "bytes": 26516
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-what-does-the-star-demand.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "What Does the Star Demand?",
+   "folder": "Week 2/Lesson 4 - What Does the",
+   "combined": {
+    "path": "Week 2/Lesson 4 - What Does the/Lesson 4 - all cards.pdf",
+    "bytes": 42124
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - What Does the/Places/01 - Sign - The arming f.pdf",
+     "thumb": "th/Week 2/Lesson 4 - What Does the/Places/01 - Sign - The arming f.jpg",
+     "activity": "The Road North",
+     "label": "The arming floor",
+     "bytes": 19349
+    },
+    {
+     "path": "Week 2/Lesson 4 - What Does the/Places/02 - Sign - The winter w.pdf",
+     "thumb": "th/Week 2/Lesson 4 - What Does the/Places/02 - Sign - The winter w.jpg",
+     "activity": "The Road North",
+     "label": "The winter wood",
+     "bytes": 18393
+    },
+    {
+     "path": "Week 2/Lesson 4 - What Does the/Places/03 - Sign - The oak hill.pdf",
+     "thumb": "th/Week 2/Lesson 4 - What Does the/Places/03 - Sign - The oak hill.jpg",
+     "activity": "The Road North",
+     "label": "The oak hill",
+     "bytes": 18583
+    },
+    {
+     "path": "Week 2/Lesson 4 - What Does the/Places/04 - Sign - The castle g.pdf",
+     "thumb": "th/Week 2/Lesson 4 - What Does the/Places/04 - Sign - The castle g.jpg",
+     "activity": "The Road North",
+     "label": "The castle gate",
+     "bytes": 18883
+    },
+    {
+     "path": "Week 2/Lesson 4 - What Does the/Passages/01 - Passage - Arming.pdf",
+     "thumb": "th/Week 2/Lesson 4 - What Does the/Passages/01 - Passage - Arming.jpg",
+     "activity": "The Road North",
+     "label": "He dwelt there all that day, and on the morn he arose and asked betimes for his ",
+     "bytes": 31797
+    },
+    {
+     "path": "Week 2/Lesson 4 - What Does the/Passages/02 - Passage - Arming.pdf",
+     "thumb": "th/Week 2/Lesson 4 - What Does the/Passages/02 - Passage - Arming.jpg",
+     "activity": "The Road North",
+     "label": "Then they brought him his shield, which was of bright red, with the pentangle pa",
+     "bytes": 30834
+    },
+    {
+     "path": "Week 2/Lesson 4 - What Does the/Passages/03 - Passage - Wood.pdf",
+     "thumb": "th/Week 2/Lesson 4 - What Does the/Passages/03 - Passage - Wood.jpg",
+     "activity": "The Road North",
+     "label": "Yet he cared not so much for the strife, what he deemed worse was when the cold ",
+     "bytes": 31503
+    },
+    {
+     "path": "Week 2/Lesson 4 - What Does the/Passages/04 - Passage - Oaks.pdf",
+     "thumb": "th/Week 2/Lesson 4 - What Does the/Passages/04 - Passage - Oaks.jpg",
+     "activity": "The Road North",
+     "label": "On that morning he rode by a hill, and came into a thick forest, wild and drear;",
+     "bytes": 32456
+    },
+    {
+     "path": "Week 2/Lesson 4 - What Does the/Passages/05 - Passage - Castle.pdf",
+     "thumb": "th/Week 2/Lesson 4 - What Does the/Passages/05 - Passage - Castle.jpg",
+     "activity": "The Road North",
+     "label": "'Twas the fairest castle that ever a knight owned; built in a meadow with a park",
+     "bytes": 30482
+    },
+    {
+     "path": "Week 2/Lesson 4 - What Does the/Passages/06 - Passage - Castle.pdf",
+     "thumb": "th/Week 2/Lesson 4 - What Does the/Passages/06 - Passage - Castle.jpg",
+     "activity": "The Road North",
+     "label": "The bridge was drawn up and the gates close shut; the walls were strong and thic",
+     "bytes": 30037
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-the-game-of-winnings.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "The Game of Winnings",
+   "folder": "Week 3/Lesson 1 - The Game of",
+   "combined": {
+    "path": "Week 3/Lesson 1 - The Game of/Lesson 1 - all cards.pdf",
+    "bytes": 59459
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Room/01 - Sign - The forest.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Room/01 - Sign - The forest.jpg",
+     "activity": "Which Room?",
+     "label": "The forest",
+     "bytes": 18649
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Room/02 - Sign - The chamber.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Room/02 - Sign - The chamber.jpg",
+     "activity": "Which Room?",
+     "label": "The chamber",
+     "bytes": 19465
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Room/03 - Line - with blast.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Room/03 - Line - with blast.jpg",
+     "activity": "Which Room?",
+     "label": "“with blast of the bugle fared forth to the field”",
+     "bytes": 29140
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Room/04 - Line - curtained.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Room/04 - Line - curtained.jpg",
+     "activity": "Which Room?",
+     "label": "“curtained about, under the costly coverlet”",
+     "bytes": 29800
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Room/05 - Line - the hounds.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Room/05 - Line - the hounds.jpg",
+     "activity": "Which Room?",
+     "label": "“the hounds bayed fiercely”",
+     "bytes": 29787
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Room/06 - Line - she shut the.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Room/06 - Line - she shut the.jpg",
+     "activity": "Which Room?",
+     "label": "“she shut the door softly behind her”",
+     "bytes": 29556
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Room/07 - Line - the harts.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Room/07 - Line - the harts.jpg",
+     "activity": "Which Room?",
+     "label": "“the harts they let pass them”",
+     "bytes": 29386
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Room/08 - Line - made as if.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Room/08 - Line - made as if.jpg",
+     "activity": "Which Room?",
+     "label": "“made as if he slept”",
+     "bytes": 29262
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Ledger/01 - Sign - First day, w.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Ledger/01 - Sign - First day, w.jpg",
+     "activity": "The Ledger of Winnings",
+     "label": "First day, what the lord wins",
+     "bytes": 19505
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Ledger/02 - Sign - First day, w.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Ledger/02 - Sign - First day, w.jpg",
+     "activity": "The Ledger of Winnings",
+     "label": "First day, what Gawain wins",
+     "bytes": 19313
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Ledger/03 - Sign - First day, w.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Ledger/03 - Sign - First day, w.jpg",
+     "activity": "The Ledger of Winnings",
+     "label": "First day, what Gawain says at night",
+     "bytes": 19328
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Ledger/04 - Sign - Second day,.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Ledger/04 - Sign - Second day,.jpg",
+     "activity": "The Ledger of Winnings",
+     "label": "Second day, what the lord wins",
+     "bytes": 19796
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Ledger/05 - Sign - Second day,.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Ledger/05 - Sign - Second day,.jpg",
+     "activity": "The Ledger of Winnings",
+     "label": "Second day, what Gawain wins",
+     "bytes": 19611
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Ledger/06 - Sign - Second day,.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Ledger/06 - Sign - Second day,.jpg",
+     "activity": "The Ledger of Winnings",
+     "label": "Second day, what Gawain says at night",
+     "bytes": 19617
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Ledger/07 - Card - Hinds and.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Ledger/07 - Card - Hinds and.jpg",
+     "activity": "The Ledger of Winnings",
+     "label": "Hinds and does, the spoil of the chase",
+     "bytes": 20161
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Ledger/08 - Card - A great wild.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Ledger/08 - Card - A great wild.jpg",
+     "activity": "The Ledger of Winnings",
+     "label": "A great wild boar’s head",
+     "bytes": 19942
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Ledger/09 - Card - One kiss.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Ledger/09 - Card - One kiss.jpg",
+     "activity": "The Ledger of Winnings",
+     "label": "One kiss",
+     "bytes": 18836
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Ledger/10 - Card - Two kisses.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Ledger/10 - Card - Two kisses.jpg",
+     "activity": "The Ledger of Winnings",
+     "label": "Two kisses",
+     "bytes": 18839
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Ledger/11 - Line - Take ye here.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Ledger/11 - Line - Take ye here.jpg",
+     "activity": "The Ledger of Winnings",
+     "label": "“Take ye here my spoils, no more have I won”",
+     "bytes": 29988
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Ledger/12 - Line - Now are we.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Ledger/12 - Line - Now are we.jpg",
+     "activity": "The Ledger of Winnings",
+     "label": "“Now are we quits”",
+     "bytes": 28930
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Answers/01 - Line - A playful.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Answers/01 - Line - A playful.jpg",
+     "activity": "What She Asks, How He Answers",
+     "label": "“lest ye escape me I shall bind you in your bed”",
+     "bytes": 31101
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Answers/02 - Line - Praise.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Answers/02 - Line - Praise.jpg",
+     "activity": "What She Asks, How He Answers",
+     "label": "“there should be no knight on earth to be chosen before ye”",
+     "bytes": 29466
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Answers/03 - Line - A reproach.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Answers/03 - Line - A reproach.jpg",
+     "activity": "What She Asks, How He Answers",
+     "label": "“would never have tarried so long with a lady but he would of his courtesy have craved a kiss”",
+     "bytes": 30387
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Answers/04 - Line - A lesson.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Answers/04 - Line - A lesson.jpg",
+     "activity": "What She Asks, How He Answers",
+     "label": "“it behoves a courteous knight quickly to claim a kiss”",
+     "bytes": 31275
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Answers/05 - Line - A request.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Answers/05 - Line - A request.jpg",
+     "activity": "What She Asks, How He Answers",
+     "label": "“teach me of your wit, while my lord is from home”",
+     "bytes": 30517
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Answers/06 - Line - and kiss at.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Answers/06 - Line - and kiss at.jpg",
+     "activity": "What She Asks, How He Answers",
+     "label": "“and kiss at your commandment, as a true knight should”",
+     "bytes": 30025
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Answers/07 - Line - But that I.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Answers/07 - Line - But that I.jpg",
+     "activity": "What She Asks, How He Answers",
+     "label": "“But that I, in my turn, should take it upon me to tell of love”",
+     "bytes": 31066
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Answers/08 - Line - For I yield.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Answers/08 - Line - For I yield.jpg",
+     "activity": "What She Asks, How He Answers",
+     "label": "“For I yield me readily, and pray your grace”",
+     "bytes": 30395
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Answers/09 - Line - that durst I.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Answers/09 - Line - that durst I.jpg",
+     "activity": "What She Asks, How He Answers",
+     "label": "“that durst I not do lest I were denied”",
+     "bytes": 28802
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Game of/Answers/10 - Line - Well I wot.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Game of/Answers/10 - Line - Well I wot.jpg",
+     "activity": "What She Asks, How He Answers",
+     "label": "“Well I wot,” quoth Sir Gawain, “that ye have chosen a better”",
+     "bytes": 30547
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-the-third-day.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "The Third Day",
+   "folder": "Week 3/Lesson 2 - The Third Day",
+   "combined": {
+    "path": "Week 3/Lesson 2 - The Third Day/Lesson 2 - all cards.pdf",
+    "bytes": 41090
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Day/01 - Sign - Before dayli.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Day/01 - Sign - Before dayli.jpg",
+     "activity": "The Shape of a Day",
+     "label": "Before daylight",
+     "bytes": 20197
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Day/02 - Sign - Morning.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Day/02 - Sign - Morning.jpg",
+     "activity": "The Shape of a Day",
+     "label": "Morning",
+     "bytes": 19284
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Day/03 - Sign - Through the.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Day/03 - Sign - Through the.jpg",
+     "activity": "The Shape of a Day",
+     "label": "Through the day",
+     "bytes": 19675
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Day/04 - Sign - Night.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Day/04 - Sign - Night.jpg",
+     "activity": "The Shape of a Day",
+     "label": "Night",
+     "bytes": 19208
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Day/05 - Card - Gawain goes.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Day/05 - Card - Gawain goes.jpg",
+     "activity": "The Shape of a Day",
+     "label": "Gawain goes to Mass and passes the day with the ladies",
+     "bytes": 20490
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Day/06 - Card - The lord.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Day/06 - Card - The lord.jpg",
+     "activity": "The Shape of a Day",
+     "label": "The lord rides out to hunt",
+     "bytes": 19610
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Day/07 - Card - The two men.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Day/07 - Card - The two men.jpg",
+     "activity": "The Shape of a Day",
+     "label": "The two men trade what each has won",
+     "bytes": 19848
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Day/08 - Card - The lady.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Day/08 - Card - The lady.jpg",
+     "activity": "The Shape of a Day",
+     "label": "The lady visits Gawain’s chamber",
+     "bytes": 21280
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Keeps/01 - Sign - Step 1.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Keeps/01 - Sign - Step 1.jpg",
+     "activity": "What He Keeps",
+     "label": "Step 1",
+     "bytes": 18212
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Keeps/02 - Sign - Step 2.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Keeps/02 - Sign - Step 2.jpg",
+     "activity": "What He Keeps",
+     "label": "Step 2",
+     "bytes": 18019
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Keeps/03 - Sign - Step 3.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Keeps/03 - Sign - Step 3.jpg",
+     "activity": "What He Keeps",
+     "label": "Step 3",
+     "bytes": 18018
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Keeps/04 - Sign - Step 4.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Keeps/04 - Sign - Step 4.jpg",
+     "activity": "What He Keeps",
+     "label": "Step 4",
+     "bytes": 18259
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Keeps/05 - Sign - Step 5.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Keeps/05 - Sign - Step 5.jpg",
+     "activity": "What He Keeps",
+     "label": "Step 5",
+     "bytes": 18427
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Keeps/06 - Sign - Step 6.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Keeps/06 - Sign - Step 6.jpg",
+     "activity": "What He Keeps",
+     "label": "Step 6",
+     "bytes": 18355
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Keeps/07 - Sign - Step 7.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Keeps/07 - Sign - Step 7.jpg",
+     "activity": "What He Keeps",
+     "label": "Step 7",
+     "bytes": 18263
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Keeps/08 - Card - She tells.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Keeps/08 - Card - She tells.jpg",
+     "activity": "What He Keeps",
+     "label": "She tells him what the lace can do for whoever wears it",
+     "bytes": 19336
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Keeps/09 - Card - He says he.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Keeps/09 - Card - He says he.jpg",
+     "activity": "What He Keeps",
+     "label": "He says he will take no gift and has none to give",
+     "bytes": 18983
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Keeps/10 - Card - She asks him.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Keeps/10 - Card - She asks him.jpg",
+     "activity": "What He Keeps",
+     "label": "She asks him to hide it from her lord, and he agrees",
+     "bytes": 18903
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Keeps/11 - Card - She holds.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Keeps/11 - Card - She holds.jpg",
+     "activity": "What He Keeps",
+     "label": "She holds out a ring of red gold",
+     "bytes": 18625
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Keeps/12 - Card - He says he.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Keeps/12 - Card - He says he.jpg",
+     "activity": "What He Keeps",
+     "label": "He says he will touch neither gold nor gear yet",
+     "bytes": 19074
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Keeps/13 - Card - He thinks of.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Keeps/13 - Card - He thinks of.jpg",
+     "activity": "What He Keeps",
+     "label": "He thinks of the return blow and takes it",
+     "bytes": 19000
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Third Day/Keeps/14 - Card - She offers.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Third Day/Keeps/14 - Card - She offers.jpg",
+     "activity": "What He Keeps",
+     "label": "She offers her girdle as a smaller gift",
+     "bytes": 18727
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 3/Lesson 3 - The Writer's",
+   "combined": {
+    "path": "Week 3/Lesson 3 - The Writer's/Lesson 3 - all cards.pdf",
+    "bytes": 39667
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/01 - Word - guile.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/01 - Word - guile.jpg",
+     "activity": "Ten Words",
+     "label": "guile",
+     "bytes": 25815
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/02 - Word - churlish.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/02 - Word - churlish.jpg",
+     "activity": "Ten Words",
+     "label": "churlish",
+     "bytes": 27958
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/03 - Word - deign.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/03 - Word - deign.jpg",
+     "activity": "Ten Words",
+     "label": "deign",
+     "bytes": 26697
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/04 - Word - prowess.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/04 - Word - prowess.jpg",
+     "activity": "Ten Words",
+     "label": "prowess",
+     "bytes": 26161
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/05 - Word - entreat.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/05 - Word - entreat.jpg",
+     "activity": "Ten Words",
+     "label": "entreat",
+     "bytes": 26407
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/06 - Word - constrain.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/06 - Word - constrain.jpg",
+     "activity": "Ten Words",
+     "label": "constrain",
+     "bytes": 27921
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/07 - Word - semblance.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/07 - Word - semblance.jpg",
+     "activity": "Ten Words",
+     "label": "semblance",
+     "bytes": 26841
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/08 - Word - forbear.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/08 - Word - forbear.jpg",
+     "activity": "Ten Words",
+     "label": "forbear",
+     "bytes": 26394
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/09 - Word - vex.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/09 - Word - vex.jpg",
+     "activity": "Ten Words",
+     "label": "vex",
+     "bytes": 26695
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's/Words/10 - Word - absolution.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's/Words/10 - Word - absolution.jpg",
+     "activity": "Ten Words",
+     "label": "absolution",
+     "bytes": 27437
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-hunter-and-hunted.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "Hunter and Hunted",
+   "folder": "Week 3/Lesson 4 - Hunter and",
+   "combined": {
+    "path": "Week 3/Lesson 4 - Hunter and/Lesson 4 - all cards.pdf",
+    "bytes": 43711
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 4 - Hunter and/Places/01 - Sign - The forest r.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Hunter and/Places/01 - Sign - The forest r.jpg",
+     "activity": "Three Days at the Castle",
+     "label": "The forest ride",
+     "bytes": 18966
+    },
+    {
+     "path": "Week 3/Lesson 4 - Hunter and/Places/02 - Sign - The chamber.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Hunter and/Places/02 - Sign - The chamber.jpg",
+     "activity": "Three Days at the Castle",
+     "label": "The chamber door",
+     "bytes": 19794
+    },
+    {
+     "path": "Week 3/Lesson 4 - Hunter and/Places/03 - Sign - The hall at.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Hunter and/Places/03 - Sign - The hall at.jpg",
+     "activity": "Three Days at the Castle",
+     "label": "The hall at evening",
+     "bytes": 19187
+    },
+    {
+     "path": "Week 3/Lesson 4 - Hunter and/Places/04 - Sign - The hearth.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Hunter and/Places/04 - Sign - The hearth.jpg",
+     "activity": "Three Days at the Castle",
+     "label": "The hearth",
+     "bytes": 18679
+    },
+    {
+     "path": "Week 3/Lesson 4 - Hunter and/Passages/01 - Passage - Wood.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Hunter and/Passages/01 - Passage - Wood.jpg",
+     "activity": "Three Days at the Castle",
+     "label": "But when the boar felt the stroke of the arrows he waxed mad with rage, and turn",
+     "bytes": 31510
+    },
+    {
+     "path": "Week 3/Lesson 4 - Hunter and/Passages/02 - Passage - Wood.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Hunter and/Passages/02 - Passage - Wood.jpg",
+     "activity": "Three Days at the Castle",
+     "label": "So did the hunters this day, while Sir Gawain lay in his bed lapped in rich gear",
+     "bytes": 30516
+    },
+    {
+     "path": "Week 3/Lesson 4 - Hunter and/Passages/03 - Passage - Door.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Hunter and/Passages/03 - Passage - Door.jpg",
+     "activity": "Three Days at the Castle",
+     "label": "They spake to each other smiling, and all was bliss and good cheer between them.",
+     "bytes": 33472
+    },
+    {
+     "path": "Week 3/Lesson 4 - Hunter and/Passages/04 - Passage - Hall.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Hunter and/Passages/04 - Passage - Hall.jpg",
+     "activity": "Three Days at the Castle",
+     "label": "The lord was gladsome at his return, and found a bright fire on the hearth, and ",
+     "bytes": 31514
+    },
+    {
+     "path": "Week 3/Lesson 4 - Hunter and/Passages/05 - Passage - Hall.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Hunter and/Passages/05 - Passage - Hall.jpg",
+     "activity": "Three Days at the Castle",
+     "label": "\"Marry,\" said the other, \"mine is behind, for I have hunted all this day, and na",
+     "bytes": 31758
+    },
+    {
+     "path": "Week 3/Lesson 4 - Hunter and/Passages/06 - Passage - Hearth.pdf",
+     "thumb": "th/Week 3/Lesson 4 - Hunter and/Passages/06 - Passage - Hearth.jpg",
+     "activity": "Three Days at the Castle",
+     "label": "They laughed and jested together, and sat them down to supper, where they were s",
+     "bytes": 31615
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-the-green-chapel.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "The Green Chapel",
+   "folder": "Week 4/Lesson 1 - The Green Chapel",
+   "combined": {
+    "path": "Week 4/Lesson 1 - The Green Chapel/Lesson 1 - all cards.pdf",
+    "bytes": 53869
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Brought/01 - Sign - A year ago.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Brought/01 - Sign - A year ago.jpg",
+     "activity": "What Brought Him Here",
+     "label": "A year ago",
+     "bytes": 19558
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Brought/02 - Sign - After All Ha.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Brought/02 - Sign - After All Ha.jpg",
+     "activity": "What Brought Him Here",
+     "label": "After All Hallows",
+     "bytes": 19598
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Brought/03 - Sign - At Christmas.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Brought/03 - Sign - At Christmas.jpg",
+     "activity": "What Brought Him Here",
+     "label": "At Christmas",
+     "bytes": 19894
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Brought/04 - Sign - On the third.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Brought/04 - Sign - On the third.jpg",
+     "activity": "What Brought Him Here",
+     "label": "On the third day",
+     "bytes": 19561
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Brought/05 - Card - Gawain.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Brought/05 - Card - Gawain.jpg",
+     "activity": "What Brought Him Here",
+     "label": "Gawain reaches a castle and is welcomed as a guest",
+     "bytes": 20638
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Brought/06 - Card - Gawain.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Brought/06 - Card - Gawain.jpg",
+     "activity": "What Brought Him Here",
+     "label": "Gawain strikes his blow in Arthur’s hall and agrees to take one in return",
+     "bytes": 20460
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Brought/07 - Card - Gawain.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Brought/07 - Card - Gawain.jpg",
+     "activity": "What Brought Him Here",
+     "label": "Gawain accepts a green lace and does not hand it over to his host",
+     "bytes": 20516
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Brought/08 - Card - Gawain.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Brought/08 - Card - Gawain.jpg",
+     "activity": "What Brought Him Here",
+     "label": "Gawain leaves Camelot to look for the Green Chapel",
+     "bytes": 21257
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Offer/01 - Sign - The guide of.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Offer/01 - Sign - The guide of.jpg",
+     "activity": "The Guide’s Offer",
+     "label": "The guide offers",
+     "bytes": 19412
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Offer/02 - Sign - Gawain answe.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Offer/02 - Sign - Gawain answe.jpg",
+     "activity": "The Guide’s Offer",
+     "label": "Gawain answers",
+     "bytes": 18757
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Offer/03 - Sign - Fleeing woul.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Offer/03 - Sign - Fleeing woul.jpg",
+     "activity": "The Guide’s Offer",
+     "label": "Fleeing would cost him",
+     "bytes": 20078
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Offer/04 - Line - I will keep.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Offer/04 - Line - I will keep.jpg",
+     "activity": "The Guide’s Offer",
+     "label": "“I will keep counsel faithfully”",
+     "bytes": 30373
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Offer/05 - Line - So I will.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Offer/05 - Line - So I will.jpg",
+     "activity": "The Guide’s Offer",
+     "label": "“So I will to the chapel let chance what may”",
+     "bytes": 30203
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Offer/06 - Line - then were I.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Offer/06 - Line - then were I.jpg",
+     "activity": "The Guide’s Offer",
+     "label": "“then were I a coward knight”",
+     "bytes": 28665
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Offer/07 - Line - never let.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Offer/07 - Line - never let.jpg",
+     "activity": "The Guide’s Offer",
+     "label": "“never let any wit the tale that ye fled for fear of any man”",
+     "bytes": 30092
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Offer/08 - Line - Fierce.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Offer/08 - Line - Fierce.jpg",
+     "activity": "The Guide’s Offer",
+     "label": "“Fierce though he may be in fight, yet God knoweth well how to save His servants.”",
+     "bytes": 31079
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Offer/09 - Line - might not be.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Offer/09 - Line - might not be.jpg",
+     "activity": "The Guide’s Offer",
+     "label": "“might not be held guiltless”",
+     "bytes": 29805
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Strokes/01 - Sign - First stroke.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Strokes/01 - Sign - First stroke.jpg",
+     "activity": "Three Strokes",
+     "label": "First stroke",
+     "bytes": 17639
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Strokes/02 - Sign - Second strok.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Strokes/02 - Sign - Second strok.jpg",
+     "activity": "Three Strokes",
+     "label": "Second stroke",
+     "bytes": 17656
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Strokes/03 - Sign - Third stroke.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Strokes/03 - Sign - Third stroke.jpg",
+     "activity": "Three Strokes",
+     "label": "Third stroke",
+     "bytes": 17364
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Strokes/04 - Card - Gawain stood.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Strokes/04 - Card - Gawain stood.jpg",
+     "activity": "Three Strokes",
+     "label": "Gawain “stood still as a stone or the stump of a tree”",
+     "bytes": 19708
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Strokes/05 - Card - Gawain.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Strokes/05 - Card - Gawain.jpg",
+     "activity": "Three Strokes",
+     "label": "Gawain “swerved aside” as the axe came down",
+     "bytes": 19539
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Strokes/06 - Card - Gawain.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Strokes/06 - Card - Gawain.jpg",
+     "activity": "Three Strokes",
+     "label": "Gawain “sprang forth, swift-foot, more than a spear’s length”",
+     "bytes": 19711
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Strokes/07 - Card - The knight.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Strokes/07 - Card - The knight.jpg",
+     "activity": "Three Strokes",
+     "label": "The knight says, “so fiercely thou speakest I will no longer let thine errand wait its reward”",
+     "bytes": 20378
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Strokes/08 - Card - The knight.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Strokes/08 - Card - The knight.jpg",
+     "activity": "Three Strokes",
+     "label": "The knight says, “thou didst wax faint of heart ere any harm befell”",
+     "bytes": 20741
+    },
+    {
+     "path": "Week 4/Lesson 1 - The Green Chapel/Strokes/09 - Card - The knight.pdf",
+     "thumb": "th/Week 4/Lesson 1 - The Green Chapel/Strokes/09 - Card - The knight.jpg",
+     "activity": "Three Strokes",
+     "label": "The knight says, “So now thou hast thine heart whole it behoves me to smite.”",
+     "bytes": 20256
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-the-reckoning.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "The Reckoning",
+   "folder": "Week 4/Lesson 2 - The Reckoning",
+   "combined": {
+    "path": "Week 4/Lesson 2 - The Reckoning/Lesson 2 - all cards.pdf",
+    "bytes": 54209
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Before/01 - Sign - Speaks for h.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Before/01 - Sign - Speaks for h.jpg",
+     "activity": "Before You Judge",
+     "label": "Speaks for him",
+     "bytes": 20109
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Before/02 - Sign - Speaks again.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Before/02 - Sign - Speaks again.jpg",
+     "activity": "Before You Judge",
+     "label": "Speaks against him",
+     "bytes": 19816
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Before/03 - Card - He asked to.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Before/03 - Card - He asked to.jpg",
+     "activity": "Before You Judge",
+     "label": "He asked to take the game in place of his king",
+     "bytes": 21023
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Before/04 - Card - He kept the.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Before/04 - Card - He kept the.jpg",
+     "activity": "Before You Judge",
+     "label": "He kept the green lace and did not give it to his host",
+     "bytes": 20608
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Before/05 - Card - He rode to.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Before/05 - Card - He rode to.jpg",
+     "activity": "Before You Judge",
+     "label": "He rode to keep the appointment though it might cost his life",
+     "bytes": 21389
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Before/06 - Card - He shrank.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Before/06 - Card - He shrank.jpg",
+     "activity": "Before You Judge",
+     "label": "He shrank from the axe at the first stroke",
+     "bytes": 20666
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Before/07 - Card - He refused.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Before/07 - Card - He refused.jpg",
+     "activity": "Before You Judge",
+     "label": "He refused the guide’s offer to hide his flight",
+     "bytes": 20442
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Before/08 - Card - On the first.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Before/08 - Card - On the first.jpg",
+     "activity": "Before You Judge",
+     "label": "On the first two days he gave his host the kisses he had received",
+     "bytes": 20391
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Days/01 - Sign - First day.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Days/01 - Sign - First day.jpg",
+     "activity": "Three Strokes, Three Days",
+     "label": "First day",
+     "bytes": 19364
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Days/02 - Sign - Second day.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Days/02 - Sign - Second day.jpg",
+     "activity": "Three Strokes, Three Days",
+     "label": "Second day",
+     "bytes": 19381
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Days/03 - Sign - Third day.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Days/03 - Sign - Third day.jpg",
+     "activity": "Three Strokes, Three Days",
+     "label": "Third day",
+     "bytes": 19086
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Days/04 - Card - The knight.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Days/04 - Card - The knight.jpg",
+     "activity": "Three Strokes, Three Days",
+     "label": "The knight says, “But the third time thou didst fail, and therefore hadst thou that blow.”",
+     "bytes": 21868
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Days/05 - Card - Gawain gave.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Days/05 - Card - Gawain gave.jpg",
+     "activity": "Three Strokes, Three Days",
+     "label": "Gawain gave his host one kiss",
+     "bytes": 19121
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Days/06 - Card - The knight.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Days/06 - Card - The knight.jpg",
+     "activity": "Three Strokes, Three Days",
+     "label": "The knight says, “The other feint I proffered thee for the morrow”",
+     "bytes": 21178
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Days/07 - Card - Gawain gave.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Days/07 - Card - Gawain gave.jpg",
+     "activity": "Three Strokes, Three Days",
+     "label": "Gawain gave his host three kisses but not the lace",
+     "bytes": 20326
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Days/08 - Card - The knight.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Days/08 - Card - The knight.jpg",
+     "activity": "Three Strokes, Three Days",
+     "label": "The knight says, “First I menaced thee with a feigned one”",
+     "bytes": 21331
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Days/09 - Card - Gawain gave.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Days/09 - Card - Gawain gave.jpg",
+     "activity": "Three Strokes, Three Days",
+     "label": "Gawain gave his host two kisses",
+     "bytes": 19127
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Verdicts/01 - Sign - The Green Kn.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Verdicts/01 - Sign - The Green Kn.jpg",
+     "activity": "Three Verdicts",
+     "label": "The Green Knight",
+     "bytes": 18254
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Verdicts/02 - Sign - Gawain.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Verdicts/02 - Sign - Gawain.jpg",
+     "activity": "Three Verdicts",
+     "label": "Gawain",
+     "bytes": 18253
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Verdicts/03 - Sign - The court.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Verdicts/03 - Sign - The court.jpg",
+     "activity": "Three Verdicts",
+     "label": "The court",
+     "bytes": 18923
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Verdicts/04 - Line - Cursed be ye.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Verdicts/04 - Line - Cursed be ye.jpg",
+     "activity": "Three Verdicts",
+     "label": "“Cursed be ye, cowardice and covetousness”",
+     "bytes": 29740
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Verdicts/05 - Line - thou art the.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Verdicts/05 - Line - thou art the.jpg",
+     "activity": "Three Verdicts",
+     "label": "“thou art the most faultless knight that ever trode earth”",
+     "bytes": 29680
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Verdicts/06 - Line - the court.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Verdicts/06 - Line - the court.jpg",
+     "activity": "Three Verdicts",
+     "label": "“the court laughed loudly at the tale”",
+     "bytes": 29317
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Verdicts/07 - Line - thou didst.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Verdicts/07 - Line - thou didst.jpg",
+     "activity": "Three Verdicts",
+     "label": "“thou didst lack a little, Sir Knight”",
+     "bytes": 28867
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Verdicts/08 - Line - Now am I.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Verdicts/08 - Line - Now am I.jpg",
+     "activity": "Three Verdicts",
+     "label": "“Now am I faulty and false and have been afeared”",
+     "bytes": 30729
+    },
+    {
+     "path": "Week 4/Lesson 2 - The Reckoning/Verdicts/09 - Line - should wear.pdf",
+     "thumb": "th/Week 4/Lesson 2 - The Reckoning/Verdicts/09 - Line - should wear.jpg",
+     "activity": "Three Verdicts",
+     "label": "“should wear bound about him a baldric of bright green”",
+     "bytes": 29980
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 4/Lesson 3 - The Writer's",
+   "combined": {
+    "path": "Week 4/Lesson 3 - The Writer's/Lesson 3 - all cards.pdf",
+    "bytes": 40916
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/01 - Word - rueful.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/01 - Word - rueful.jpg",
+     "activity": "Ten Words",
+     "label": "rueful",
+     "bytes": 28293
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/02 - Word - rebuke.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/02 - Word - rebuke.jpg",
+     "activity": "Ten Words",
+     "label": "rebuke",
+     "bytes": 28315
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/03 - Word - feint.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/03 - Word - feint.jpg",
+     "activity": "Ten Words",
+     "label": "feint",
+     "bytes": 28513
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/04 - Word - requite.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/04 - Word - requite.jpg",
+     "activity": "Ten Words",
+     "label": "requite",
+     "bytes": 27837
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/05 - Word - largess.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/05 - Word - largess.jpg",
+     "activity": "Ten Words",
+     "label": "largess",
+     "bytes": 26368
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/06 - Word - frailty.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/06 - Word - frailty.jpg",
+     "activity": "Ten Words",
+     "label": "frailty",
+     "bytes": 27678
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/07 - Word - beguile.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/07 - Word - beguile.jpg",
+     "activity": "Ten Words",
+     "label": "beguile",
+     "bytes": 27375
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/08 - Word - haughty.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/08 - Word - haughty.jpg",
+     "activity": "Ten Words",
+     "label": "haughty",
+     "bytes": 28069
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/09 - Word - chivalrous.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/09 - Word - chivalrous.jpg",
+     "activity": "Ten Words",
+     "label": "chivalrous",
+     "bytes": 29019
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's/Words/10 - Word - discourteous.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's/Words/10 - Word - discourteous.jpg",
+     "activity": "Ten Words",
+     "label": "discourteous",
+     "bytes": 28201
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-is-he-right-about-himself.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "Is He Right About Himself?",
+   "folder": "Week 4/Lesson 4 - Is He Right",
+   "combined": {
+    "path": "Week 4/Lesson 4 - Is He Right/Lesson 4 - all cards.pdf",
+    "bytes": 49440
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 4 - Is He Right/Places/01 - Sign - The high hil.pdf",
+     "thumb": "th/Week 4/Lesson 4 - Is He Right/Places/01 - Sign - The high hil.jpg",
+     "activity": "The Green Chapel",
+     "label": "The high hill",
+     "bytes": 18269
+    },
+    {
+     "path": "Week 4/Lesson 4 - Is He Right/Places/02 - Sign - The mound by.pdf",
+     "thumb": "th/Week 4/Lesson 4 - Is He Right/Places/02 - Sign - The mound by.jpg",
+     "activity": "The Green Chapel",
+     "label": "The mound by the stream",
+     "bytes": 19745
+    },
+    {
+     "path": "Week 4/Lesson 4 - Is He Right/Places/03 - Sign - The bank of.pdf",
+     "thumb": "th/Week 4/Lesson 4 - Is He Right/Places/03 - Sign - The bank of.jpg",
+     "activity": "The Green Chapel",
+     "label": "The bank of the whetting",
+     "bytes": 18749
+    },
+    {
+     "path": "Week 4/Lesson 4 - Is He Right/Places/04 - Sign - The snow whe.pdf",
+     "thumb": "th/Week 4/Lesson 4 - Is He Right/Places/04 - Sign - The snow whe.jpg",
+     "activity": "The Green Chapel",
+     "label": "The snow where he stands",
+     "bytes": 18106
+    },
+    {
+     "path": "Week 4/Lesson 4 - Is He Right/Passages/01 - Passage - Hill.pdf",
+     "thumb": "th/Week 4/Lesson 4 - Is He Right/Passages/01 - Passage - Hill.jpg",
+     "activity": "The Green Chapel",
+     "label": "Then were they on a high hill; the snow lay white beside them, and the man who r",
+     "bytes": 28018
+    },
+    {
+     "path": "Week 4/Lesson 4 - Is He Right/Passages/02 - Passage - Hill.pdf",
+     "thumb": "th/Week 4/Lesson 4 - Is He Right/Passages/02 - Passage - Hill.jpg",
+     "activity": "The Green Chapel",
+     "label": "Therefore, good Sir Gawain, let the man be, and get ye away some other road; for",
+     "bytes": 29339
+    },
+    {
+     "path": "Week 4/Lesson 4 - Is He Right/Passages/03 - Passage - Hill.pdf",
+     "thumb": "th/Week 4/Lesson 4 - Is He Right/Passages/03 - Passage - Hill.jpg",
+     "activity": "The Green Chapel",
+     "label": "And I will hie me home again, and I promise ye further that I will swear by God ",
+     "bytes": 30104
+    },
+    {
+     "path": "Week 4/Lesson 4 - Is He Right/Passages/04 - Passage - Mound.pdf",
+     "thumb": "th/Week 4/Lesson 4 - Is He Right/Passages/04 - Passage - Mound.jpg",
+     "activity": "The Green Chapel",
+     "label": "Then he drew in his horse and looked around to seek the chapel, but he saw none ",
+     "bytes": 33409
+    },
+    {
+     "path": "Week 4/Lesson 4 - Is He Right/Passages/05 - Passage - Mound.pdf",
+     "thumb": "th/Week 4/Lesson 4 - Is He Right/Passages/05 - Passage - Mound.jpg",
+     "activity": "The Green Chapel",
+     "label": "\"Ah,\" quoth Gawain, \"can this be the Green Chapel? Here might the devil say his ",
+     "bytes": 34290
+    },
+    {
+     "path": "Week 4/Lesson 4 - Is He Right/Passages/06 - Passage - Whetting.pdf",
+     "thumb": "th/Week 4/Lesson 4 - Is He Right/Passages/06 - Passage - Whetting.jpg",
+     "activity": "The Green Chapel",
+     "label": "Helmet on head and lance in hand, he came up to the rough dwelling, when he hear",
+     "bytes": 31277
+    },
+    {
+     "path": "Week 4/Lesson 4 - Is He Right/Passages/07 - Passage - Whetting.pdf",
+     "thumb": "th/Week 4/Lesson 4 - Is He Right/Passages/07 - Passage - Whetting.jpg",
+     "activity": "The Green Chapel",
+     "label": "\"By God,\" quoth Gawain, \"I trow that gear is preparing for the knight who will m",
+     "bytes": 31313
+    },
+    {
+     "path": "Week 4/Lesson 4 - Is He Right/Passages/08 - Passage - Whetting.pdf",
+     "thumb": "th/Week 4/Lesson 4 - Is He Right/Passages/08 - Passage - Whetting.jpg",
+     "activity": "The Green Chapel",
+     "label": "\"Stay,\" quoth one on the bank above his head, \"and ye shall speedily have that w",
+     "bytes": 32674
+    },
+    {
+     "path": "Week 4/Lesson 4 - Is He Right/Passages/09 - Passage - Snow.pdf",
+     "thumb": "th/Week 4/Lesson 4 - Is He Right/Passages/09 - Passage - Snow.jpg",
+     "activity": "The Green Chapel",
+     "label": "Then the Green Knight drew off from him and leaned on his axe, setting the shaft",
+     "bytes": 31146
+    },
+    {
+     "path": "Week 4/Lesson 4 - Is He Right/Passages/10 - Passage - Snow.pdf",
+     "thumb": "th/Week 4/Lesson 4 - Is He Right/Passages/10 - Passage - Snow.jpg",
+     "activity": "The Green Chapel",
+     "label": "Then the other stood a great while, still sorely angered and vexed within himsel",
+     "bytes": 32302
+    },
+    {
+     "path": "Week 4/Lesson 4 - Is He Right/Passages/11 - Passage - Snow.pdf",
+     "thumb": "th/Week 4/Lesson 4 - Is He Right/Passages/11 - Passage - Snow.jpg",
+     "activity": "The Green Chapel",
+     "label": "\"Lo, take there the falsity, may foul befall it! For fear of thy blow cowardice ",
+     "bytes": 31492
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-three-judges.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "Three Judges",
+   "folder": "Week 5/Lesson 1 - Three Judges",
+   "combined": {
+    "path": "Week 5/Lesson 1 - Three Judges/Lesson 1 - all cards.pdf",
+    "bytes": 47280
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 1 - Three Judges/Lace/01 - Sign - The Green Kn.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Three Judges/Lace/01 - Sign - The Green Kn.jpg",
+     "activity": "What the Green Lace Means",
+     "label": "The Green Knight",
+     "bytes": 18620
+    },
+    {
+     "path": "Week 5/Lesson 1 - Three Judges/Lace/02 - Sign - Gawain.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Three Judges/Lace/02 - Sign - Gawain.jpg",
+     "activity": "What the Green Lace Means",
+     "label": "Gawain",
+     "bytes": 18619
+    },
+    {
+     "path": "Week 5/Lesson 1 - Three Judges/Lace/03 - Sign - The court.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Three Judges/Lace/03 - Sign - The court.jpg",
+     "activity": "What the Green Lace Means",
+     "label": "The court",
+     "bytes": 19308
+    },
+    {
+     "path": "Week 5/Lesson 1 - Three Judges/Lace/04 - Line - tis my weed.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Three Judges/Lace/04 - Line - tis my weed.jpg",
+     "activity": "What the Green Lace Means",
+     "label": "“’tis my weed thou wearest”",
+     "bytes": 30179
+    },
+    {
+     "path": "Week 5/Lesson 1 - Three Judges/Lace/05 - Line - Lo take.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Three Judges/Lace/05 - Line - Lo take.jpg",
+     "activity": "What the Green Lace Means",
+     "label": "“Lo, take there the falsity”",
+     "bytes": 29804
+    },
+    {
+     "path": "Week 5/Lesson 1 - Three Judges/Lace/06 - Line - a baldric of.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Three Judges/Lace/06 - Line - a baldric of.jpg",
+     "activity": "What the Green Lace Means",
+     "label": "“a baldric of bright green for the sake of Sir Gawain”",
+     "bytes": 30034
+    },
+    {
+     "path": "Week 5/Lesson 1 - Three Judges/Lace/07 - Line - the third.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Three Judges/Lace/07 - Line - the third.jpg",
+     "activity": "What the Green Lace Means",
+     "label": "“the third time thou didst fail, and therefore hadst thou that blow”",
+     "bytes": 30621
+    },
+    {
+     "path": "Week 5/Lesson 1 - Three Judges/Lace/08 - Line - this is the.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Three Judges/Lace/08 - Line - this is the.jpg",
+     "activity": "What the Green Lace Means",
+     "label": "“this is the bond of the blame that I bear in my neck”",
+     "bytes": 30903
+    },
+    {
+     "path": "Week 5/Lesson 1 - Three Judges/Lace/09 - Line - he who ware.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Three Judges/Lace/09 - Line - he who ware.jpg",
+     "activity": "What the Green Lace Means",
+     "label": "“he who ware it was honoured the more thereafter”",
+     "bytes": 30094
+    },
+    {
+     "path": "Week 5/Lesson 1 - Three Judges/Laughing/01 - Sign - Laughing wit.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Three Judges/Laughing/01 - Sign - Laughing wit.jpg",
+     "activity": "Laughing With or Laughing Off",
+     "label": "Laughing with him",
+     "bytes": 19610
+    },
+    {
+     "path": "Week 5/Lesson 1 - Three Judges/Laughing/02 - Sign - Laughing it.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Three Judges/Laughing/02 - Sign - Laughing it.jpg",
+     "activity": "Laughing With or Laughing Off",
+     "label": "Laughing it off",
+     "bytes": 19391
+    },
+    {
+     "path": "Week 5/Lesson 1 - Three Judges/Laughing/03 - Card - The king.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Three Judges/Laughing/03 - Card - The king.jpg",
+     "activity": "Laughing With or Laughing Off",
+     "label": "The king comforts Gawain before the laughter, so it comes to a man they have just cared for.",
+     "bytes": 22022
+    },
+    {
+     "path": "Week 5/Lesson 1 - Three Judges/Laughing/04 - Card - He is.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Three Judges/Laughing/04 - Card - He is.jpg",
+     "activity": "Laughing With or Laughing Off",
+     "label": "He is ashamed as he tells it, and the answer he gets is loud laughter.",
+     "bytes": 20105
+    },
+    {
+     "path": "Week 5/Lesson 1 - Three Judges/Laughing/05 - Card - The knights.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Three Judges/Laughing/05 - Card - The knights.jpg",
+     "activity": "Laughing With or Laughing Off",
+     "label": "The knights do not stand apart from him: they agree to wear the same color for his sake.",
+     "bytes": 21209
+    },
+    {
+     "path": "Week 5/Lesson 1 - Three Judges/Laughing/06 - Card - Something he.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Three Judges/Laughing/06 - Card - Something he.jpg",
+     "activity": "Laughing With or Laughing Off",
+     "label": "Something he calls blame ends up raising the honor of whoever wears it.",
+     "bytes": 21581
+    },
+    {
+     "path": "Week 5/Lesson 1 - Three Judges/Laughing/07 - Card - Nobody sends.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Three Judges/Laughing/07 - Card - Nobody sends.jpg",
+     "activity": "Laughing With or Laughing Off",
+     "label": "Nobody sends him away. The Round Table counts him among its own.",
+     "bytes": 21048
+    },
+    {
+     "path": "Week 5/Lesson 1 - Three Judges/Laughing/08 - Card - The poem.pdf",
+     "thumb": "th/Week 5/Lesson 1 - Three Judges/Laughing/08 - Card - The poem.jpg",
+     "activity": "Laughing With or Laughing Off",
+     "label": "The poem reports no one at court speaking about the loyalty or courage Gawain says he lost.",
+     "bytes": 21451
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-what-the-poem-argues.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "What the Poem Argues",
+   "folder": "Week 5/Lesson 2 - What the Poem",
+   "combined": {
+    "path": "Week 5/Lesson 2 - What the Poem/Lesson 2 - all cards.pdf",
+    "bytes": 38591
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 2 - What the Poem/Star/01 - Sign - The pentangl.pdf",
+     "thumb": "th/Week 5/Lesson 2 - What the Poem/Star/01 - Sign - The pentangl.jpg",
+     "activity": "From Star to Sash",
+     "label": "The pentangle",
+     "bytes": 18852
+    },
+    {
+     "path": "Week 5/Lesson 2 - What the Poem/Star/02 - Sign - At the Green.pdf",
+     "thumb": "th/Week 5/Lesson 2 - What the Poem/Star/02 - Sign - At the Green.jpg",
+     "activity": "From Star to Sash",
+     "label": "At the Green Chapel",
+     "bytes": 19126
+    },
+    {
+     "path": "Week 5/Lesson 2 - What the Poem/Star/03 - Sign - Back at Came.pdf",
+     "thumb": "th/Week 5/Lesson 2 - What the Poem/Star/03 - Sign - Back at Came.jpg",
+     "activity": "From Star to Sash",
+     "label": "Back at Camelot",
+     "bytes": 19903
+    },
+    {
+     "path": "Week 5/Lesson 2 - What the Poem/Star/04 - Card - A knight.pdf",
+     "thumb": "th/Week 5/Lesson 2 - What the Poem/Star/04 - Card - A knight.jpg",
+     "activity": "From Star to Sash",
+     "label": "A knight whose virtues lock together with no loose end",
+     "bytes": 19574
+    },
+    {
+     "path": "Week 5/Lesson 2 - What the Poem/Star/05 - Line - faithful in.pdf",
+     "thumb": "th/Week 5/Lesson 2 - What the Poem/Star/05 - Line - faithful in.jpg",
+     "activity": "From Star to Sash",
+     "label": "“faithful in five and five-fold”",
+     "bytes": 29240
+    },
+    {
+     "path": "Week 5/Lesson 2 - What the Poem/Star/06 - Card - A good.pdf",
+     "thumb": "th/Week 5/Lesson 2 - What the Poem/Star/06 - Card - A good.jpg",
+     "activity": "From Star to Sash",
+     "label": "A good knight can fall a little short and still be the best of knights",
+     "bytes": 19530
+    },
+    {
+     "path": "Week 5/Lesson 2 - What the Poem/Star/07 - Line - thou didst.pdf",
+     "thumb": "th/Week 5/Lesson 2 - What the Poem/Star/07 - Line - thou didst.jpg",
+     "activity": "From Star to Sash",
+     "label": "“thou didst lack a little”",
+     "bytes": 29147
+    },
+    {
+     "path": "Week 5/Lesson 2 - What the Poem/Star/08 - Card - The sign of.pdf",
+     "thumb": "th/Week 5/Lesson 2 - What the Poem/Star/08 - Card - The sign of.jpg",
+     "activity": "From Star to Sash",
+     "label": "The sign of one man’s fault is carried by the whole fellowship",
+     "bytes": 21434
+    },
+    {
+     "path": "Week 5/Lesson 2 - What the Poem/Star/09 - Line - he who ware.pdf",
+     "thumb": "th/Week 5/Lesson 2 - What the Poem/Star/09 - Line - he who ware.jpg",
+     "activity": "From Star to Sash",
+     "label": "“he who ware it was honoured the more thereafter”",
+     "bytes": 29454
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 5/Lesson 3 - The Writer's",
+   "combined": {
+    "path": "Week 5/Lesson 3 - The Writer's/Lesson 3 - all cards.pdf",
+    "bytes": 38286
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/01 - Word - surpass.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/01 - Word - surpass.jpg",
+     "activity": "Ten Words",
+     "label": "surpass",
+     "bytes": 28361
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/02 - Word - adorn.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/02 - Word - adorn.jpg",
+     "activity": "Ten Words",
+     "label": "adorn",
+     "bytes": 26263
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/03 - Word - compassion.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/03 - Word - compassion.jpg",
+     "activity": "Ten Words",
+     "label": "compassion",
+     "bytes": 27951
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/04 - Word - feign.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/04 - Word - feign.jpg",
+     "activity": "Ten Words",
+     "label": "feign",
+     "bytes": 26642
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/05 - Word - proffer.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/05 - Word - proffer.jpg",
+     "activity": "Ten Words",
+     "label": "proffer",
+     "bytes": 26356
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/06 - Word - falsity.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/06 - Word - falsity.jpg",
+     "activity": "Ten Words",
+     "label": "falsity",
+     "bytes": 26441
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/07 - Word - forsake.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/07 - Word - forsake.jpg",
+     "activity": "Ten Words",
+     "label": "forsake",
+     "bytes": 28458
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/08 - Word - sever.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/08 - Word - sever.jpg",
+     "activity": "Ten Words",
+     "label": "sever",
+     "bytes": 27821
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/09 - Word - accord.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/09 - Word - accord.jpg",
+     "activity": "Ten Words",
+     "label": "accord",
+     "bytes": 26640
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's/Words/10 - Word - testify.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's/Words/10 - Word - testify.jpg",
+     "activity": "Ten Words",
+     "label": "testify",
+     "bytes": 28187
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-the-star-and-the-sash.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "The Star and the Sash",
+   "folder": "Week 5/Lesson 4 - The Star and the",
+   "combined": {
+    "path": "Week 5/Lesson 4 - The Star and the/Lesson 4 - all cards.pdf",
+    "bytes": 41964
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 4 - The Star and the/Places/01 - Sign - Camelot's ha.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Star and the/Places/01 - Sign - Camelot's ha.jpg",
+     "activity": "Where the Story Has Been",
+     "label": "Camelot’s hall",
+     "bytes": 20248
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Star and the/Places/02 - Sign - The shield.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Star and the/Places/02 - Sign - The shield.jpg",
+     "activity": "Where the Story Has Been",
+     "label": "The shield",
+     "bytes": 19244
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Star and the/Places/03 - Sign - The Green Ch.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Star and the/Places/03 - Sign - The Green Ch.jpg",
+     "activity": "Where the Story Has Been",
+     "label": "The Green Chapel",
+     "bytes": 19929
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Star and the/Places/04 - Sign - Camelot agai.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Star and the/Places/04 - Sign - Camelot agai.jpg",
+     "activity": "Where the Story Has Been",
+     "label": "Camelot again",
+     "bytes": 20014
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Star and the/Passages/01 - Passage - Hall.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Star and the/Passages/01 - Passage - Hall.jpg",
+     "activity": "Where the Story Has Been",
+     "label": "Now was Sir Gawain ready, and he took his lance in hand, and bade them all Fa",
+     "bytes": 30371
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Star and the/Passages/02 - Passage - Shield.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Star and the/Passages/02 - Passage - Shield.jpg",
+     "activity": "Where the Story Has Been",
+     "label": "Then they brought him his shield, which was of bright red, with the pentangle pa",
+     "bytes": 22727
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Star and the/Passages/03 - Passage - Chapel.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Star and the/Passages/03 - Passage - Chapel.jpg",
+     "activity": "Where the Story Has Been",
+     "label": "But thou didst lack a little, Sir Knight, and wast wanting in loyalty, yet that ",
+     "bytes": 23323
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Star and the/Passages/04 - Passage - Chapel.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Star and the/Passages/04 - Passage - Chapel.jpg",
+     "activity": "Where the Story Has Been",
+     "label": "\"Lo, take there the falsity, may foul befall it! For fear of thy blow cowardice ",
+     "bytes": 23132
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Star and the/Passages/05 - Passage - Court.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Star and the/Passages/05 - Passage - Court.jpg",
+     "activity": "Where the Story Has Been",
+     "label": "\"Lo, lady,\" he quoth, and handled the lace, \"this is the bond of the blame that ",
+     "bytes": 23351
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Star and the/Passages/06 - Passage - Court.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Star and the/Passages/06 - Passage - Court.jpg",
+     "activity": "Where the Story Has Been",
+     "label": "Then the king comforted the knight, and the court laughed loudly at the tale, an",
+     "bytes": 22740
+    }
+   ]
+  },
+  {
+   "page": "project-lesson1-plan-your-case.html",
+   "heading": "Plan Your Case",
+   "title": "Plan Your Case",
+   "folder": "Project/Lesson 1 - Plan Your Case",
+   "combined": {
+    "path": "Project/Lesson 1 - Plan Your Case/Lesson 1 - all cards.pdf",
+    "bytes": 23687
+   },
+   "files": [
+    {
+     "path": "Project/Lesson 1 - Plan Your Case/Fitts/01 - Sign - Is Gawain a.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan Your Case/Fitts/01 - Sign - Is Gawain a.jpg",
+     "activity": "The Four-Fitt Board",
+     "label": "Is Gawain a man of honor?",
+     "bytes": 20406
+    },
+    {
+     "path": "Project/Lesson 1 - Plan Your Case/Fitts/02 - Sign - Fitt I.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan Your Case/Fitts/02 - Sign - Fitt I.jpg",
+     "activity": "The Four-Fitt Board",
+     "label": "Fitt I",
+     "bytes": 19305
+    },
+    {
+     "path": "Project/Lesson 1 - Plan Your Case/Fitts/03 - Sign - Fitt II.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan Your Case/Fitts/03 - Sign - Fitt II.jpg",
+     "activity": "The Four-Fitt Board",
+     "label": "Fitt II",
+     "bytes": 19307
+    },
+    {
+     "path": "Project/Lesson 1 - Plan Your Case/Fitts/04 - Sign - Fitt III.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan Your Case/Fitts/04 - Sign - Fitt III.jpg",
+     "activity": "The Four-Fitt Board",
+     "label": "Fitt III",
+     "bytes": 19307
+    },
+    {
+     "path": "Project/Lesson 1 - Plan Your Case/Fitts/05 - Sign - Fitt IV.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan Your Case/Fitts/05 - Sign - Fitt IV.jpg",
+     "activity": "The Four-Fitt Board",
+     "label": "Fitt IV",
+     "bytes": 19586
+    }
+   ]
+  },
+  {
+   "page": "project-lesson2-write-and-revise.html",
+   "heading": "Write and Revise",
+   "title": "Write and Revise",
+   "folder": "Project/Lesson 2 - Write and Revise",
+   "combined": {
+    "path": "Project/Lesson 2 - Write and Revise/Lesson 2 - all cards.pdf",
+    "bytes": 24394
+   },
+   "files": [
+    {
+     "path": "Project/Lesson 2 - Write and Revise/Parts/01 - Sign - Opening.pdf",
+     "thumb": "th/Project/Lesson 2 - Write and Revise/Parts/01 - Sign - Opening.jpg",
+     "activity": "Six Parts, in Order",
+     "label": "Opening",
+     "bytes": 18589
+    },
+    {
+     "path": "Project/Lesson 2 - Write and Revise/Parts/02 - Sign - Thesis.pdf",
+     "thumb": "th/Project/Lesson 2 - Write and Revise/Parts/02 - Sign - Thesis.jpg",
+     "activity": "Six Parts, in Order",
+     "label": "Thesis",
+     "bytes": 18180
+    },
+    {
+     "path": "Project/Lesson 2 - Write and Revise/Parts/03 - Sign - Objections.pdf",
+     "thumb": "th/Project/Lesson 2 - Write and Revise/Parts/03 - Sign - Objections.jpg",
+     "activity": "Six Parts, in Order",
+     "label": "Objections",
+     "bytes": 19314
+    },
+    {
+     "path": "Project/Lesson 2 - Write and Revise/Parts/04 - Sign - On the other.pdf",
+     "thumb": "th/Project/Lesson 2 - Write and Revise/Parts/04 - Sign - On the other.jpg",
+     "activity": "Six Parts, in Order",
+     "label": "On the other hand",
+     "bytes": 18414
+    },
+    {
+     "path": "Project/Lesson 2 - Write and Revise/Parts/05 - Sign - Your answer.pdf",
+     "thumb": "th/Project/Lesson 2 - Write and Revise/Parts/05 - Sign - Your answer.jpg",
+     "activity": "Six Parts, in Order",
+     "label": "Your answer",
+     "bytes": 19131
+    },
+    {
+     "path": "Project/Lesson 2 - Write and Revise/Parts/06 - Sign - Replies.pdf",
+     "thumb": "th/Project/Lesson 2 - Write and Revise/Parts/06 - Sign - Replies.jpg",
+     "activity": "Six Parts, in Order",
+     "label": "Replies",
+     "bytes": 18786
+    }
+   ]
+  }
+ ]
+}

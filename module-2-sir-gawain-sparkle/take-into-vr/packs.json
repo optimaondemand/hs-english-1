@@ -1,0 +1,2510 @@
+{
+ "module": "Sir Gawain and the Green Knight",
+ "look": {
+  "accent": "#17573B",
+  "paper": "#FBFAF7",
+  "ink": "#1F2A33",
+  "muted": "#4A5560"
+ },
+ "lessons": [
+  {
+   "page": "w1-lesson1-a-stranger-at-the-feast.html",
+   "title": "A Stranger at the Feast",
+   "ftitle": "A Stranger at",
+   "activities": [
+    {
+     "name": "Two Shelves",
+     "folder": "Shelves",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The poem",
+       "short": "The poem",
+       "caption": "primary source: the thing itself"
+      },
+      {
+       "type": "sign",
+       "label": "Weston’s preface",
+       "short": "Weston’s",
+       "caption": "secondary source: about the thing"
+      },
+      {
+       "type": "item",
+       "text": "The color of the stranger’s beard",
+       "short": "The color of"
+      },
+      {
+       "type": "item",
+       "text": "How many lines the poem has",
+       "short": "How many"
+      },
+      {
+       "type": "item",
+       "text": "What Arthur says to a stranger",
+       "short": "What Arthur"
+      },
+      {
+       "type": "item",
+       "text": "Which dialect the poet wrote in",
+       "short": "Which"
+      },
+      {
+       "type": "item",
+       "text": "What Arthur waits for before he eats",
+       "short": "What Arthur"
+      },
+      {
+       "type": "item",
+       "text": "Why the translator made a prose version",
+       "short": "Why the"
+      }
+     ]
+    },
+    {
+     "name": "The High Table",
+     "folder": "Table",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "End of the table",
+       "short": "End of the"
+      },
+      {
+       "type": "sign",
+       "label": "Next to the queen",
+       "short": "Next to the"
+      },
+      {
+       "type": "sign",
+       "label": "Under the canopy",
+       "short": "Under the"
+      },
+      {
+       "type": "sign",
+       "label": "The queen’s other side",
+       "short": "The queen’s"
+      },
+      {
+       "type": "sign",
+       "label": "Other side, by himself",
+       "short": "Other side"
+      },
+      {
+       "type": "sign",
+       "label": "Before the high tables",
+       "short": "Before the"
+      },
+      {
+       "type": "sign",
+       "label": "The lower tables",
+       "short": "The lower"
+      },
+      {
+       "type": "sign",
+       "label": "The hall door",
+       "short": "The hall"
+      },
+      {
+       "type": "item",
+       "text": "Guinevere",
+       "short": "Guinevere"
+      },
+      {
+       "type": "item",
+       "text": "Arthur",
+       "short": "Arthur"
+      },
+      {
+       "type": "item",
+       "text": "Gawain",
+       "short": "Gawain"
+      },
+      {
+       "type": "item",
+       "text": "Agravain",
+       "short": "Agravain"
+      },
+      {
+       "type": "item",
+       "text": "Bishop Bawdewyn",
+       "short": "Bishop"
+      },
+      {
+       "type": "item",
+       "text": "Ywain",
+       "short": "Ywain"
+      },
+      {
+       "type": "item",
+       "text": "Many knights",
+       "short": "Many knights"
+      },
+      {
+       "type": "item",
+       "text": "The stranger",
+       "short": "The stranger"
+      }
+     ]
+    },
+    {
+     "name": "How He Is Built",
+     "folder": "Built",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Color",
+       "short": "Color"
+      },
+      {
+       "type": "sign",
+       "label": "Size",
+       "short": "Size"
+      },
+      {
+       "type": "sign",
+       "label": "Dress",
+       "short": "Dress"
+      },
+      {
+       "type": "sign",
+       "label": "Horse",
+       "short": "Horse"
+      },
+      {
+       "type": "sign",
+       "label": "What he carries",
+       "short": "What he"
+      },
+      {
+       "type": "line",
+       "text": "“yet was green all over”",
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "yet was"
+      },
+      {
+       "type": "line",
+       "text": "“such a hue as the green grass”",
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "such a hue"
+      },
+      {
+       "type": "line",
+       "text": "“of stature greater than any on earth”",
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "of stature"
+      },
+      {
+       "type": "line",
+       "text": "“limbs so long and so great”",
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "limbs so"
+      },
+      {
+       "type": "line",
+       "text": "“a straight coat, and a mantle above”",
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "a straight"
+      },
+      {
+       "type": "line",
+       "text": "“spurs of bright gold”",
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "spurs of"
+      },
+      {
+       "type": "line",
+       "text": "“great and strong, and hard to hold”",
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "great and"
+      },
+      {
+       "type": "line",
+       "text": "“mane was crisp and plaited”",
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "mane was"
+      },
+      {
+       "type": "line",
+       "text": "“in one hand he had a holly-bough”",
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "in one hand"
+      },
+      {
+       "type": "line",
+       "text": "“the blade burnished bright, with a broad edge”",
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "the blade"
+      }
+     ]
+    }
+   ],
+   "week": 1,
+   "lesson": 1
+  },
+  {
+   "page": "w1-lesson2-a-bargain-struck.html",
+   "title": "A Bargain Struck",
+   "ftitle": "A Bargain Struck",
+   "activities": [
+    {
+     "name": "The Terms of the Game",
+     "folder": "Terms",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Who strikes first?",
+       "short": "Who strikes"
+      },
+      {
+       "type": "sign",
+       "label": "With what weapon?",
+       "short": "With what"
+      },
+      {
+       "type": "sign",
+       "label": "Who strikes back?",
+       "short": "Who strikes"
+      },
+      {
+       "type": "sign",
+       "label": "With what weapon in return?",
+       "short": "With what"
+      },
+      {
+       "type": "sign",
+       "label": "When is the return blow?",
+       "short": "When is the"
+      },
+      {
+       "type": "sign",
+       "label": "What must Gawain do first?",
+       "short": "What must"
+      },
+      {
+       "type": "sign",
+       "label": "Where must he go?",
+       "short": "Where must"
+      },
+      {
+       "type": "item",
+       "text": "Gawain",
+       "short": "Gawain"
+      },
+      {
+       "type": "item",
+       "text": "The stranger’s own axe",
+       "short": "The"
+      },
+      {
+       "type": "item",
+       "text": "The Green Knight",
+       "short": "The Green"
+      },
+      {
+       "type": "line",
+       "text": "“whatsoever weapon thou wilt”",
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "whatsoever"
+      },
+      {
+       "type": "line",
+       "text": "“at this time twelvemonth”",
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "at this time"
+      },
+      {
+       "type": "line",
+       "text": "“seek me thyself”",
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "seek me"
+      },
+      {
+       "type": "line",
+       "text": "“to the Green Chapel”",
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "to the Green"
+      }
+     ]
+    }
+   ],
+   "week": 1,
+   "lesson": 2
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "title": "The Writer’s Desk",
+   "ftitle": "The Writer’s",
+   "activities": [
+    {
+     "name": "Ten Words",
+     "folder": "Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "valiant",
+       "pos": "adjective",
+       "text": "Possessing or exhibiting valor; brave.",
+       "short": "valiant"
+      },
+      {
+       "type": "word",
+       "label": "comely",
+       "pos": "adjective",
+       "text": "Pleasing and wholesome in appearance; attractive.",
+       "short": "comely"
+      },
+      {
+       "type": "word",
+       "label": "stature",
+       "pos": "noun",
+       "text": "The natural height of a human or animal in an upright position.",
+       "short": "stature"
+      },
+      {
+       "type": "word",
+       "label": "burnish",
+       "pos": "verb",
+       "text": "To make smooth or glossy by rubbing; polish.",
+       "short": "burnish"
+      },
+      {
+       "type": "word",
+       "label": "errand",
+       "pos": "noun",
+       "text": "A mission; an embassy.",
+       "short": "errand"
+      },
+      {
+       "type": "word",
+       "label": "boon",
+       "pos": "noun",
+       "text": "Something that provides a benefit or an advantage.",
+       "short": "boon"
+      },
+      {
+       "type": "word",
+       "label": "mockery",
+       "pos": "noun",
+       "text": "Scornfully contemptuous ridicule; derision.",
+       "short": "mockery"
+      },
+      {
+       "type": "word",
+       "label": "seemly",
+       "pos": "adjective",
+       "text": "Conforming to standards of conduct and good taste; suitable.",
+       "short": "seemly"
+      },
+      {
+       "type": "word",
+       "label": "dismay",
+       "pos": "verb",
+       "text": "To upset or distress.",
+       "short": "dismay"
+      },
+      {
+       "type": "word",
+       "label": "recreant",
+       "pos": "adjective",
+       "text": "Unfaithful or disloyal to a belief, duty, or cause.",
+       "short": "recreant"
+      }
+     ]
+    }
+   ],
+   "week": 1,
+   "lesson": 3
+  },
+  {
+   "page": "w1-lesson4-who-will-answer.html",
+   "title": "Who Will Answer?",
+   "ftitle": "Who Will Answer?",
+   "activities": [
+    {
+     "name": "The Hall at Camelot",
+     "folder": "Places",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The high dais",
+       "short": "The high"
+      },
+      {
+       "type": "sign",
+       "label": "The hall door",
+       "short": "The hall"
+      },
+      {
+       "type": "sign",
+       "label": "The benches",
+       "short": "The benches"
+      },
+      {
+       "type": "sign",
+       "label": "The floor before the dais",
+       "short": "The floor"
+      }
+     ]
+    },
+    {
+     "name": "The Hall at Camelot",
+     "folder": "Passages",
+     "cards": [
+      {
+       "type": "passage",
+       "place": "The high dais",
+       "paras": [
+        "Then Gawain, who sat by the queen, leaned forward to the king and spake, \"I beseech ye, my lord, let this venture be mine. Would ye but bid me rise from this seat, and stand by your side, so that my liege lady thought it not ill, then would I come to your counsel before this goodly court. For I think it not seemly when such challenges be made in your hall that ye yourself should undertake it, while there are many bold knights who sit beside ye, none are there, methinks, of readier will under heaven, or more valiant in open field. I am the weakest, I wot, and the feeblest of wit, and it will be the less loss of my life if ye seek sooth. For save that ye are mine uncle naught is there in me to praise, no virtue is there in my body save your blood, and since this challenge is such folly that it beseems ye not to take it, and I have asked it from ye first, let it fall to me, and if I bear myself ungallantly then let all this court blame me.\""
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "Dais"
+      },
+      {
+       "type": "passage",
+       "place": "The hall door",
+       "paras": [
+        "Now I will say no more of the service, but that ye may know there was no lack, for there drew near a venture that the folk might well have left their labour to gaze upon. As the sound of the music ceased, and the first course had been fitly served, there came in at the hall door one terrible to behold, of stature greater than any on earth; from neck to loin so strong and thickly made, and with limbs so long and so great that he seemed even as a giant. And yet he was but a man, only the mightiest that might mount a steed; broad of chest and shoulders and slender of waist, and all his features of like fashion; but men marvelled much at his colour, for he rode even as a knight, yet was green all over."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "Door"
+      },
+      {
+       "type": "passage",
+       "place": "The benches",
+       "paras": [
+        "Then was there great gazing to behold that chief, for each man marvelled what it might mean that a knight and his steed should have even such a hue as the green grass; and that seemed even greener than green enamel on bright gold. All looked on him as he stood, and drew near unto him wondering greatly what he might be; for many marvels had they seen, but none such as this, and phantasm and faërie did the folk deem it. Therefore were the gallant knights slow to answer, and gazed astounded, and sat stone still in a deep silence through that goodly hall, as if a slumber were fallen upon them. I deem it was not all for doubt, but some for courtesy that they might give ear unto his errand."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "Benches"
+      },
+      {
+       "type": "passage",
+       "place": "The floor before the dais",
+       "paras": [
+        "Then Arthur took the axe and gripped the haft, and swung it round, ready to strike. And the knight stood before him, taller by the head than any in the hall; he stood, and stroked his beard, and drew down his coat, no more dismayed for the king's threats than if one had brought him a drink of wine."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt I)",
+       "short": "Floor"
+      }
+     ]
+    }
+   ],
+   "week": 1,
+   "lesson": 4
+  },
+  {
+   "page": "w2-lesson1-the-five-fives.html",
+   "title": "The Five Fives",
+   "ftitle": "The Five Fives",
+   "activities": [
+    {
+     "name": "The Endless Knot",
+     "folder": "Knot",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First",
+       "short": "First"
+      },
+      {
+       "type": "sign",
+       "label": "Second",
+       "short": "Second"
+      },
+      {
+       "type": "sign",
+       "label": "Third",
+       "short": "Third"
+      },
+      {
+       "type": "sign",
+       "label": "Fourth",
+       "short": "Fourth"
+      },
+      {
+       "type": "sign",
+       "label": "Fifth",
+       "short": "Fifth"
+      },
+      {
+       "type": "item",
+       "text": "the wounds that Christ bare on the cross",
+       "short": "the wounds"
+      },
+      {
+       "type": "item",
+       "text": "his senses",
+       "short": "his senses"
+      },
+      {
+       "type": "item",
+       "text": "his virtues",
+       "short": "his virtues"
+      },
+      {
+       "type": "item",
+       "text": "his fingers",
+       "short": "his fingers"
+      },
+      {
+       "type": "item",
+       "text": "the joys the Queen of Heaven had of her Child",
+       "short": "the joys the"
+      }
+     ]
+    },
+    {
+     "name": "The Fifth Five",
+     "folder": "Five",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "In Weston’s five",
+       "short": "In Weston’s"
+      },
+      {
+       "type": "sign",
+       "label": "Not one of her words",
+       "short": "Not one of"
+      },
+      {
+       "type": "item",
+       "text": "frankness",
+       "short": "frankness"
+      },
+      {
+       "type": "item",
+       "text": "courage",
+       "short": "courage"
+      },
+      {
+       "type": "item",
+       "text": "fellowship",
+       "short": "fellowship"
+      },
+      {
+       "type": "item",
+       "text": "honesty",
+       "short": "honesty"
+      },
+      {
+       "type": "item",
+       "text": "purity",
+       "short": "purity"
+      },
+      {
+       "type": "item",
+       "text": "courtesy",
+       "short": "courtesy"
+      },
+      {
+       "type": "item",
+       "text": "loyalty",
+       "short": "loyalty"
+      },
+      {
+       "type": "item",
+       "text": "compassion",
+       "short": "compassion"
+      }
+     ]
+    },
+    {
+     "name": "Winter on the Page",
+     "folder": "Winter",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Bitter cold",
+       "short": "Bitter cold"
+      },
+      {
+       "type": "sign",
+       "label": "Danger",
+       "short": "Danger"
+      },
+      {
+       "type": "sign",
+       "label": "Loneliness",
+       "short": "Loneliness"
+      },
+      {
+       "type": "line",
+       "text": "froze ere it fell on the fallow ground",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "froze ere it"
+      },
+      {
+       "type": "line",
+       "text": "fought with dragons and wolves",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "fought with"
+      },
+      {
+       "type": "line",
+       "text": "No comrade had he save his steed",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "No comrade"
+      },
+      {
+       "type": "line",
+       "text": "the birds chirped piteously, for pain of the cold",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "the birds"
+      },
+      {
+       "type": "line",
+       "text": "he found a foe before him",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "he found a"
+      },
+      {
+       "type": "line",
+       "text": "afar from his friends he rode as a stranger",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "afar from"
+      },
+      {
+       "type": "line",
+       "text": "hung in hard icicles over his head",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "hung in hard"
+      },
+      {
+       "type": "line",
+       "text": "giants of the high moorland that drew near to him",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "giants of"
+      }
+     ]
+    }
+   ],
+   "week": 2,
+   "lesson": 1
+  },
+  {
+   "page": "w2-lesson2-a-castle-in-the-wood.html",
+   "title": "A Castle in the Wood",
+   "ftitle": "A Castle in the",
+   "activities": [
+    {
+     "name": "A Second Bargain",
+     "folder": "Bargain",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The host gives",
+       "short": "The host"
+      },
+      {
+       "type": "sign",
+       "label": "The guest gives",
+       "short": "The guest"
+      },
+      {
+       "type": "sign",
+       "label": "Where the host will be",
+       "short": "Where the"
+      },
+      {
+       "type": "sign",
+       "label": "Where the guest will be",
+       "short": "Where the"
+      },
+      {
+       "type": "sign",
+       "label": "It holds",
+       "short": "It holds"
+      },
+      {
+       "type": "sign",
+       "label": "Sealed by",
+       "short": "Sealed by"
+      },
+      {
+       "type": "line",
+       "text": "lie at your ease tomorrow at Mass-tide",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "lie at your"
+      },
+      {
+       "type": "line",
+       "text": "Whatsoever I win in the wood shall be yours",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "Whatsoever I"
+      },
+      {
+       "type": "line",
+       "text": "drank of the wine",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "drank of the"
+      },
+      {
+       "type": "line",
+       "text": "whatever may fall to your share, that shall ye exchange for it",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "whatever may"
+      },
+      {
+       "type": "line",
+       "text": "for worse or for better",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "for worse or"
+      },
+      {
+       "type": "line",
+       "text": "I shall rise early and go forth to the chase",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "I shall rise"
+      }
+     ]
+    },
+    {
+     "name": "Two Ladies",
+     "folder": "Ladies",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The younger lady",
+       "short": "The younger"
+      },
+      {
+       "type": "sign",
+       "label": "The elder lady",
+       "short": "The elder"
+      },
+      {
+       "type": "line",
+       "text": "fairer even than Guinevere",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "fairer even"
+      },
+      {
+       "type": "line",
+       "text": "rough and wrinkled",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "rough and"
+      },
+      {
+       "type": "line",
+       "text": "whiter than the snow that lies on the hills",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "whiter than"
+      },
+      {
+       "type": "line",
+       "text": "swathed in a gorget",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "swathed in a"
+      },
+      {
+       "type": "line",
+       "text": "broidered with many glistening pearls",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "broidered"
+      },
+      {
+       "type": "line",
+       "text": "a white wimple over her black chin",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "a white"
+      },
+      {
+       "type": "line",
+       "text": "short and broad",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "short and"
+      }
+     ]
+    }
+   ],
+   "week": 2,
+   "lesson": 2
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's",
+   "activities": [
+    {
+     "name": "Ten Words",
+     "folder": "Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "diligent",
+       "pos": "adjective",
+       "text": "Marked by persevering, painstaking effort.",
+       "short": "diligent"
+      },
+      {
+       "type": "word",
+       "label": "betoken",
+       "pos": "verb",
+       "text": "To be or give a sign of.",
+       "short": "betoken"
+      },
+      {
+       "type": "word",
+       "label": "endow",
+       "pos": "verb",
+       "text": "To equip or supply with a talent or quality.",
+       "short": "endow"
+      },
+      {
+       "type": "word",
+       "label": "fellowship",
+       "pos": "noun",
+       "text": "Friendship; comradeship.",
+       "short": "fellowship"
+      },
+      {
+       "type": "word",
+       "label": "mirth",
+       "pos": "noun",
+       "text": "Gladness and merriment, especially when expressed by laughter.",
+       "short": "mirth"
+      },
+      {
+       "type": "word",
+       "label": "stalwart",
+       "pos": "adjective",
+       "text": "Strong and imposing.",
+       "short": "stalwart"
+      },
+      {
+       "type": "word",
+       "label": "solemn",
+       "pos": "adjective",
+       "text": "Made with deep sincerity or invoking the force of religion.",
+       "short": "solemn"
+      },
+      {
+       "type": "word",
+       "label": "covenant",
+       "pos": "noun",
+       "text": "A binding agreement; a compact.",
+       "short": "covenant"
+      },
+      {
+       "type": "word",
+       "label": "beholden",
+       "pos": "adjective",
+       "text": "Owing something, such as gratitude, to another; indebted.",
+       "short": "beholden"
+      },
+      {
+       "type": "word",
+       "label": "tarry",
+       "pos": "verb",
+       "text": "To wait or stay temporarily.",
+       "short": "tarry"
+      }
+     ]
+    }
+   ],
+   "week": 2,
+   "lesson": 3
+  },
+  {
+   "page": "w2-lesson4-what-does-the-star-demand.html",
+   "title": "What Does the Star Demand?",
+   "ftitle": "What Does the",
+   "activities": [
+    {
+     "name": "The Road North",
+     "folder": "Places",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The arming floor",
+       "short": "The arming"
+      },
+      {
+       "type": "sign",
+       "label": "The winter wood",
+       "short": "The winter"
+      },
+      {
+       "type": "sign",
+       "label": "The oak hill",
+       "short": "The oak hill"
+      },
+      {
+       "type": "sign",
+       "label": "The castle gate",
+       "short": "The castle"
+      }
+     ]
+    },
+    {
+     "name": "The Road North",
+     "folder": "Passages",
+     "cards": [
+      {
+       "type": "passage",
+       "place": "The arming floor",
+       "paras": [
+        "He dwelt there all that day, and on the morn he arose and asked betimes for his armour; and they brought it unto him on this wise: first, a rich carpet was stretched on the floor (and brightly did the gold gear glitter upon it), then the knight stepped on to it, and handled the steel; clad he was in a doublet of silk, with a close hood, lined fairly throughout. Then they set the steel shoes upon his feet, and wrapped his legs with greaves, with polished knee-caps, fastened with knots of gold."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "Arming"
+      },
+      {
+       "type": "passage",
+       "place": "The arming floor",
+       "paras": [
+        "Then they brought him his shield, which was of bright red, with the pentangle painted thereon in gleaming gold."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "Arming"
+      },
+      {
+       "type": "passage",
+       "place": "The winter wood",
+       "paras": [
+        "Yet he cared not so much for the strife, what he deemed worse was when the cold clear water was shed from the clouds, and froze ere it fell on the fallow ground. More nights than enough he slept in his harness on the bare rocks, near slain with the sleet, while the stream leapt bubbling from the crest of the hills, and hung in hard icicles over his head."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "Wood"
+      },
+      {
+       "type": "passage",
+       "place": "The oak hill",
+       "paras": [
+        "On that morning he rode by a hill, and came into a thick forest, wild and drear; on each side were high hills, and thick woods below them of great hoar oaks, a hundred together, of hazel and hawthorn with their trailing boughs intertwined, and rough ragged moss spreading everywhere. On the bare twigs the birds chirped piteously, for pain of the cold. The knight upon Gringalet rode lonely beneath them, through marsh and mire, much troubled at heart lest he should fail to see the service of the Lord, who on that self-same night was born of a maiden for the cure of our grief; and therefore he said, sighing, \"I beseech Thee, Lord, and Mary Thy gentle Mother, for some shelter where I may hear Mass, and Thy mattins at morn. This I ask meekly, and thereto I pray my Paternoster, Ave, and Credo.\" Thus he rode praying, and lamenting his misdeeds, and he crossed himself, and said, \"May the Cross of Christ speed me.\""
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "Oaks"
+      },
+      {
+       "type": "passage",
+       "place": "The castle gate",
+       "paras": [
+        "'Twas the fairest castle that ever a knight owned; built in a meadow with a park all about it, and a spiked palisade, closely driven, that enclosed the trees for more than two miles."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "Castle"
+      },
+      {
+       "type": "passage",
+       "place": "The castle gate",
+       "paras": [
+        "The bridge was drawn up and the gates close shut; the walls were strong and thick, so that they might fear no tempest."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "Castle"
+      }
+     ]
+    }
+   ],
+   "week": 2,
+   "lesson": 4
+  },
+  {
+   "page": "w3-lesson1-the-game-of-winnings.html",
+   "title": "The Game of Winnings",
+   "ftitle": "The Game of",
+   "activities": [
+    {
+     "name": "Which Room?",
+     "folder": "Room",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The forest",
+       "short": "The forest"
+      },
+      {
+       "type": "sign",
+       "label": "The chamber",
+       "short": "The chamber"
+      },
+      {
+       "type": "line",
+       "text": "“with blast of the bugle fared forth to the field”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "with blast"
+      },
+      {
+       "type": "line",
+       "text": "“curtained about, under the costly coverlet”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "curtained"
+      },
+      {
+       "type": "line",
+       "text": "“the hounds bayed fiercely”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "the hounds"
+      },
+      {
+       "type": "line",
+       "text": "“she shut the door softly behind her”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "she shut the"
+      },
+      {
+       "type": "line",
+       "text": "“the harts they let pass them”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "the harts"
+      },
+      {
+       "type": "line",
+       "text": "“made as if he slept”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "made as if"
+      }
+     ]
+    },
+    {
+     "name": "The Ledger of Winnings",
+     "folder": "Ledger",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First day, what the lord wins",
+       "short": "First day"
+      },
+      {
+       "type": "sign",
+       "label": "First day, what Gawain wins",
+       "short": "First day"
+      },
+      {
+       "type": "sign",
+       "label": "First day, what Gawain says at night",
+       "short": "First day"
+      },
+      {
+       "type": "sign",
+       "label": "Second day, what the lord wins",
+       "short": "Second day"
+      },
+      {
+       "type": "sign",
+       "label": "Second day, what Gawain wins",
+       "short": "Second day"
+      },
+      {
+       "type": "sign",
+       "label": "Second day, what Gawain says at night",
+       "short": "Second day"
+      },
+      {
+       "type": "item",
+       "text": "Hinds and does, the spoil of the chase",
+       "short": "Hinds and"
+      },
+      {
+       "type": "item",
+       "text": "A great wild boar’s head",
+       "short": "A great wild"
+      },
+      {
+       "type": "item",
+       "text": "One kiss",
+       "short": "One kiss"
+      },
+      {
+       "type": "item",
+       "text": "Two kisses",
+       "short": "Two kisses"
+      },
+      {
+       "type": "line",
+       "text": "“Take ye here my spoils, no more have I won”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "Take ye here"
+      },
+      {
+       "type": "line",
+       "text": "“Now are we quits”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "Now are we"
+      }
+     ]
+    },
+    {
+     "name": "What She Asks, How He Answers",
+     "folder": "Answers",
+     "cards": [
+      {
+       "type": "line",
+       "place": "1. A playful capture",
+       "text": "“lest ye escape me I shall bind you in your bed”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "A playful"
+      },
+      {
+       "type": "line",
+       "place": "2. Praise",
+       "text": "“there should be no knight on earth to be chosen before ye”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "Praise"
+      },
+      {
+       "type": "line",
+       "place": "3. A reproach",
+       "text": "“would never have tarried so long with a lady but he would of his courtesy have craved a kiss”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "A reproach"
+      },
+      {
+       "type": "line",
+       "place": "4. A lesson recalled",
+       "text": "“it behoves a courteous knight quickly to claim a kiss”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "A lesson"
+      },
+      {
+       "type": "line",
+       "place": "5. A request",
+       "text": "“teach me of your wit, while my lord is from home”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "A request"
+      },
+      {
+       "type": "line",
+       "text": "“and kiss at your commandment, as a true knight should”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "and kiss at"
+      },
+      {
+       "type": "line",
+       "text": "“But that I, in my turn, should take it upon me to tell of love”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "But that I"
+      },
+      {
+       "type": "line",
+       "text": "“For I yield me readily, and pray your grace”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "For I yield"
+      },
+      {
+       "type": "line",
+       "text": "“that durst I not do lest I were denied”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "that durst I"
+      },
+      {
+       "type": "line",
+       "text": "“Well I wot,” quoth Sir Gawain, “that ye have chosen a better”",
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "Well I wot"
+      }
+     ]
+    }
+   ],
+   "week": 3,
+   "lesson": 1
+  },
+  {
+   "page": "w3-lesson2-the-third-day.html",
+   "title": "The Third Day",
+   "ftitle": "The Third Day",
+   "activities": [
+    {
+     "name": "The Shape of a Day",
+     "folder": "Day",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Before daylight",
+       "short": "Before"
+      },
+      {
+       "type": "sign",
+       "label": "Morning",
+       "short": "Morning"
+      },
+      {
+       "type": "sign",
+       "label": "Through the day",
+       "short": "Through the"
+      },
+      {
+       "type": "sign",
+       "label": "Night",
+       "short": "Night"
+      },
+      {
+       "type": "item",
+       "text": "Gawain goes to Mass and passes the day with the ladies",
+       "short": "Gawain goes"
+      },
+      {
+       "type": "item",
+       "text": "The lord rides out to hunt",
+       "short": "The lord"
+      },
+      {
+       "type": "item",
+       "text": "The two men trade what each has won",
+       "short": "The two men"
+      },
+      {
+       "type": "item",
+       "text": "The lady visits Gawain’s chamber",
+       "short": "The lady"
+      }
+     ]
+    },
+    {
+     "name": "What He Keeps",
+     "folder": "Keeps",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Step 1",
+       "short": "Step 1"
+      },
+      {
+       "type": "sign",
+       "label": "Step 2",
+       "short": "Step 2"
+      },
+      {
+       "type": "sign",
+       "label": "Step 3",
+       "short": "Step 3"
+      },
+      {
+       "type": "sign",
+       "label": "Step 4",
+       "short": "Step 4"
+      },
+      {
+       "type": "sign",
+       "label": "Step 5",
+       "short": "Step 5"
+      },
+      {
+       "type": "sign",
+       "label": "Step 6",
+       "short": "Step 6"
+      },
+      {
+       "type": "sign",
+       "label": "Step 7",
+       "short": "Step 7"
+      },
+      {
+       "type": "item",
+       "text": "She tells him what the lace can do for whoever wears it",
+       "short": "She tells"
+      },
+      {
+       "type": "item",
+       "text": "He says he will take no gift and has none to give",
+       "short": "He says he"
+      },
+      {
+       "type": "item",
+       "text": "She asks him to hide it from her lord, and he agrees",
+       "short": "She asks him"
+      },
+      {
+       "type": "item",
+       "text": "She holds out a ring of red gold",
+       "short": "She holds"
+      },
+      {
+       "type": "item",
+       "text": "He says he will touch neither gold nor gear yet",
+       "short": "He says he"
+      },
+      {
+       "type": "item",
+       "text": "He thinks of the return blow and takes it",
+       "short": "He thinks of"
+      },
+      {
+       "type": "item",
+       "text": "She offers her girdle as a smaller gift",
+       "short": "She offers"
+      }
+     ]
+    }
+   ],
+   "week": 3,
+   "lesson": 2
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's",
+   "activities": [
+    {
+     "name": "Ten Words",
+     "folder": "Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "guile",
+       "pos": "noun",
+       "text": "Treacherous cunning; skillful deceit.",
+       "short": "guile"
+      },
+      {
+       "type": "word",
+       "label": "churlish",
+       "pos": "adjective",
+       "text": "Of, like, or befitting a churl; boorish or vulgar.",
+       "short": "churlish"
+      },
+      {
+       "type": "word",
+       "label": "deign",
+       "pos": "verb",
+       "text": "To do something that one considers beneath one's dignity; condescend.",
+       "short": "deign"
+      },
+      {
+       "type": "word",
+       "label": "prowess",
+       "pos": "noun",
+       "text": "Superior skill or ability.",
+       "short": "prowess"
+      },
+      {
+       "type": "word",
+       "label": "entreat",
+       "pos": "verb",
+       "text": "To make an earnest request or petition.",
+       "short": "entreat"
+      },
+      {
+       "type": "word",
+       "label": "constrain",
+       "pos": "verb",
+       "text": "To compel by physical, moral, or circumstantial force; oblige.",
+       "short": "constrain"
+      },
+      {
+       "type": "word",
+       "label": "semblance",
+       "pos": "noun",
+       "text": "An outward or token appearance.",
+       "short": "semblance"
+      },
+      {
+       "type": "word",
+       "label": "forbear",
+       "pos": "verb",
+       "text": "To restrain oneself so as not (to do something).",
+       "short": "forbear"
+      },
+      {
+       "type": "word",
+       "label": "vex",
+       "pos": "verb",
+       "text": "To irritate, bother, or frustrate.",
+       "short": "vex"
+      },
+      {
+       "type": "word",
+       "label": "absolution",
+       "pos": "noun",
+       "text": "The formal remission of sin imparted by a priest, as in the sacrament of penance.",
+       "short": "absolution"
+      }
+     ]
+    }
+   ],
+   "week": 3,
+   "lesson": 3
+  },
+  {
+   "page": "w3-lesson4-hunter-and-hunted.html",
+   "title": "Hunter and Hunted",
+   "ftitle": "Hunter and",
+   "activities": [
+    {
+     "name": "Three Days at the Castle",
+     "folder": "Places",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The forest ride",
+       "short": "The forest"
+      },
+      {
+       "type": "sign",
+       "label": "The chamber door",
+       "short": "The chamber"
+      },
+      {
+       "type": "sign",
+       "label": "The hall at evening",
+       "short": "The hall at"
+      },
+      {
+       "type": "sign",
+       "label": "The hearth",
+       "short": "The hearth"
+      }
+     ]
+    },
+    {
+     "name": "Three Days at the Castle",
+     "folder": "Passages",
+     "cards": [
+      {
+       "type": "passage",
+       "place": "The forest ride",
+       "paras": [
+        "But when the boar felt the stroke of the arrows he waxed mad with rage, and turned on the hunters and tare many, so that, affrightened, they fled before him. But the lord on a swift steed pursued him, blowing his bugle; as a gallant knight he rode through the woodland chasing the boar till the sun grew low."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "Wood"
+      },
+      {
+       "type": "passage",
+       "place": "The forest ride",
+       "paras": [
+        "So did the hunters this day, while Sir Gawain lay in his bed lapped in rich gear; and the lady forgat not to salute him, for early was she at his side, to cheer his mood."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "Wood"
+      },
+      {
+       "type": "passage",
+       "place": "The chamber door",
+       "paras": [
+        "They spake to each other smiling, and all was bliss and good cheer between them. They exchanged fair words, and much happiness was therein, yet was there a gulf between them, and she might win no more of her knight, for that gallant prince watched well his words–he would neither take her love, nor frankly refuse it. He cared for his courtesy, lest he be deemed churlish, and yet more for his honour lest he be traitor to his host. \"God forbid,\" quoth he to himself, \"that it should so befall.\" Thus with courteous words did he set aside all the special speeches that came from her lips."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "Door"
+      },
+      {
+       "type": "passage",
+       "place": "The hall at evening",
+       "paras": [
+        "The lord was gladsome at his return, and found a bright fire on the hearth, and the knight beside it, the good Sir Gawain, who was in joyous mood for the pleasure he had had with the ladies. He wore a robe of blue, that reached even to the ground, and a surcoat richly furred, that became him well. A hood like to the surcoat fell on his shoulders, and all alike were done about with fur. He met the host in the midst of the floor, and jesting, he greeted him, and said, \"Now shall I be first to fulfil our covenant which we made together when there was no lack of wine.\" Then he embraced the knight, and kissed him thrice, as solemnly as he might."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "Hall"
+      },
+      {
+       "type": "passage",
+       "place": "The hall at evening",
+       "paras": [
+        "\"Marry,\" said the other, \"mine is behind, for I have hunted all this day, and naught have I got but this foul fox-skin, and that is but poor payment for three such kisses as ye have here given me.\""
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "Hall"
+      },
+      {
+       "type": "passage",
+       "place": "The hearth",
+       "paras": [
+        "They laughed and jested together, and sat them down to supper, where they were served with many dainties; and after supper they sat by the hearth, and wine was served out to them; and oft in their jesting they promised to observe on the morrow the same covenant that they had made before, and whatever chance might betide to exchange their spoil, be it much or little, when they met at night. Thus they renewed their bargain before the whole court, and then the night-drink was served, and each courteously took leave of the other and gat him to bed."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt III)",
+       "short": "Hearth"
+      }
+     ]
+    }
+   ],
+   "week": 3,
+   "lesson": 4
+  },
+  {
+   "page": "w4-lesson1-the-green-chapel.html",
+   "title": "The Green Chapel",
+   "ftitle": "The Green Chapel",
+   "activities": [
+    {
+     "name": "What Brought Him Here",
+     "folder": "Brought",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A year ago",
+       "short": "A year ago"
+      },
+      {
+       "type": "sign",
+       "label": "After All Hallows",
+       "short": "After All"
+      },
+      {
+       "type": "sign",
+       "label": "At Christmas",
+       "short": "At Christmas"
+      },
+      {
+       "type": "sign",
+       "label": "On the third day",
+       "short": "On the third"
+      },
+      {
+       "type": "item",
+       "text": "Gawain reaches a castle and is welcomed as a guest",
+       "short": "Gawain"
+      },
+      {
+       "type": "item",
+       "text": "Gawain strikes his blow in Arthur’s hall and agrees to take one in return",
+       "short": "Gawain"
+      },
+      {
+       "type": "item",
+       "text": "Gawain accepts a green lace and does not hand it over to his host",
+       "short": "Gawain"
+      },
+      {
+       "type": "item",
+       "text": "Gawain leaves Camelot to look for the Green Chapel",
+       "short": "Gawain"
+      }
+     ]
+    },
+    {
+     "name": "The Guide’s Offer",
+     "folder": "Offer",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The guide offers",
+       "short": "The guide"
+      },
+      {
+       "type": "sign",
+       "label": "Gawain answers",
+       "short": "Gawain"
+      },
+      {
+       "type": "sign",
+       "label": "Fleeing would cost him",
+       "short": "Fleeing"
+      },
+      {
+       "type": "line",
+       "text": "“I will keep counsel faithfully”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "I will keep"
+      },
+      {
+       "type": "line",
+       "text": "“So I will to the chapel let chance what may”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "So I will"
+      },
+      {
+       "type": "line",
+       "text": "“then were I a coward knight”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "then were I"
+      },
+      {
+       "type": "line",
+       "text": "“never let any wit the tale that ye fled for fear of any man”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "never let"
+      },
+      {
+       "type": "line",
+       "text": "“Fierce though he may be in fight, yet God knoweth well how to save His servants.”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "Fierce"
+      },
+      {
+       "type": "line",
+       "text": "“might not be held guiltless”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "might not be"
+      }
+     ]
+    },
+    {
+     "name": "Three Strokes",
+     "folder": "Strokes",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First stroke",
+       "short": "First stroke"
+      },
+      {
+       "type": "sign",
+       "label": "Second stroke",
+       "short": "Second"
+      },
+      {
+       "type": "sign",
+       "label": "Third stroke",
+       "short": "Third stroke"
+      },
+      {
+       "type": "item",
+       "text": "Gawain “stood still as a stone or the stump of a tree”",
+       "short": "Gawain stood"
+      },
+      {
+       "type": "item",
+       "text": "Gawain “swerved aside” as the axe came down",
+       "short": "Gawain"
+      },
+      {
+       "type": "item",
+       "text": "Gawain “sprang forth, swift-foot, more than a spear’s length”",
+       "short": "Gawain"
+      },
+      {
+       "type": "item",
+       "text": "The knight says, “so fiercely thou speakest I will no longer let thine errand wait its reward”",
+       "short": "The knight"
+      },
+      {
+       "type": "item",
+       "text": "The knight says, “thou didst wax faint of heart ere any harm befell”",
+       "short": "The knight"
+      },
+      {
+       "type": "item",
+       "text": "The knight says, “So now thou hast thine heart whole it behoves me to smite.”",
+       "short": "The knight"
+      }
+     ]
+    }
+   ],
+   "week": 4,
+   "lesson": 1
+  },
+  {
+   "page": "w4-lesson2-the-reckoning.html",
+   "title": "The Reckoning",
+   "ftitle": "The Reckoning",
+   "activities": [
+    {
+     "name": "Before You Judge",
+     "folder": "Before",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Speaks for him",
+       "short": "Speaks for"
+      },
+      {
+       "type": "sign",
+       "label": "Speaks against him",
+       "short": "Speaks"
+      },
+      {
+       "type": "item",
+       "text": "He asked to take the game in place of his king",
+       "short": "He asked to"
+      },
+      {
+       "type": "item",
+       "text": "He kept the green lace and did not give it to his host",
+       "short": "He kept the"
+      },
+      {
+       "type": "item",
+       "text": "He rode to keep the appointment though it might cost his life",
+       "short": "He rode to"
+      },
+      {
+       "type": "item",
+       "text": "He shrank from the axe at the first stroke",
+       "short": "He shrank"
+      },
+      {
+       "type": "item",
+       "text": "He refused the guide’s offer to hide his flight",
+       "short": "He refused"
+      },
+      {
+       "type": "item",
+       "text": "On the first two days he gave his host the kisses he had received",
+       "short": "On the first"
+      }
+     ]
+    },
+    {
+     "name": "Three Strokes, Three Days",
+     "folder": "Days",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First day",
+       "short": "First day"
+      },
+      {
+       "type": "sign",
+       "label": "Second day",
+       "short": "Second day"
+      },
+      {
+       "type": "sign",
+       "label": "Third day",
+       "short": "Third day"
+      },
+      {
+       "type": "item",
+       "text": "The knight says, “But the third time thou didst fail, and therefore hadst thou that blow.”",
+       "short": "The knight"
+      },
+      {
+       "type": "item",
+       "text": "Gawain gave his host one kiss",
+       "short": "Gawain gave"
+      },
+      {
+       "type": "item",
+       "text": "The knight says, “The other feint I proffered thee for the morrow”",
+       "short": "The knight"
+      },
+      {
+       "type": "item",
+       "text": "Gawain gave his host three kisses but not the lace",
+       "short": "Gawain gave"
+      },
+      {
+       "type": "item",
+       "text": "The knight says, “First I menaced thee with a feigned one”",
+       "short": "The knight"
+      },
+      {
+       "type": "item",
+       "text": "Gawain gave his host two kisses",
+       "short": "Gawain gave"
+      }
+     ]
+    },
+    {
+     "name": "Three Verdicts",
+     "folder": "Verdicts",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Green Knight",
+       "short": "The Green"
+      },
+      {
+       "type": "sign",
+       "label": "Gawain",
+       "short": "Gawain"
+      },
+      {
+       "type": "sign",
+       "label": "The court",
+       "short": "The court"
+      },
+      {
+       "type": "line",
+       "text": "“Cursed be ye, cowardice and covetousness”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "Cursed be ye"
+      },
+      {
+       "type": "line",
+       "text": "“thou art the most faultless knight that ever trode earth”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "thou art the"
+      },
+      {
+       "type": "line",
+       "text": "“the court laughed loudly at the tale”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "the court"
+      },
+      {
+       "type": "line",
+       "text": "“thou didst lack a little, Sir Knight”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "thou didst"
+      },
+      {
+       "type": "line",
+       "text": "“Now am I faulty and false and have been afeared”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "Now am I"
+      },
+      {
+       "type": "line",
+       "text": "“should wear bound about him a baldric of bright green”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "should wear"
+      }
+     ]
+    }
+   ],
+   "week": 4,
+   "lesson": 2
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's",
+   "activities": [
+    {
+     "name": "Ten Words",
+     "folder": "Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "rueful",
+       "pos": "adjective",
+       "text": "Causing, feeling, or expressing sorrow or regret.",
+       "short": "rueful"
+      },
+      {
+       "type": "word",
+       "label": "rebuke",
+       "pos": "verb",
+       "text": "To criticize (someone) sharply; reprimand.",
+       "short": "rebuke"
+      },
+      {
+       "type": "word",
+       "label": "feint",
+       "pos": "noun",
+       "text": "A body movement that is intended to divert another’s attention, often by being deliberately left uncompleted.",
+       "short": "feint"
+      },
+      {
+       "type": "word",
+       "label": "requite",
+       "pos": "verb",
+       "text": "To respond to (another) or do something to or for (another) in return for that person’s action or emotion.",
+       "short": "requite"
+      },
+      {
+       "type": "word",
+       "label": "largess",
+       "pos": "noun",
+       "text": "Generosity of spirit or attitude.",
+       "short": "largess"
+      },
+      {
+       "type": "word",
+       "label": "frailty",
+       "pos": "noun",
+       "text": "A fault, especially a moral weakness.",
+       "short": "frailty"
+      },
+      {
+       "type": "word",
+       "label": "beguile",
+       "pos": "verb",
+       "text": "To deceive by guile or charm.",
+       "short": "beguile"
+      },
+      {
+       "type": "word",
+       "label": "haughty",
+       "pos": "adjective",
+       "text": "Scornfully and condescendingly proud.",
+       "short": "haughty"
+      },
+      {
+       "type": "word",
+       "label": "chivalrous",
+       "pos": "adjective",
+       "text": "Having the qualities of gallantry and honor attributed to an ideal knight.",
+       "short": "chivalrous"
+      },
+      {
+       "type": "word",
+       "label": "discourteous",
+       "pos": "adjective",
+       "text": "Exhibiting no courtesy; rude.",
+       "short": "discourteous"
+      }
+     ]
+    }
+   ],
+   "week": 4,
+   "lesson": 3
+  },
+  {
+   "page": "w4-lesson4-is-he-right-about-himself.html",
+   "title": "Is He Right About Himself?",
+   "ftitle": "Is He Right",
+   "activities": [
+    {
+     "name": "The Green Chapel",
+     "folder": "Places",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The high hill",
+       "short": "The high"
+      },
+      {
+       "type": "sign",
+       "label": "The mound by the stream",
+       "short": "The mound by"
+      },
+      {
+       "type": "sign",
+       "label": "The bank of the whetting",
+       "short": "The bank of"
+      },
+      {
+       "type": "sign",
+       "label": "The snow where he stands",
+       "short": "The snow"
+      }
+     ]
+    },
+    {
+     "name": "The Green Chapel",
+     "folder": "Passages",
+     "cards": [
+      {
+       "type": "passage",
+       "place": "The high hill",
+       "paras": [
+        "Then were they on a high hill; the snow lay white beside them, and the man who rode with Gawain drew rein by his master."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "Hill"
+      },
+      {
+       "type": "passage",
+       "place": "The high hill",
+       "paras": [
+        "Therefore, good Sir Gawain, let the man be, and get ye away some other road; for God's sake seek ye another land, and there may Christ speed ye!"
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "Hill"
+      },
+      {
+       "type": "passage",
+       "place": "The high hill",
+       "paras": [
+        "And I will hie me home again, and I promise ye further that I will swear by God and the saints, or any other oath ye please, that I will keep counsel faithfully, and never let any wit the tale that ye fled for fear of any man.\""
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "Hill"
+      },
+      {
+       "type": "passage",
+       "place": "The mound by the stream",
+       "paras": [
+        "Then he drew in his horse and looked around to seek the chapel, but he saw none and thought it strange. Then he saw as it were a mound on a level space of land by a bank beside the stream where it ran swiftly, the water bubbled within as if boiling. The knight turned his steed to the mound, and lighted down and tied the rein to the branch of a linden; and he turned to the mound and walked round it, questioning with himself what it might be. It had a hole at the end and at either side, and was overgrown with clumps of grass, and it was hollow within as an old cave or the crevice of a crag; he knew not what it might be."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "Mound"
+      },
+      {
+       "type": "passage",
+       "place": "The mound by the stream",
+       "paras": [
+        "\"Ah,\" quoth Gawain, \"can this be the Green Chapel? Here might the devil say his mattins at midnight! Now I wis there is wizardry here. 'Tis an ugly oratory, all overgrown with grass, and 'twould well beseem that fellow in green to say his devotions on devil's wise. Now feel I in five wits, 'tis the foul fiend himself who hath set me this tryst, to destroy me here!"
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "Mound"
+      },
+      {
+       "type": "passage",
+       "place": "The bank of the whetting",
+       "paras": [
+        "Helmet on head and lance in hand, he came up to the rough dwelling, when he heard over the high hill beyond the brook, as it were in a bank, a wondrous fierce noise, that rang in the cliff as if it would cleave asunder. 'Twas as if one ground a scythe on a grindstone, it whirred and whetted like water on a mill-wheel and rushed and rang, terrible to hear."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "Whetting"
+      },
+      {
+       "type": "passage",
+       "place": "The bank of the whetting",
+       "paras": [
+        "\"By God,\" quoth Gawain, \"I trow that gear is preparing for the knight who will meet me here. Alas! naught may help me, yet should my life be forfeit, I fear not a jot!\""
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "Whetting"
+      },
+      {
+       "type": "passage",
+       "place": "The bank of the whetting",
+       "paras": [
+        "\"Stay,\" quoth one on the bank above his head, \"and ye shall speedily have that which I promised ye.\" Yet for a while the noise of whetting went on ere he appeared, and then he came forth from a cave in the crag with a fell weapon, a Danish axe newly dight, wherewith to deal the blow."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "Whetting"
+      },
+      {
+       "type": "passage",
+       "place": "The snow where he stands",
+       "paras": [
+        "Then the Green Knight drew off from him and leaned on his axe, setting the shaft on the ground, and looked on Gawain as he stood all armed and faced him fearlessly–at heart it pleased him well."
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "Snow"
+      },
+      {
+       "type": "passage",
+       "place": "The snow where he stands",
+       "paras": [
+        "Then the other stood a great while, still sorely angered and vexed within himself; all the blood flew to his face, and he shrank for shame as the Green Knight spake; and the first words he said were, \"Cursed be ye, cowardice and covetousness, for in ye is the destruction of virtue.\""
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "Snow"
+      },
+      {
+       "type": "passage",
+       "place": "The snow where he stands",
+       "paras": [
+        "\"Lo, take there the falsity, may foul befall it! For fear of thy blow cowardice bade me make friends with covetousness and forsake the customs of largess and loyalty, which befit all knights. Now am I faulty and false and have been afeared: from treachery and untruth come sorrow and care. I avow to thee, Sir Knight, that I have ill done; do then thy will. I shall be more wary hereafter.\""
+       ],
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "Snow"
+      }
+     ]
+    }
+   ],
+   "week": 4,
+   "lesson": 4
+  },
+  {
+   "page": "w5-lesson1-three-judges.html",
+   "title": "Three Judges",
+   "ftitle": "Three Judges",
+   "activities": [
+    {
+     "name": "What the Green Lace Means",
+     "folder": "Lace",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Green Knight",
+       "short": "The Green"
+      },
+      {
+       "type": "sign",
+       "label": "Gawain",
+       "short": "Gawain"
+      },
+      {
+       "type": "sign",
+       "label": "The court",
+       "short": "The court"
+      },
+      {
+       "type": "line",
+       "text": "“’tis <i>my</i> weed thou wearest”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "tis my weed"
+      },
+      {
+       "type": "line",
+       "text": "“Lo, take there the falsity”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "Lo take"
+      },
+      {
+       "type": "line",
+       "text": "“a baldric of bright green for the sake of Sir Gawain”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "a baldric of"
+      },
+      {
+       "type": "line",
+       "text": "“the third time thou didst fail, and therefore hadst thou that blow”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "the third"
+      },
+      {
+       "type": "line",
+       "text": "“this is the bond of the blame that I bear in my neck”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "this is the"
+      },
+      {
+       "type": "line",
+       "text": "“he who ware it was honoured the more thereafter”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "he who ware"
+      }
+     ]
+    },
+    {
+     "name": "Laughing With or Laughing Off",
+     "folder": "Laughing",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Laughing with him",
+       "short": "Laughing"
+      },
+      {
+       "type": "sign",
+       "label": "Laughing it off",
+       "short": "Laughing it"
+      },
+      {
+       "type": "item",
+       "text": "The king comforts Gawain before the laughter, so it comes to a man they have just cared for.",
+       "short": "The king"
+      },
+      {
+       "type": "item",
+       "text": "He is ashamed as he tells it, and the answer he gets is loud laughter.",
+       "short": "He is"
+      },
+      {
+       "type": "item",
+       "text": "The knights do not stand apart from him: they agree to wear the same color for his sake.",
+       "short": "The knights"
+      },
+      {
+       "type": "item",
+       "text": "Something he calls blame ends up raising the honor of whoever wears it.",
+       "short": "Something he"
+      },
+      {
+       "type": "item",
+       "text": "Nobody sends him away. The Round Table counts him among its own.",
+       "short": "Nobody sends"
+      },
+      {
+       "type": "item",
+       "text": "The poem reports no one at court speaking about the loyalty or courage Gawain says he lost.",
+       "short": "The poem"
+      }
+     ]
+    }
+   ],
+   "week": 5,
+   "lesson": 1
+  },
+  {
+   "page": "w5-lesson2-what-the-poem-argues.html",
+   "title": "What the Poem Argues",
+   "ftitle": "What the Poem",
+   "activities": [
+    {
+     "name": "From Star to Sash",
+     "folder": "Star",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The pentangle",
+       "short": "The"
+      },
+      {
+       "type": "sign",
+       "label": "At the Green Chapel",
+       "short": "At the Green"
+      },
+      {
+       "type": "sign",
+       "label": "Back at Camelot",
+       "short": "Back at"
+      },
+      {
+       "type": "item",
+       "text": "A knight whose virtues lock together with no loose end",
+       "short": "A knight"
+      },
+      {
+       "type": "line",
+       "text": "“faithful in five and five-fold”",
+       "cite": "(<i>Sir Gawain</i>, Fitt II)",
+       "short": "faithful in"
+      },
+      {
+       "type": "item",
+       "text": "A good knight can fall a little short and still be the best of knights",
+       "short": "A good"
+      },
+      {
+       "type": "line",
+       "text": "“thou didst lack a little”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "thou didst"
+      },
+      {
+       "type": "item",
+       "text": "The sign of one man’s fault is carried by the whole fellowship",
+       "short": "The sign of"
+      },
+      {
+       "type": "line",
+       "text": "“he who ware it was honoured the more thereafter”",
+       "cite": "(<i>Sir Gawain</i>, Fitt IV)",
+       "short": "he who ware"
+      }
+     ]
+    }
+   ],
+   "week": 5,
+   "lesson": 2
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "ftitle": "The Writer's",
+   "activities": [
+    {
+     "name": "Ten Words",
+     "folder": "Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "surpass",
+       "pos": "verb",
+       "text": "To be greater than, as in degree or quality; exceed.",
+       "short": "surpass"
+      },
+      {
+       "type": "word",
+       "label": "adorn",
+       "pos": "verb",
+       "text": "To enhance or decorate with or as if with ornaments.",
+       "short": "adorn"
+      },
+      {
+       "type": "word",
+       "label": "compassion",
+       "pos": "noun",
+       "text": "Deep awareness of the suffering of another accompanied by the wish to relieve it.",
+       "short": "compassion"
+      },
+      {
+       "type": "word",
+       "label": "feign",
+       "pos": "verb",
+       "text": "To give a false appearance of.",
+       "short": "feign"
+      },
+      {
+       "type": "word",
+       "label": "proffer",
+       "pos": "verb",
+       "text": "To offer for acceptance; tender.",
+       "short": "proffer"
+      },
+      {
+       "type": "word",
+       "label": "falsity",
+       "pos": "noun",
+       "text": "Something false; a lie.",
+       "short": "falsity"
+      },
+      {
+       "type": "word",
+       "label": "forsake",
+       "pos": "verb",
+       "text": "To give up (something formerly held dear); renounce.",
+       "short": "forsake"
+      },
+      {
+       "type": "word",
+       "label": "sever",
+       "pos": "verb",
+       "text": "To cut off (a part) from a whole.",
+       "short": "sever"
+      },
+      {
+       "type": "word",
+       "label": "accord",
+       "pos": "noun",
+       "text": "Agreement; harmony.",
+       "short": "accord"
+      },
+      {
+       "type": "word",
+       "label": "testify",
+       "pos": "verb",
+       "text": "To declare publicly; make known.",
+       "short": "testify"
+      }
+     ]
+    }
+   ],
+   "week": 5,
+   "lesson": 3
+  },
+  {
+   "page": "w5-lesson4-the-star-and-the-sash.html",
+   "title": "The Star and the Sash",
+   "ftitle": "The Star and the",
+   "activities": [
+    {
+     "name": "Where the Story Has Been",
+     "folder": "Places",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Camelot’s hall",
+       "short": "Camelot’s"
+      },
+      {
+       "type": "sign",
+       "label": "The shield",
+       "short": "The shield"
+      },
+      {
+       "type": "sign",
+       "label": "The Green Chapel",
+       "short": "The Green"
+      },
+      {
+       "type": "sign",
+       "label": "Camelot again",
+       "short": "Camelot"
+      }
+     ]
+    },
+    {
+     "name": "Where the Story Has Been",
+     "folder": "Passages",
+     "cards": [
+      {
+       "type": "passage",
+       "place": "Camelot’s hall",
+       "paras": [
+        "Now was Sir Gawain ready, and he took his lance in hand, and bade them all <i>Farewell</i>, he deemed it had been for ever."
+       ],
+       "cite": "From the poem: The Pentangle on the Shield",
+       "short": "Hall"
+      },
+      {
+       "type": "passage",
+       "place": "The shield",
+       "paras": [
+        "Then they brought him his shield, which was of bright red, with the pentangle painted thereon in gleaming gold. And why that noble prince bare the pentangle I am minded to tell you, though my tale tarry thereby. It is a sign that Solomon set ere-while, as betokening truth; for it is a figure with five points and each line overlaps the other, and nowhere hath it beginning or end, so that in English it is called \"the endless knot.\" And therefore was it well suiting to this knight and to his arms, since Gawain was faithful in five and five-fold, for pure was he as gold, void of all villainy and endowed with all virtues."
+       ],
+       "cite": "From the poem: The Pentangle on the Shield",
+       "short": "Shield"
+      },
+      {
+       "type": "passage",
+       "place": "The Green Chapel",
+       "paras": [
+        "But thou didst lack a little, Sir Knight, and wast wanting in loyalty, yet that was for no evil work, nor for wooing neither, but because thou lovedst thy life–therefore I blame thee the less.\""
+       ],
+       "cite": "From the poem: What the Green Knight Says and What Gawain Says of Himself",
+       "short": "Chapel"
+      },
+      {
+       "type": "passage",
+       "place": "The Green Chapel",
+       "paras": [
+        "\"Lo, take there the falsity, may foul befall it! For fear of thy blow cowardice bade me make friends with covetousness and forsake the customs of largess and loyalty, which befit all knights. Now am I faulty and false and have been afeared: from treachery and untruth come sorrow and care. I avow to thee, Sir Knight, that I have ill done; do then thy will."
+       ],
+       "cite": "From the poem: What the Green Knight Says and What Gawain Says of Himself",
+       "short": "Chapel"
+      },
+      {
+       "type": "passage",
+       "place": "Camelot again",
+       "paras": [
+        "\"Lo, lady,\" he quoth, and handled the lace, \"this is the bond of the blame that I bear in my neck, this is the harm and the loss I have suffered, the cowardice and covetousness in which I was caught, the token of my covenant in which I was taken. And I must needs wear it so long as I live, for none may hide his harm, but undone it may not be, for if it hath clung to thee once, it may never be severed.\""
+       ],
+       "cite": "From the poem: What the Court Does",
+       "short": "Court"
+      },
+      {
+       "type": "passage",
+       "place": "Camelot again",
+       "paras": [
+        "Then the king comforted the knight, and the court laughed loudly at the tale, and all made accord that the lords and the ladies who belonged to the Round Table, each hero among them, should wear bound about him a baldric of bright green for the sake of Sir Gawain."
+       ],
+       "cite": "From the poem: What the Court Does",
+       "short": "Court"
+      }
+     ]
+    }
+   ],
+   "week": 5,
+   "lesson": 4
+  },
+  {
+   "page": "project-lesson1-plan-your-case.html",
+   "title": "Plan Your Case",
+   "ftitle": "Plan Your Case",
+   "activities": [
+    {
+     "name": "The Four-Fitt Board",
+     "folder": "Fitts",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Is Gawain a man of honor?",
+       "short": "Is Gawain a"
+      },
+      {
+       "type": "sign",
+       "label": "Fitt I",
+       "short": "Fitt I"
+      },
+      {
+       "type": "sign",
+       "label": "Fitt II",
+       "short": "Fitt II"
+      },
+      {
+       "type": "sign",
+       "label": "Fitt III",
+       "short": "Fitt III"
+      },
+      {
+       "type": "sign",
+       "label": "Fitt IV",
+       "short": "Fitt IV"
+      }
+     ]
+    }
+   ],
+   "heading": "Plan Your Case",
+   "folder": "Project/Lesson 1 - Plan Your Case",
+   "lesson": 1
+  },
+  {
+   "page": "project-lesson2-write-and-revise.html",
+   "title": "Write and Revise",
+   "ftitle": "Write and Revise",
+   "activities": [
+    {
+     "name": "Six Parts, in Order",
+     "folder": "Parts",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Opening",
+       "short": "Opening"
+      },
+      {
+       "type": "sign",
+       "label": "Thesis",
+       "short": "Thesis"
+      },
+      {
+       "type": "sign",
+       "label": "Objections",
+       "short": "Objections"
+      },
+      {
+       "type": "sign",
+       "label": "On the other hand",
+       "short": "On the other"
+      },
+      {
+       "type": "sign",
+       "label": "Your answer",
+       "short": "Your answer"
+      },
+      {
+       "type": "sign",
+       "label": "Replies",
+       "short": "Replies"
+      }
+     ]
+    }
+   ],
+   "heading": "Write and Revise",
+   "folder": "Project/Lesson 2 - Write and Revise",
+   "lesson": 2
+  }
+ ],
+ "note": "Text cards only, no pictures: the sign of each sorting bin or seating place, the cards sorted into them (poem lines word for word with their citation, and the activity's own short cards), the places of the five first-person walks with their passages from the poem, the Word Study words with their dictionary definitions, and signs for the two project lessons. No card says which sign is right."
+}
