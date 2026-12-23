@@ -1,0 +1,1853 @@
+{
+ "module": "Electra",
+ "look": {
+  "accent": "#6B2D5C",
+  "paper": "#FBFAF7",
+  "ink": "#1F2A33",
+  "muted": "#4A5560"
+ },
+ "lessons": [
+  {
+   "page": "w1-lesson1-at-dawn-before-the-palace.html",
+   "title": "At Dawn, Before the Palace",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A great stone gateway with two carved lions over it, set in walls of huge blocks",
+       "credit": "AI-generated image",
+       "alt": "A great stone gateway with two carved lions over it, set in walls of huge blocks. The sun rises behind the hills and lights a path through the gate.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson1-at-dawn-before-the-palace/w1l1-fig.png",
+       "label": "A plan of a Greek theatre seen from above",
+       "alt": "A plan of a Greek theatre seen from above. At the back, the skene, a stage building with a door, where the actors performed. In front of it, a round orchestra where the chorus sang and danced. On each side, a parodos, the way the chorus came in. Around the front, the theatron, curved rows where the audience watched.",
+       "short": "A plan of"
+      }
+     ],
+     "folder": "Opening"
+    },
+    {
+     "name": "The House",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson1-at-dawn-before-the-palace/w1l1-gap.png",
+       "label": "Two boxes with a gap between them",
+       "alt": "Two boxes with a gap between them. We know: Orestes is at the door and alive. Electra knows: nothing of this. The gap is called dramatic irony.",
+       "short": "Two boxes"
+      }
+     ],
+     "folder": "The House"
+    }
+   ],
+   "week": 1,
+   "lesson": 1,
+   "ftitle": "At Dawn, Before"
+  },
+  {
+   "page": "w1-lesson2-the-mourner-at-the-gate.html",
+   "title": "The Mourner at the Gate",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A dark stone doorway in grey early light, with one small lit oil lamp on the step",
+       "credit": "AI-generated image",
+       "alt": "A dark stone doorway in grey early light, with one small lit oil lamp on the step.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson2-the-mourner-at-the-gate/w1l2-fig.png",
+       "label": "A circle in the middle that says justice, giving what is owed",
+       "alt": "A circle in the middle that says justice, giving what is owed. Three arrows point to it: the gods, the city, and the family.",
+       "short": "A circle in"
+      }
+     ],
+     "folder": "Opening"
+    },
+    {
+     "name": "Three Debts",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson2-the-mourner-at-the-gate/w1l2-strip.png",
+       "label": "Five Parts of a Tragedy",
+       "alt": "Five Parts of a Tragedy",
+       "short": "Five Parts"
+      }
+     ],
+     "folder": "Three Debts"
+    },
+    {
+     "name": "Three Altars",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The gods"
+      },
+      {
+       "type": "sign",
+       "label": "The city"
+      },
+      {
+       "type": "sign",
+       "label": "The family"
+      },
+      {
+       "type": "moment",
+       "text": "Foolish is the child who forgets a parent's piteous death.",
+       "cite": "(Electra, the lament)",
+       "short": "Foolish is",
+       "at": "LAMENT:6"
+      },
+      {
+       "type": "moment",
+       "text": "Was that impiety ever born in mortal?",
+       "cite": "(Electra, the lament)",
+       "short": "Was that",
+       "at": "LAMENT:16"
+      },
+      {
+       "type": "moment",
+       "text": "or dishonour my sire by restraining the wings of shrill lamentation",
+       "cite": "(Electra, the lament)",
+       "short": "or dishonour",
+       "at": "LAMENT:16"
+      }
+     ],
+     "folder": "Three Altars"
+    },
+    {
+     "name": "The Chorus Answers Back",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "wherefore art thou enamoured of misery?",
+       "cite": "(Chorus, the lament)",
+       "short": "wherefore",
+       "at": "LAMENT:5"
+      },
+      {
+       "type": "moment",
+       "text": "Thou hast greatly aggravated thy troubles, ever breeding wars with thy sullen soul",
+       "cite": "(Chorus, the lament)",
+       "short": "Thou hast",
+       "at": "LAMENT:13"
+      },
+      {
+       "type": "moment",
+       "text": "I dissuade thee from adding misery to miseries.",
+       "cite": "(Chorus, the lament)",
+       "short": "I dissuade",
+       "at": "LAMENT:15"
+      },
+      {
+       "type": "moment",
+       "text": "seeing that the causes are so dire, will never curb these frenzied plaints",
+       "cite": "(Electra, the lament)",
+       "short": "seeing that",
+       "at": "LAMENT:14"
+      },
+      {
+       "type": "moment",
+       "text": "Foolish is the child who forgets a parent's piteous death.",
+       "cite": "(Electra, the lament)",
+       "short": "Foolish is",
+       "at": "LAMENT:6"
+      },
+      {
+       "type": "moment",
+       "text": "Say, how can it be right to neglect the dead?",
+       "cite": "(Electra, the lament)",
+       "short": "Say how can",
+       "at": "LAMENT:16"
+      }
+     ],
+     "folder": "The Chorus"
+    }
+   ],
+   "week": 1,
+   "lesson": 2,
+   "ftitle": "The Mourner at the"
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A wooden table with a wax writing tablet, a stylus and a small lit bronze lamp",
+       "credit": "AI-generated image",
+       "alt": "A wooden table with a wax writing tablet, a stylus and a small lit bronze lamp. A window looks out at a temple on a hill at sunset.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "loyalty",
+       "pos": "noun",
+       "text": "A feeling or attitude of devoted attachment and affection.",
+       "short": "loyalty"
+      },
+      {
+       "type": "word",
+       "label": "stealth",
+       "pos": "noun",
+       "text": "The act of moving, proceeding, or acting in a covert way.",
+       "short": "stealth"
+      },
+      {
+       "type": "word",
+       "label": "righteous",
+       "pos": "adjective",
+       "text": "In accordance with virtue or morality.",
+       "short": "righteous"
+      },
+      {
+       "type": "word",
+       "label": "mandate",
+       "pos": "noun",
+       "text": "An authoritative command or instruction.",
+       "short": "mandate"
+      },
+      {
+       "type": "word",
+       "label": "renown",
+       "pos": "noun",
+       "text": "The quality of being widely known or acclaimed; fame.",
+       "short": "renown"
+      },
+      {
+       "type": "word",
+       "label": "lament",
+       "pos": "noun",
+       "text": "A feeling or expression of grief; a lamentation.",
+       "short": "lament"
+      },
+      {
+       "type": "word",
+       "label": "impiety",
+       "pos": "noun",
+       "text": "The quality or state of being impious: lacking reverence.",
+       "short": "impiety"
+      },
+      {
+       "type": "word",
+       "label": "treachery",
+       "pos": "noun",
+       "text": "Willful betrayal of fidelity, confidence, or trust.",
+       "short": "treachery"
+      },
+      {
+       "type": "word",
+       "label": "solace",
+       "pos": "noun",
+       "text": "Comfort in sorrow, misfortune, or distress; consolation.",
+       "short": "solace"
+      },
+      {
+       "type": "word",
+       "label": "reverence",
+       "pos": "noun",
+       "text": "A feeling of profound awe and respect and often love.",
+       "short": "reverence"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson3-writers-desk/w1l3-fig.png",
+       "label": "Two short sentences",
+       "alt": "Two short sentences: Electra grieves. Orestes plans. Below, one sentence: While Electra grieves, Orestes plans. The word While is marked, and a comma follows the first part.",
+       "short": "Two short"
+      }
+     ],
+     "folder": "Opening"
+    },
+    {
+     "name": "Style Lab",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson3-writers-desk/w1l3-cl.png",
+       "label": "Two parts of one sentence from the play",
+       "alt": "Two parts of one sentence from the play. The first part, When I went to the Pythian oracle, cannot stand alone. The second part, Phoebus gave me the response, can.",
+       "short": "Two parts of"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson3-writers-desk/w1l3-ap.png",
+       "label": "A sentence in three blocks",
+       "alt": "A sentence in three blocks. Pylades, then best of friends, then travels with Orestes. The middle block renames Pylades, sits between commas and can be lifted out.",
+       "short": "A sentence"
+      }
+     ],
+     "folder": "Style Lab"
+    }
+   ],
+   "week": 1,
+   "lesson": 3,
+   "ftitle": "The Writer's Desk"
+  },
+  {
+   "page": "w1-lesson4-the-view-from-mycenae.html",
+   "title": "The View from Mycenae",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A wall of large old stones above a wide hazy plain of olive trees, with mountains and the sea beyond",
+       "credit": "AI-generated image",
+       "alt": "A wall of large old stones above a wide hazy plain of olive trees, with mountains and the sea beyond.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "The View from Mycenae",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson4-the-view-from-mycenae/view-view.png",
+       "label": "The view over Argos",
+       "alt": "A first-person view of a morning forecourt at Mycenae: a palace wall of great stone blocks with a gateway and a porch of two columns, a low wall looking out over the plain to a distant temple, and a stone tomb marker on a low mound.",
+       "short": "View"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson4-the-view-from-mycenae/view-house.png",
+       "label": "The house",
+       "alt": "A first-person view of a morning forecourt at Mycenae: a palace wall of great stone blocks with a gateway and a porch of two columns, a low wall looking out over the plain to a distant temple, and a stone tomb marker on a low mound.",
+       "short": "House"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson4-the-view-from-mycenae/view-doors.png",
+       "label": "The doors",
+       "alt": "A first-person view of a morning forecourt at Mycenae: a palace wall of great stone blocks with a gateway and a porch of two columns, a low wall looking out over the plain to a distant temple, and a stone tomb marker on a low mound.",
+       "short": "Doors"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson4-the-view-from-mycenae/view-tomb.png",
+       "label": "Agamemnon’s tomb",
+       "alt": "A first-person view of a morning forecourt at Mycenae: a palace wall of great stone blocks with a gateway and a porch of two columns, a low wall looking out over the plain to a distant temple, and a stone tomb marker on a low mound.",
+       "short": "Tomb"
+      },
+      {
+       "type": "passage",
+       "place": "The house",
+       "paras": [
+        "Since, then, the god spake to us on this wise, thou must go into yonder house, when opportunity gives thee entrance, and learn all that is passing there, so that thou mayest report to us from sure knowledge."
+       ],
+       "cite": "(Orestes, the Prologue)",
+       "short": "House",
+       "at": [
+        "PROLOGUE:3"
+       ]
+      },
+      {
+       "type": "passage",
+       "place": "The doors",
+       "paras": [
+        "Hark, my son,- from the doors, methought, came the sound of some handmaid moaning within."
+       ],
+       "cite": "(Paedagogus, the Prologue)",
+       "short": "Doors",
+       "at": [
+        "PROLOGUE:8"
+       ]
+      },
+      {
+       "type": "passage",
+       "place": "The doors",
+       "paras": [
+        "Can it be the hapless Electra? Shall we stay here, and listen to her laments?"
+       ],
+       "cite": "(Orestes, the Prologue)",
+       "short": "Doors",
+       "at": [
+        "PROLOGUE:9"
+       ]
+      },
+      {
+       "type": "passage",
+       "place": "Agamemnon’s tomb",
+       "paras": [
+        "We, meanwhile, will first crown my father's tomb, as the god enjoined, with drink-offerings and the luxuriant tribute of severed hair; then come back, bearing in our hands an urn of shapely bronze,-now hidden in the brushwood, as I think thou knowest,- so to gladden them with the false tidings that this my body is no more, but has been consumed with fire and turned to ashes."
+       ],
+       "cite": "(Orestes, the Prologue)",
+       "short": "Tomb",
+       "at": [
+        "PROLOGUE:4"
+       ]
+      },
+      {
+       "type": "question",
+       "place": "The house",
+       "text": "What must the old man do once he is inside?",
+       "short": "House"
+      },
+      {
+       "type": "question",
+       "place": "The doors",
+       "text": "What does the Paedagogus think he hears first?",
+       "short": "Doors"
+      },
+      {
+       "type": "question",
+       "place": "Agamemnon’s tomb",
+       "text": "What will Orestes and Pylades offer at the tomb?",
+       "short": "Tomb"
+      }
+     ],
+     "folder": "Walk"
+    },
+    {
+     "name": "The Verdict",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w1-lesson4-the-view-from-mycenae/w1l4-scale.png",
+       "label": "A balance with two pans",
+       "alt": "A balance with two pans. One pan is labelled loyalty, the other too much.",
+       "short": "A balance"
+      }
+     ],
+     "folder": "The Verdict"
+    }
+   ],
+   "week": 1,
+   "lesson": 4,
+   "ftitle": "The View from"
+  },
+  {
+   "page": "w2-lesson1-two-sisters.html",
+   "title": "Two Sisters",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A heavy stone doorway in morning light, with a clay jug and a folded cloth set down on the step",
+       "credit": "AI-generated image",
+       "alt": "A heavy stone doorway in morning light, with a clay jug and a folded cloth set down on the step.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson1-two-sisters/w2l1-fig.png",
+       "label": "Two sisters share one wrong, their father's murder",
+       "alt": "Two sisters share one wrong, their father's murder. Chrysothemis obeys the rulers. Electra keeps mourning aloud. Between them sits the question: who is wise?",
+       "short": "Two sisters"
+      }
+     ],
+     "folder": "Opening"
+    },
+    {
+     "name": "Two Answers",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson1-two-sisters/w2l1-house.png",
+       "label": "A palace doorway",
+       "alt": "A palace doorway. Inside the house, Chrysothemis chooses safety. Outside at the gate, Electra chooses open mourning.",
+       "short": "A palace"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson1-two-sisters/w2l1-rally.png",
+       "label": "Eight single lines traded between the sisters, one after the other",
+       "alt": "Eight single lines traded between the sisters, one after the other",
+       "short": "Eight single"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson1-two-sisters/w2l1-dream.png",
+       "label": "Clytemnestra's dream in four steps",
+       "alt": "Clytemnestra's dream in four steps: Agamemnon returns to her side; he takes the sceptre now borne by Aegisthus; he plants it at the hearth; a fruitful bough springs up and overshadows all Mycenae.",
+       "short": "Clytemnestra's"
+      }
+     ],
+     "folder": "Two Answers"
+    },
+    {
+     "name": "Two Kinds of Comparison",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Simile: says one thing is like another"
+      },
+      {
+       "type": "sign",
+       "label": "Metaphor: speaks of one thing as another"
+      },
+      {
+       "type": "moment",
+       "text": "like the nightingale, slayer of her offspring, I will wail without ceasing",
+       "cite": "(Electra, the lament)",
+       "short": "like the",
+       "at": "LAMENT:1"
+      },
+      {
+       "type": "moment",
+       "text": "in these troubled waters, 'tis best, methinks, to shorten sail",
+       "cite": "(Chrysothemis, the first quarrel)",
+       "short": "in these",
+       "at": "SISTERS:0"
+      },
+      {
+       "type": "moment",
+       "text": "As a steed of generous race, though old, loses not courage in danger",
+       "cite": "(Orestes, the Prologue)",
+       "short": "As a steed",
+       "at": "PROLOGUE:2"
+      },
+      {
+       "type": "moment",
+       "text": "not fading, but in the summer of their strength",
+       "cite": "(Electra, the lament)",
+       "short": "not fading",
+       "at": "LAMENT:19"
+      },
+      {
+       "type": "moment",
+       "text": "and yet shine like a star upon my foes",
+       "cite": "(Orestes, the Prologue)",
+       "short": "and yet",
+       "at": "PROLOGUE:4"
+      }
+     ],
+     "folder": "Two Kinds of"
+    }
+   ],
+   "week": 2,
+   "lesson": 1,
+   "ftitle": "Two Sisters"
+  },
+  {
+   "page": "w2-lesson2-the-mothers-case.html",
+   "title": "The Mother's Case",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A low stone altar holding a dish of fruit, in front of stone walls and a gateway with carved lions over it",
+       "credit": "AI-generated image",
+       "alt": "A low stone altar holding a dish of fruit, in front of stone walls and a gateway with carved lions over it.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson2-the-mothers-case/w2l2-fig.png",
+       "label": "A speaker's stand built in layers",
+       "alt": "A speaker's stand built in layers: a claim at the top, then reasons, then proof. Underneath, a question: does each reason hold up the claim?",
+       "short": "A speaker's"
+      }
+     ],
+     "folder": "Opening"
+    },
+    {
+     "name": "The Two Cases",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson2-the-mothers-case/w2l2-pod.png",
+       "label": "Two speaker's stands facing each other",
+       "alt": "Two speaker's stands facing each other: the mother's on the left, the daughter's on the right.",
+       "short": "Two"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson2-the-mothers-case/w2l2-apfig.png",
+       "label": "Three Appeals",
+       "alt": "Three Appeals",
+       "short": "Three"
+      }
+     ],
+     "folder": "The Two Cases"
+    },
+    {
+     "name": "Three Appeals",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Appeal to reason"
+      },
+      {
+       "type": "sign",
+       "label": "Appeal to feeling"
+      },
+      {
+       "type": "sign",
+       "label": "Appeal to character"
+      },
+      {
+       "type": "moment",
+       "text": "I fain would declare the truth, in the cause alike of my dead sire and of my sister.",
+       "cite": "(Electra, the mother's defence)",
+       "short": "I fain would",
+       "at": "MOTHER:3"
+      },
+      {
+       "type": "moment",
+       "text": "the hapless Orestes, is wearing out his ill-starred days in exile.",
+       "cite": "(Electra, the mother's defence)",
+       "short": "the hapless",
+       "at": "MOTHER:9"
+      },
+      {
+       "type": "moment",
+       "text": "the enmity on thy part, and thy treatment, compel me in mine own despite to do thus; for base deeds are taught by base.",
+       "cite": "(Electra, the mother's defence)",
+       "short": "the enmity",
+       "at": "MOTHER:12"
+      },
+      {
+       "type": "moment",
+       "text": "when I have permitted thee to speak unchecked?",
+       "cite": "(Clytemnestra, the mother's defence)",
+       "short": "when I have",
+       "at": "MOTHER:17"
+      },
+      {
+       "type": "moment",
+       "text": "I know that my behaviour is unseemly, and becomes me ill.",
+       "cite": "(Electra, the mother's defence)",
+       "short": "I know that",
+       "at": "MOTHER:12"
+      }
+     ],
+     "folder": "Three Appeals"
+    }
+   ],
+   "week": 2,
+   "lesson": 2,
+   "ftitle": "The Mother's Case"
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A wooden table in a dim stone room at evening, with a wax writing tablet, a stylus, a lit clay lamp and painted pots",
+       "credit": "AI-generated image",
+       "alt": "A wooden table in a dim stone room at evening, with a wax writing tablet, a stylus, a lit clay lamp and painted pots.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "pretext",
+       "pos": "noun",
+       "text": "A reason or excuse given to hide the real reason for something.",
+       "short": "pretext"
+      },
+      {
+       "type": "word",
+       "label": "callous",
+       "pos": "adjective",
+       "text": "Emotionally hardened; unfeeling.",
+       "short": "callous"
+      },
+      {
+       "type": "word",
+       "label": "enmity",
+       "pos": "noun",
+       "text": "Deep-seated, often mutual hatred.",
+       "short": "enmity"
+      },
+      {
+       "type": "word",
+       "label": "insolence",
+       "pos": "noun",
+       "text": "The quality of being audaciously rude or disrespectful; impertinence or impudence.",
+       "short": "insolence"
+      },
+      {
+       "type": "word",
+       "label": "prudence",
+       "pos": "noun",
+       "text": "The quality of being careful or wise in handling practical matters; the exercise of good judgment or common sense.",
+       "short": "prudence"
+      },
+      {
+       "type": "word",
+       "label": "compel",
+       "pos": "verb",
+       "text": "To force (a person) to do something; drive or constrain.",
+       "short": "compel"
+      },
+      {
+       "type": "word",
+       "label": "reluctance",
+       "pos": "noun",
+       "text": "The state of being reluctant; unwillingness.",
+       "short": "reluctance"
+      },
+      {
+       "type": "word",
+       "label": "presage",
+       "pos": "noun",
+       "text": "An indication or warning of a future occurrence; an omen.",
+       "short": "presage"
+      },
+      {
+       "type": "word",
+       "label": "provoke",
+       "pos": "verb",
+       "text": "To incite to anger or resentment.",
+       "short": "provoke"
+      },
+      {
+       "type": "word",
+       "label": "absolve",
+       "pos": "verb",
+       "text": "To pronounce clear of guilt or blame.",
+       "short": "absolve"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson3-writers-desk/w2l3-par.png",
+       "label": "Two parts of one sentence lined up in the same shape",
+       "alt": "Two parts of one sentence lined up in the same shape. Not forgetful is thy sire. Not forgetful is the two-edged axe of bronze.",
+       "short": "Two parts of"
+      }
+     ],
+     "folder": "Opening"
+    },
+    {
+     "name": "Say It Aloud",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The words are thine, not mine; for thine is the action; and the acts find the utterance.",
+       "cite": "(Electra, the mother's defence)",
+       "short": "The words",
+       "at": "MOTHER:14"
+      }
+     ],
+     "folder": "Say It Aloud"
+    }
+   ],
+   "week": 2,
+   "lesson": 3,
+   "ftitle": "The Writer's Desk"
+  },
+  {
+   "page": "w2-lesson4-the-tomb-and-the-hearth.html",
+   "title": "The Tomb and the Hearth",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A grassy burial mound with a long stone passage leading to a shut door",
+       "credit": "AI-generated image",
+       "alt": "A grassy burial mound with a long stone passage leading to a shut door.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "The Tomb and the Hearth",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson4-the-tomb-and-the-hearth/view-hearth.png",
+       "label": "The hearth of the dream",
+       "alt": "A first-person view of a stone room with a round hearth, a doorway into an open yard where a jar and a bowl of offerings stand, and beyond it a stone tomb marker on a low mound and a stone step with a lock of hair and a girdle.",
+       "short": "Hearth"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson4-the-tomb-and-the-hearth/view-gifts.png",
+       "label": "The gifts from her mother",
+       "alt": "A first-person view of a stone room with a round hearth, a doorway into an open yard where a jar and a bowl of offerings stand, and beyond it a stone tomb marker on a low mound and a stone step with a lock of hair and a girdle.",
+       "short": "Gifts"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson4-the-tomb-and-the-hearth/view-tomb.png",
+       "label": "The tomb",
+       "alt": "A first-person view of a stone room with a round hearth, a doorway into an open yard where a jar and a bowl of offerings stand, and beyond it a stone tomb marker on a low mound and a stone step with a lock of hair and a girdle.",
+       "short": "Tomb"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w2-lesson4-the-tomb-and-the-hearth/view-humble.png",
+       "label": "The gifts she sends",
+       "alt": "A first-person view of a stone room with a round hearth, a doorway into an open yard where a jar and a bowl of offerings stand, and beyond it a stone tomb marker on a low mound and a stone step with a lock of hair and a girdle.",
+       "short": "Hair"
+      },
+      {
+       "type": "passage",
+       "place": "The hearth of the dream",
+       "paras": [
+        "'Tis said that she beheld our sire, restored to the sunlight, at her side once more; then he took the sceptre,- Once his own, but now borne by Aegisthus,- and planted it at the hearth; and thence a fruitful bough sprang upward, wherewith the whole land of Mycenae was overshadowed."
+       ],
+       "cite": "(Chrysothemis, the dream)",
+       "short": "Hearth",
+       "at": [
+        "SISTERS:38"
+       ]
+      },
+      {
+       "type": "passage",
+       "place": "The gifts from her mother",
+       "paras": [
+        "Nay, dear sister, let none of these things in thy hands touch the tomb; for neither custom nor piety allows thee to dedicate gifts or bring libations to our sire from a hateful wife."
+       ],
+       "cite": "(Electra, the dream)",
+       "short": "Gifts",
+       "at": [
+        "SISTERS:39"
+       ]
+      },
+      {
+       "type": "passage",
+       "place": "The gifts she sends",
+       "paras": [
+        "It is not possible. No, cast these things aside; give him rather a lock cut from thine own tresses, and on my part, hapless that I am,-scant gifts these, but my best,- this hair, not glossy with unguents, and this girdle, decked with no rich ornament. Then fall down and pray that he himself may come in kindness from the world below, to aid us against our foes; and that the young Orestes may live to set his foot upon his foes in victorious might, that henceforth we may crown our father's tomb with wealthier hands than those which grace it now."
+       ],
+       "cite": "(Electra, the dream)",
+       "short": "Hair",
+       "at": [
+        "SISTERS:41"
+       ]
+      },
+      {
+       "type": "question",
+       "place": "The hearth of the dream",
+       "text": "In the dream, what does Agamemnon plant at the hearth?",
+       "short": "Hearth"
+      },
+      {
+       "type": "question",
+       "place": "The gifts from her mother",
+       "text": "Why does Electra say these gifts must not touch the tomb?",
+       "short": "Gifts"
+      },
+      {
+       "type": "question",
+       "place": "The gifts she sends",
+       "text": "What does Electra ask her sister to take to the tomb?",
+       "short": "Hair"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ],
+   "week": 2,
+   "lesson": 4,
+   "ftitle": "The Tomb and the"
+  },
+  {
+   "page": "w3-lesson1-the-messengers-tale.html",
+   "title": "The Messenger's Tale",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "An empty dirt road leading up to a stone gateway with carved lions over it, in morning light",
+       "credit": "AI-generated image",
+       "alt": "An empty dirt road leading up to a stone gateway with carved lions over it, in morning light.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson1-the-messengers-tale/w3l1-build.png",
+       "label": "Three cards that help a made-up story get believed",
+       "alt": "Three cards that help a made-up story get believed: names and places; events in order; things you can see and hear.",
+       "short": "Three cards"
+      }
+     ],
+     "folder": "Opening"
+    },
+    {
+     "name": "Two Hearers",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson1-the-messengers-tale/w3l1-stage.png",
+       "label": "A drawn stage",
+       "alt": "A drawn stage: the palace front with a door in the middle. The Paedagogus stands before it, telling his story. Clytemnestra stands on the left and Electra on the right.",
+       "short": "A drawn"
+      }
+     ],
+     "folder": "Two Hearers"
+    }
+   ],
+   "week": 3,
+   "lesson": 1,
+   "ftitle": "The Messenger's"
+  },
+  {
+   "page": "w3-lesson2-the-lock-of-hair.html",
+   "title": "The Lock of Hair",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A grassy mound ringed with spring flowers, with a blank stone slab and a shallow bowl of milk in front of it",
+       "credit": "AI-generated image",
+       "alt": "A grassy mound ringed with spring flowers, with a blank stone slab and a shallow bowl of milk in front of it.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson2-the-lock-of-hair/w3l2-umb.png",
+       "label": "A made-up example in two steps",
+       "alt": "A made-up example in two steps. Seen: a wet umbrella by the door. Concluded: it must be raining.",
+       "short": "A made-up"
+      }
+     ],
+     "folder": "Opening"
+    },
+    {
+     "name": "True Evidence",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson2-the-lock-of-hair/w3l2-tomb.png",
+       "label": "A drawing of a burial mound with a stone at its top",
+       "alt": "A drawing of a burial mound with a stone at its top. Streams of milk run down it, a garland circles it, and a cut lock of hair lies at the edge of the mound.",
+       "short": "A drawing of"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson2-the-lock-of-hair/w3l2-bird.png",
+       "label": "A drawing of a parent bird bringing food to two young birds in a nest on a branch",
+       "alt": "A drawing of a parent bird bringing food to two young birds in a nest on a branch, with a second caption about the debt children owe parents.",
+       "short": "A drawing of"
+      }
+     ],
+     "folder": "True Evidence"
+    }
+   ],
+   "week": 3,
+   "lesson": 2,
+   "ftitle": "The Lock of Hair"
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A wooden table in a daylit stone room, with a wax writing tablet, a stylus, a small clay lamp and pots on the shelves",
+       "credit": "AI-generated image",
+       "alt": "A wooden table in a daylit stone room, with a wax writing tablet, a stylus, a small clay lamp and pots on the shelves.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "surmise",
+       "pos": "verb",
+       "text": "To make a judgment about something without sufficient evidence; guess.",
+       "short": "surmise"
+      },
+      {
+       "type": "word",
+       "label": "wary",
+       "pos": "adjective",
+       "text": "On guard; watchful.",
+       "short": "wary"
+      },
+      {
+       "type": "word",
+       "label": "desolate",
+       "pos": "adjective",
+       "text": "Devoid of inhabitants; deserted.",
+       "short": "desolate"
+      },
+      {
+       "type": "word",
+       "label": "recompense",
+       "pos": "noun",
+       "text": "Payment in return for something, such as a service.",
+       "short": "recompense"
+      },
+      {
+       "type": "word",
+       "label": "adversary",
+       "pos": "noun",
+       "text": "An opponent; an enemy.",
+       "short": "adversary"
+      },
+      {
+       "type": "word",
+       "label": "foresight",
+       "pos": "noun",
+       "text": "The ability or action of imagining or anticipating what might happen in the future.",
+       "short": "foresight"
+      },
+      {
+       "type": "word",
+       "label": "venture",
+       "pos": "noun",
+       "text": "An undertaking that is dangerous, daring, or of uncertain outcome.",
+       "short": "venture"
+      },
+      {
+       "type": "word",
+       "label": "heritage",
+       "pos": "noun",
+       "text": "Property that is or can be inherited; an inheritance.",
+       "short": "heritage"
+      },
+      {
+       "type": "word",
+       "label": "nurture",
+       "pos": "noun",
+       "text": "The action of raising or caring for offspring.",
+       "short": "nurture"
+      },
+      {
+       "type": "word",
+       "label": "harmony",
+       "pos": "noun",
+       "text": "A relationship characterized by a lack of conflict or by agreement.",
+       "short": "harmony"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson3-writers-desk/w3l3-wait.png",
+       "label": "A made-up sentence in three blocks",
+       "alt": "A made-up sentence in three blocks: two clauses that make you wait, then the main point at the end.",
+       "short": "A made-up"
+      }
+     ],
+     "folder": "Opening"
+    }
+   ],
+   "week": 3,
+   "lesson": 3,
+   "ftitle": "The Writer's Desk"
+  },
+  {
+   "page": "w3-lesson4-the-racecourse-at-delphi.html",
+   "title": "The Racecourse at Delphi",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "An empty race track of bare earth with a stone turning post in front and a high mountain behind",
+       "credit": "AI-generated image",
+       "alt": "An empty race track of bare earth with a stone turning post in front and a high mountain behind.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "The Racecourse at Delphi",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson4-the-racecourse-at-delphi/view-start.png",
+       "label": "The starting place",
+       "alt": "A first-person view of a sandy racecourse below a hillside of stone seats: a stone turning post at each end, a row of starting posts with a cord across, an empty chariot, and a burnt-out pyre beside a small bronze urn.",
+       "short": "Start"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson4-the-racecourse-at-delphi/view-turn.png",
+       "label": "The turning post",
+       "alt": "A first-person view of a sandy racecourse below a hillside of stone seats: a stone turning post at each end, a row of starting posts with a cord across, an empty chariot, and a burnt-out pyre beside a small bronze urn.",
+       "short": "Post"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w3-lesson4-the-racecourse-at-delphi/view-urn.png",
+       "label": "The pyre and the urn",
+       "alt": "A first-person view of a sandy racecourse below a hillside of stone seats: a stone turning post at each end, a row of starting posts with a cord across, an empty chariot, and a burnt-out pyre beside a small bronze urn.",
+       "short": "Urn"
+      },
+      {
+       "type": "passage",
+       "place": "The starting place",
+       "paras": [
+        "One was an Achaean, one from Sparta, two masters of yoked cars were Libyans; Orestes, driving Thessalian mares, came fifth among them; the sixth from Aetolia, with chestnut colts; a Magnesian was the seventh; the eighth, with white horses, was of Aenian stock; the ninth, from Athens, built of gods; there was a Boeotian too, making the tenth chariot.",
+        "They took their stations where the appointed umpires placed them by lot and ranged the cars; then, at the sound of the brazen trump, they started."
+       ],
+       "cite": "(Paedagogus, the false report)",
+       "short": "Start",
+       "at": [
+        "REPORT:15",
+        "REPORT:16"
+       ]
+      },
+      {
+       "type": "passage",
+       "place": "The turning post",
+       "paras": [
+        "Orestes, driving close to the pillar at either end of the course, almost grazed it with his wheel each time, and, giving rein to the trace-horse on the right, checked the horse on the inner side."
+       ],
+       "cite": "(Paedagogus, the false report)",
+       "short": "Post",
+       "at": [
+        "REPORT:17"
+       ]
+      },
+      {
+       "type": "passage",
+       "place": "The pyre and the urn",
+       "paras": [
+        "Such is my story,- grievous to hear, if words can grieve; but for us, who beheld, the greatest of sorrows that these eyes have seen."
+       ],
+       "cite": "(Paedagogus, the false report)",
+       "short": "Urn",
+       "at": [
+        "REPORT:21"
+       ]
+      },
+      {
+       "type": "question",
+       "place": "The turning post",
+       "text": "How does Orestes take the posts in the story?",
+       "short": "Post"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ],
+   "week": 3,
+   "lesson": 4,
+   "ftitle": "The Racecourse at"
+  },
+  {
+   "page": "w4-lesson1-the-urn.html",
+   "title": "The Urn",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A lidded bronze urn standing on stone steps, with a stone gateway behind it",
+       "credit": "AI-generated image",
+       "alt": "A lidded bronze urn standing on stone steps, with a stone gateway behind it.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson1-the-urn/w4l1-said.png",
+       "label": "A bronze urn",
+       "alt": "A bronze urn. Said of it: it holds the ashes of Orestes. Who planned it: Orestes himself, before the palace at dawn. Who has heard the report: Electra, who believes it.",
+       "short": "A bronze urn"
+      }
+     ],
+     "folder": "Opening"
+    },
+    {
+     "name": "What She Holds",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson1-the-urn/w4l1-ana.png",
+       "label": "Three steps",
+       "alt": "Three steps: not knowing, then the sign, then knowing. The word for this change is anagnorisis, recognition.",
+       "short": "Three steps"
+      }
+     ],
+     "folder": "What She Holds"
+    },
+    {
+     "name": "One Subject, Two Art Forms",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "leighton",
+       "label": "Electra at the Tomb of Agamemnon",
+       "artist": "Frederic Leighton",
+       "caption": "first shown in 1869",
+       "credit": "Ferens Art Gallery, Hull Museums. Public domain.",
+       "alt": "A tall painting of a woman wrapped in a long dark robe. She stands upright with her head tipped back, her eyes almost closed and both arms raised around her head. Beside her are a pale stone column with a basket of flowers on top, a jar filled with leafy branches, a brown cloth and a dark round dish. Thin trees and a wall stand behind her.",
+       "short": "Electra at"
+      }
+     ],
+     "folder": "One Subject"
+    },
+    {
+     "name": "Before, the Turn, After",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Before she knows"
+      },
+      {
+       "type": "sign",
+       "label": "The turn"
+      },
+      {
+       "type": "sign",
+       "label": "After she knows"
+      },
+      {
+       "type": "moment",
+       "text": "I see that woful burden in your hands",
+       "cite": "(Electra, the urn)",
+       "short": "I see that",
+       "at": "URN:11"
+      },
+      {
+       "type": "moment",
+       "text": "There is none; the living have no tomb.",
+       "cite": "(Orestes, the recognition)",
+       "short": "There is",
+       "at": "URN:65"
+      },
+      {
+       "type": "moment",
+       "text": "Look at this signet, once our father's",
+       "cite": "(Orestes, the recognition)",
+       "short": "Look at this",
+       "at": "URN:71"
+      },
+      {
+       "type": "moment",
+       "text": "Do I hold thee in my arms?",
+       "cite": "(Electra, the recognition)",
+       "short": "Do I hold",
+       "at": "URN:76"
+      }
+     ],
+     "folder": "Before the"
+    }
+   ],
+   "week": 4,
+   "lesson": 1,
+   "ftitle": "The Urn"
+  },
+  {
+   "page": "w4-lesson2-the-house-opens.html",
+   "title": "The House Opens",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Tall wooden double doors, shut, under two carved lions, facing an empty paved forecourt in evening light",
+       "credit": "AI-generated image",
+       "alt": "Tall wooden double doors, shut, under two carved lions, facing an empty paved forecourt in evening light.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "Opening",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson2-the-house-opens/w4l2-house.png",
+       "label": "A drawn palace with a central door",
+       "alt": "A drawn palace with a central door. Behind the door: Clytemnestra and the Paedagogus. Before the door: Electra, her brother and the women of Mycenae. Down the road, not yet home: Aegisthus.",
+       "short": "A drawn"
+      }
+     ],
+     "folder": "Opening"
+    }
+   ],
+   "week": 4,
+   "lesson": 2,
+   "ftitle": "The House Opens"
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A wooden table with a wax writing tablet, a stylus and a small bronze pot, in a stone room with an open door",
+       "credit": "AI-generated image",
+       "alt": "A wooden table with a wax writing tablet, a stylus and a small bronze pot, in a stone room with an open door.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "Word Study",
+     "cards": [
+      {
+       "type": "word",
+       "label": "superfluous",
+       "pos": "adjective",
+       "text": "Being beyond what is required or sufficient.",
+       "short": "superfluous"
+      },
+      {
+       "type": "word",
+       "label": "restrain",
+       "pos": "verb",
+       "text": "To hold back or keep in check; control.",
+       "short": "restrain"
+      },
+      {
+       "type": "word",
+       "label": "illustrious",
+       "pos": "adjective",
+       "text": "Well known and very distinguished; eminent.",
+       "short": "illustrious"
+      },
+      {
+       "type": "word",
+       "label": "lavish",
+       "pos": "adjective",
+       "text": "Characterized by or produced with extravagance and profusion.",
+       "short": "lavish"
+      },
+      {
+       "type": "word",
+       "label": "confound",
+       "pos": "verb",
+       "text": "To frustrate or thwart.",
+       "short": "confound"
+      },
+      {
+       "type": "word",
+       "label": "steadfast",
+       "pos": "adjective",
+       "text": "Fixed or unchanging.",
+       "short": "steadfast"
+      },
+      {
+       "type": "word",
+       "label": "tribute",
+       "pos": "noun",
+       "text": "A gift, payment, declaration, or other acknowledgment of gratitude, respect, or admiration.",
+       "short": "tribute"
+      },
+      {
+       "type": "word",
+       "label": "memorial",
+       "pos": "noun",
+       "text": "Something, such as a monument or holiday, intended to celebrate or honor the memory of a person or an event.",
+       "short": "memorial"
+      },
+      {
+       "type": "word",
+       "label": "forethought",
+       "pos": "noun",
+       "text": "Deliberation, consideration, or planning for the future; foresight.",
+       "short": "forethought"
+      },
+      {
+       "type": "word",
+       "label": "dictate",
+       "pos": "verb",
+       "text": "To issue orders or commands.",
+       "short": "dictate"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "Say It Aloud",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Ah, memorial of him whom I loved best on earth! Ah, Orestes, whose life hath no relic left save this,- how far from the hopes with which I sent thee forth is the manner in which I receive thee back!",
+       "cite": "(Electra, the urn)",
+       "short": "Ah memorial",
+       "at": "URN:15"
+      }
+     ],
+     "folder": "Say It Aloud"
+    }
+   ],
+   "week": 4,
+   "lesson": 3,
+   "ftitle": "The Writer's Desk"
+  },
+  {
+   "page": "w4-lesson4-the-theatre-of-dionysus.html",
+   "title": "The Theatre of Dionysus",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "An empty theatre with wooden benches on a hillside, a round earth dancing floor and a low wooden stage building with a shut door",
+       "credit": "AI-generated image",
+       "alt": "An empty theatre with wooden benches on a hillside, a round earth dancing floor and a low wooden stage building with a shut door.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "The Theatre of Dionysus",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson4-the-theatre-of-dionysus/view-orchestra.png",
+       "label": "The orchestra",
+       "alt": "A first-person view of an open-air theatre: a round dancing floor of packed earth with three women in long dress standing on it, a low stage building with one central double door, closed at first and later standing open on a dark inside, and wooden benches rising on the earth slope of the hillside with spectators.",
+       "short": "Orchestra"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson4-the-theatre-of-dionysus/view-door.png",
+       "label": "The palace door",
+       "alt": "A first-person view of an open-air theatre: a round dancing floor of packed earth with three women in long dress standing on it, a low stage building with one central double door, closed at first and later standing open on a dark inside, and wooden benches rising on the earth slope of the hillside with spectators.",
+       "short": "Door"
+      },
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson4-the-theatre-of-dionysus/view-seat.png",
+       "label": "A seat on the hillside",
+       "alt": "A first-person view of an open-air theatre: a round dancing floor of packed earth with three women in long dress standing on it, a low stage building with one central double door, closed at first and later standing open on a dark inside, and wooden benches rising on the earth slope of the hillside with spectators.",
+       "short": "Seat"
+      },
+      {
+       "type": "passage",
+       "place": "The palace door",
+       "paras": [
+        "Thou hadst best be silent; for I hear some one within preparing to go forth."
+       ],
+       "cite": "(Orestes, the recognition)",
+       "short": "Door",
+       "at": [
+        "URN:108"
+       ]
+      },
+      {
+       "type": "passage",
+       "place": "A seat on the hillside",
+       "paras": [
+        "Why take me into the house? If this deed be fair, what need of darkness? Why is thy hand not prompt to strike?"
+       ],
+       "cite": "(Aegisthus, the end)",
+       "short": "Seat",
+       "at": [
+        "END:83"
+       ]
+      }
+     ],
+     "folder": "Walk"
+    },
+    {
+     "name": "The Theatre",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:w4-lesson4-the-theatre-of-dionysus/w4l4-plan.png",
+       "label": "A plan of the Theatre of Dionysus seen from above",
+       "alt": "A plan of the Theatre of Dionysus seen from above. At the top, the stage building with its central door, marked 1. In the middle, the round dancing ground called the orchestra, marked 2. Around it, curved rows of seats on the hillside, marked 3.",
+       "short": "A plan of"
+      }
+     ],
+     "folder": "The Theatre"
+    }
+   ],
+   "week": 4,
+   "lesson": 4,
+   "ftitle": "The Theatre of"
+  },
+  {
+   "page": "project-lesson1-plan-your-argument.html",
+   "title": "Plan Your Argument",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "An empty theatre with curved wooden benches, a round earth floor and a wooden stage building with a shut door, with hills behind",
+       "credit": "AI-generated image",
+       "alt": "An empty theatre with curved wooden benches, a round earth floor and a wooden stage building with a shut door, with hills behind.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "The Case on Stage",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:project-lesson1-plan-your-argument/view-door.png",
+       "label": "The stage door",
+       "alt": "A first-person view of an open-air theatre: a round dancing floor of packed earth with three women in long dress standing on it, a low stage building with one central double door, shut, a low stone with a pouring jar and a bowl near the stage, and wooden benches rising on the hillside with spectators.",
+       "short": "Door"
+      },
+      {
+       "type": "picture",
+       "img": "cap:project-lesson1-plan-your-argument/view-orchestra.png",
+       "label": "The dancing floor",
+       "alt": "A first-person view of an open-air theatre: a round dancing floor of packed earth with three women in long dress standing on it, a low stage building with one central double door, shut, a low stone with a pouring jar and a bowl near the stage, and wooden benches rising on the hillside with spectators.",
+       "short": "Chorus"
+      },
+      {
+       "type": "picture",
+       "img": "cap:project-lesson1-plan-your-argument/view-stone.png",
+       "label": "The offering stone",
+       "alt": "A first-person view of an open-air theatre: a round dancing floor of packed earth with three women in long dress standing on it, a low stage building with one central double door, shut, a low stone with a pouring jar and a bowl near the stage, and wooden benches rising on the hillside with spectators.",
+       "short": "Stone"
+      },
+      {
+       "type": "picture",
+       "img": "cap:project-lesson1-plan-your-argument/view-seat.png",
+       "label": "A seat on the hillside",
+       "alt": "A first-person view of an open-air theatre: a round dancing floor of packed earth with three women in long dress standing on it, a low stage building with one central double door, shut, a low stone with a pouring jar and a bowl near the stage, and wooden benches rising on the hillside with spectators.",
+       "short": "Seat"
+      },
+      {
+       "type": "passage",
+       "place": "The stage door",
+       "paras": [
+        "O my fatherland, and ye gods of the land, receive me with good fortune in this journey,- and ye also, halls of my fathers, for I come with divine mandate to cleanse you righteously; send me not dishonoured from the land, but grant that I may rule over my possessions, and restore my house!"
+       ],
+       "cite": "(Orestes, the Prologue)",
+       "short": "Door",
+       "at": [
+        "PROLOGUE:5"
+       ]
+      },
+      {
+       "type": "passage",
+       "place": "The dancing floor",
+       "paras": [
+        "When we see the birds of the air, with sure instinct, careful to nourish those who give them life and nurture, why do not we pay these debts in like measure? Nay, by the lightning-flash of Zeus, by Themis throned in heaven, it is not long till sin brings sorrow."
+       ],
+       "cite": "(Chorus, the Chorus on the birds)",
+       "short": "Chorus",
+       "at": [
+        "ODE-BIRDS:0"
+       ]
+      },
+      {
+       "type": "passage",
+       "place": "The offering stone",
+       "paras": [
+        "Now be assured that I do feel shame for this, though thou believe it not; I know that my behaviour is unseemly, and becomes me ill. But then the enmity on thy part, and thy treatment, compel me in mine own despite to do thus; for base deeds are taught by base."
+       ],
+       "cite": "(Electra, the mother's defence)",
+       "short": "Stone",
+       "at": [
+        "MOTHER:12"
+       ]
+      },
+      {
+       "type": "passage",
+       "place": "A seat on the hillside",
+       "paras": [
+        "Why take me into the house? If this deed be fair, what need of darkness? Why is thy hand not prompt to strike?"
+       ],
+       "cite": "(Aegisthus, the end)",
+       "short": "Seat",
+       "at": [
+        "END:83"
+       ]
+      },
+      {
+       "type": "question",
+       "place": "The stage door",
+       "text": "Orestes greets his home. What could these words help you prove in an argument?",
+       "short": "Door"
+      },
+      {
+       "type": "question",
+       "place": "The dancing floor",
+       "text": "The women sing about birds. What could these words help you prove?",
+       "short": "Chorus"
+      },
+      {
+       "type": "question",
+       "place": "The offering stone",
+       "text": "Electra answers her mother. What could these words help you prove?",
+       "short": "Stone"
+      },
+      {
+       "type": "question",
+       "place": "A seat on the hillside",
+       "text": "Near the close of the play, these questions are asked. What could they help you prove?",
+       "short": "Seat"
+      }
+     ],
+     "folder": "Walk"
+    },
+    {
+     "name": "Position",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:project-lesson1-plan-your-argument/pj1-path.png",
+       "label": "The path",
+       "alt": "The path: a position, three passages, a thesis, an outline",
+       "short": "The path"
+      },
+      {
+       "type": "picture",
+       "img": "cap:project-lesson1-plan-your-argument/pj1-three.png",
+       "label": "Claim, then evidence, then reasoning",
+       "alt": "Claim, then evidence, then reasoning",
+       "short": "Claim then"
+      }
+     ],
+     "folder": "Position"
+    },
+    {
+     "name": "Evidence",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:project-lesson1-plan-your-argument/pj1-three-2.png",
+       "label": "Three tests for evidence",
+       "alt": "Three tests for evidence: relevant, sufficient, fair",
+       "short": "Three tests"
+      }
+     ],
+     "folder": "Evidence"
+    }
+   ],
+   "week": null,
+   "lesson": 1,
+   "ftitle": "Plan Your Argument",
+   "folder": "Project/Lesson 1 - Plan Your Argument"
+  },
+  {
+   "page": "project-lesson2-draft-and-revise.html",
+   "title": "Draft and Revise",
+   "activities": [
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A wooden table with blank papyrus sheets, a reed pen, a small inkwell and a lit clay lamp",
+       "credit": "AI-generated image",
+       "alt": "A wooden table with blank papyrus sheets, a reed pen, a small inkwell and a lit clay lamp. A temple stands on a hill in the distance.",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image"
+     ]
+    },
+    {
+     "name": "Connect",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:project-lesson2-draft-and-revise/pj2-path.png",
+       "label": "Draft it whole, check the lines, listen to the joins, read it aloud",
+       "alt": "Draft it whole, check the lines, listen to the joins, read it aloud",
+       "short": "Draft it"
+      }
+     ],
+     "folder": "Connect"
+    },
+    {
+     "name": "Evidence",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "cap:project-lesson2-draft-and-revise/pj2-four.png",
+       "label": "The four parts of handling a quotation",
+       "alt": "The four parts of handling a quotation",
+       "short": "The four"
+      },
+      {
+       "type": "picture",
+       "img": "cap:project-lesson2-draft-and-revise/pj2-ways.png",
+       "label": "Three ways to lead in to the same quotation",
+       "alt": "Three ways to lead in to the same quotation",
+       "short": "Three ways"
+      }
+     ],
+     "folder": "Evidence"
+    }
+   ],
+   "week": null,
+   "lesson": 2,
+   "ftitle": "Draft and Revise",
+   "folder": "Project/Lesson 2 - Draft and Revise"
+  }
+ ],
+ "note": "Each lesson's header picture, the lessons' own drawings and the views from each walk place (photographed from the lesson pages), the sign of each sorting bin, lines and walk passages of the play word for word with speaker and moment, the question each walk place asks, and the Word Study words with their dictionary definitions. Nothing a page does not show. Each lesson's header picture is an AI-generated image and says so on its card; the painting carries its credit line."
+}
