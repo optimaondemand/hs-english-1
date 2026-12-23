@@ -1,0 +1,2647 @@
+{
+ "module": "The Canterbury Tales",
+ "look": {
+  "accent": "#1F4E8A",
+  "paper": "#FBFAF7",
+  "ink": "#1F2A33",
+  "muted": "#4A5560"
+ },
+ "lessons": [
+  {
+   "page": "w1-lesson1-the-world-chaucer-walked-in.html",
+   "title": "The World Chaucer Walked In",
+   "activities": [
+    {
+     "name": "Portrait",
+     "folder": "Portraits",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "chaucer",
+       "label": "Chaucer painted as one of his own pilgrims.",
+       "credit": "The Ellesmere Chaucer, about 1400 to 1410. The Huntington Library, San Marino, California. Public domain.",
+       "alt": "Chaucer painted as one of his own pilgrims.",
+       "short": "Chaucer"
+      }
+     ],
+     "verify": [
+      "The Ellesmere Chaucer"
+     ]
+    },
+    {
+     "name": "The Three Estates",
+     "folder": "Estates",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First estate: those who pray",
+       "short": "First estate"
+      },
+      {
+       "type": "sign",
+       "label": "Second estate: those who fight",
+       "short": "Second estate"
+      },
+      {
+       "type": "sign",
+       "label": "Third estate: those who work",
+       "short": "Third estate"
+      },
+      {
+       "type": "sign",
+       "label": "The misfit spot",
+       "short": "The misfit"
+      },
+      {
+       "type": "sign",
+       "label": "the Prioress, head of a convent",
+       "short": "Prioress head"
+      },
+      {
+       "type": "sign",
+       "label": "the Miller, who grinds grain",
+       "short": "Miller who"
+      },
+      {
+       "type": "sign",
+       "label": "the Knight",
+       "short": "Knight"
+      },
+      {
+       "type": "sign",
+       "label": "the Pardoner, who deals in Church pardons",
+       "short": "Pardoner who"
+      },
+      {
+       "type": "sign",
+       "label": "the Wife of Bath, a prosperous businesswoman",
+       "short": "Wife of Bath"
+      },
+      {
+       "type": "sign",
+       "label": "the Plowman",
+       "short": "Plowman"
+      },
+      {
+       "type": "sign",
+       "label": "the Squire, the Knight’s son",
+       "short": "Squire"
+      },
+      {
+       "type": "sign",
+       "label": "the Monk",
+       "short": "Monk"
+      },
+      {
+       "type": "sign",
+       "label": "a merchant",
+       "short": "merchant"
+      },
+      {
+       "type": "sign",
+       "label": "the Cook",
+       "short": "Cook"
+      }
+     ]
+    }
+   ],
+   "week": 1,
+   "lesson": 1,
+   "ftitle": "The World Chaucer"
+  },
+  {
+   "page": "w1-lesson2-a-society-in-motion.html",
+   "title": "A Society in Motion",
+   "activities": [
+    {
+     "name": "Portraits",
+     "folder": "Portraits",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "knight",
+       "label": "The Knight",
+       "credit": "The Ellesmere Chaucer, about 1400 to 1410. The Huntington Library, San Marino, California. Public domain.",
+       "alt": "The Knight",
+       "short": "The Knight",
+       "caption": "a soldier"
+      },
+      {
+       "type": "picture",
+       "img": "prioress",
+       "label": "The Prioress",
+       "credit": "The Ellesmere Chaucer, about 1400 to 1410. The Huntington Library, San Marino, California. Public domain.",
+       "alt": "The Prioress",
+       "short": "The Prioress",
+       "caption": "head of a convent, sworn to humility"
+      },
+      {
+       "type": "picture",
+       "img": "monk",
+       "label": "The Monk",
+       "credit": "The Ellesmere Chaucer, about 1400 to 1410. The Huntington Library, San Marino, California. Public domain.",
+       "alt": "The Monk",
+       "short": "The Monk",
+       "caption": "a man of a religious house"
+      },
+      {
+       "type": "picture",
+       "img": "wife",
+       "label": "The Wife of Bath",
+       "credit": "The Ellesmere Chaucer, about 1400 to 1410. The Huntington Library, San Marino, California. Public domain.",
+       "alt": "The Wife of Bath",
+       "short": "The Wife of Bath",
+       "caption": "a woman skilled in cloth-making"
+      },
+      {
+       "type": "picture",
+       "img": "parson",
+       "label": "The Parson",
+       "credit": "The Ellesmere Chaucer, about 1400 to 1410. The Huntington Library, San Marino, California. Public domain.",
+       "alt": "The Parson",
+       "short": "The Parson",
+       "caption": "a priest of a town"
+      },
+      {
+       "type": "picture",
+       "img": "miller",
+       "label": "The Miller",
+       "credit": "The Ellesmere Chaucer, about 1400 to 1410. The Huntington Library, San Marino, California. Public domain.",
+       "alt": "The Miller",
+       "short": "The Miller",
+       "caption": "a man who grinds grain"
+      },
+      {
+       "type": "picture",
+       "img": "pardoner",
+       "label": "The Pardoner",
+       "credit": "The Ellesmere Chaucer, about 1400 to 1410. The Huntington Library, San Marino, California. Public domain.",
+       "alt": "The Pardoner",
+       "short": "The Pardoner",
+       "caption": "a man who sold Church pardons"
+      }
+     ],
+     "verify": [
+      "The Ellesmere Chaucer"
+     ]
+    },
+    {
+     "name": "Which Portrait?",
+     "folder": "Which Portrait",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Husbands at the church door had she had five",
+       "cite": "(Chaucer, General Prologue)",
+       "short": "Husbands at"
+      },
+      {
+       "type": "moment",
+       "text": "And in a glass he hadde pigge’s bones",
+       "cite": "(Chaucer, General Prologue)",
+       "short": "And in a"
+      },
+      {
+       "type": "moment",
+       "text": "Of fustian he weared a gipon, / Alle besmotter’d with his habergeon",
+       "cite": "(Chaucer, General Prologue)",
+       "short": "Of fustian he"
+      },
+      {
+       "type": "moment",
+       "text": "A wart, and thereon stood a tuft of hairs",
+       "cite": "(Chaucer, General Prologue)",
+       "short": "A wart and"
+      },
+      {
+       "type": "moment",
+       "text": "Greyhounds he had as swift as fowl of flight",
+       "cite": "(Chaucer, General Prologue)",
+       "short": "Greyhounds he"
+      },
+      {
+       "type": "moment",
+       "text": "Upon his feet, and in his hand a staff",
+       "cite": "(Chaucer, General Prologue)",
+       "short": "Upon his feet"
+      },
+      {
+       "type": "moment",
+       "text": "She let no morsel from her lippes fall",
+       "cite": "(Chaucer, General Prologue)",
+       "short": "She let no"
+      }
+     ]
+    },
+    {
+     "name": "Does the Evidence Match the Verdict?",
+     "folder": "Evidence",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Support matches the verdict",
+       "short": "Support"
+      },
+      {
+       "type": "sign",
+       "label": "Support undercuts the verdict",
+       "short": "Support"
+      },
+      {
+       "type": "pair",
+       "label": "The Monk.",
+       "parts": [
+        {
+         "k": "Claim:",
+         "line": "A manly man, to be an abbot able."
+        },
+        {
+         "k": "Detail:",
+         "line": "I saw his sleeves purfil’d at the hand / With gris"
+        }
+       ],
+       "cite": "(Chaucer, General Prologue)",
+       "short": "The Monk"
+      },
+      {
+       "type": "pair",
+       "label": "The Knight.",
+       "parts": [
+        {
+         "k": "Claim:",
+         "line": "He was a very perfect gentle knight."
+        },
+        {
+         "k": "Detail:",
+         "line": "He never yet no villainy ne said"
+        }
+       ],
+       "cite": "(Chaucer, General Prologue)",
+       "short": "The Knight"
+      },
+      {
+       "type": "pair",
+       "label": "The Prioress.",
+       "parts": [
+        {
+         "k": "Praise:",
+         "line": "Full well she sang the service divine"
+        },
+        {
+         "k": "Detail:",
+         "line": "And thereon hung a brooch of gold full sheen"
+        }
+       ],
+       "cite": "(Chaucer, General Prologue)",
+       "short": "The Prioress"
+      },
+      {
+       "type": "pair",
+       "label": "The Pardoner.",
+       "parts": [
+        {
+         "k": "Claim:",
+         "line": "He was in church a noble ecclesiast."
+        },
+        {
+         "k": "Detail:",
+         "line": "He made the parson and the people his apes."
+        }
+       ],
+       "cite": "(Chaucer, General Prologue)",
+       "short": "The Pardoner"
+      },
+      {
+       "type": "pair",
+       "label": "The Parson.",
+       "parts": [
+        {
+         "k": "Claim:",
+         "line": "A better priest I trow that nowhere none is."
+        },
+        {
+         "k": "Detail:",
+         "line": "But he ne left not, for no rain nor thunder, / In sickness and in mischief to visit"
+        }
+       ],
+       "cite": "(Chaucer, General Prologue)",
+       "short": "The Parson"
+      }
+     ]
+    }
+   ],
+   "week": 1,
+   "lesson": 2,
+   "ftitle": "A Society in"
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Word Study",
+     "folder": "Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "estates",
+       "pos": "noun",
+       "text": "The three great classes of medieval society.",
+       "short": "estates"
+      },
+      {
+       "type": "word",
+       "label": "pilgrimage",
+       "pos": "noun",
+       "text": "A journey to a holy place.",
+       "short": "pilgrimage"
+      },
+      {
+       "type": "word",
+       "label": "framing device",
+       "pos": "noun",
+       "text": "An outer story that contains other stories.",
+       "short": "framing device"
+      },
+      {
+       "type": "word",
+       "label": "portrait",
+       "pos": "noun",
+       "text": "A vivid word-picture of a person, built from concrete details: dress, habits, speech.",
+       "short": "portrait"
+      },
+      {
+       "type": "word",
+       "label": "irony",
+       "pos": "noun",
+       "text": "A gap between what is said and what is meant, or between how a person appears and what they truly are.",
+       "short": "irony"
+      },
+      {
+       "type": "word",
+       "label": "satire",
+       "pos": "noun",
+       "text": "Writing that exposes human folly or vice, often through humor, to hold it up for judgment.",
+       "short": "satire"
+      },
+      {
+       "type": "word",
+       "label": "prioress",
+       "pos": "noun",
+       "text": "The woman who leads a convent of nuns.",
+       "short": "prioress"
+      },
+      {
+       "type": "word",
+       "label": "relic",
+       "pos": "noun",
+       "text": "A holy object, such as a saint's bone, honored by the faithful.",
+       "short": "relic"
+      },
+      {
+       "type": "word",
+       "label": "couplet",
+       "pos": "noun",
+       "text": "A pair of rhymed lines.",
+       "short": "couplet"
+      },
+      {
+       "type": "word",
+       "label": "gloss",
+       "pos": "noun",
+       "text": "A translation or explanation placed beside a hard text.",
+       "short": "gloss"
+      }
+     ]
+    }
+   ],
+   "week": 1,
+   "lesson": 3,
+   "ftitle": "The Writer's Desk"
+  },
+  {
+   "page": "w1-lesson4-the-tabard-inn.html",
+   "title": "The Tabard Inn",
+   "activities": [
+    {
+     "name": "The Tabard Inn",
+     "folder": "Walk",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The yard in April",
+       "short": "Yard"
+      },
+      {
+       "type": "sign",
+       "label": "The Knight's corner",
+       "short": "Knight"
+      },
+      {
+       "type": "sign",
+       "label": "The Prioress's table",
+       "short": "Table"
+      },
+      {
+       "type": "sign",
+       "label": "The Miller and the Pardoner",
+       "short": "Miller"
+      },
+      {
+       "type": "sign",
+       "label": "The Host's chair",
+       "short": "Chair"
+      },
+      {
+       "type": "passage",
+       "place": "The yard in April",
+       "paras": [
+        "WHEN that Aprilis, with his showers swoot,",
+        "The drought of March hath pierced to the root,",
+        "And bathed every vein in such licour,",
+        "Of which virtue engender’d is the flower;",
+        "When Zephyrus eke with his swoote breath",
+        "Inspired hath in every holt and heath",
+        "The tender croppes and the younge sun",
+        "Hath in the Ram his halfe course y-run,",
+        "And smalle fowles make melody,",
+        "That sleepen all the night with open eye,",
+        "(So pricketh them nature in their corages);",
+        "Then longe folk to go on pilgrimages,"
+       ],
+       "verse": true,
+       "cite": "From the selection: The opening: April, and the Tabard Inn",
+       "tale": "(Chaucer, General Prologue)",
+       "short": "Yard"
+      },
+      {
+       "type": "passage",
+       "place": "The Knight's corner",
+       "paras": [
+        "He never yet no villainy ne said",
+        "In all his life, unto no manner wight.",
+        "He was a very perfect gentle knight.",
+        "But for to telle you of his array,",
+        "His horse was good, but yet he was not gay.",
+        "Of fustian he weared a gipon,",
+        "Alle besmotter’d with his habergeon,",
+        "For he was late y-come from his voyage,",
+        "And wente for to do his pilgrimage."
+       ],
+       "verse": true,
+       "cite": "From the selection: The Knight",
+       "tale": "(Chaucer, General Prologue)",
+       "short": "Knight"
+      },
+      {
+       "type": "passage",
+       "place": "The Prioress's table",
+       "paras": [
+        "At meate was she well y-taught withal;",
+        "She let no morsel from her lippes fall,",
+        "Nor wet her fingers in her sauce deep.",
+        "Well could she carry a morsel, and well keep,",
+        "That no droppe ne fell upon her breast.",
+        "In courtesy was set full much her lest.",
+        "Her over-lippe wiped she so clean,",
+        "That in her cup there was no farthing seen",
+        "Of grease, when she drunken had her draught;",
+        "Full seemely after her meat she raught:"
+       ],
+       "verse": true,
+       "cite": "From the selection: The Prioress",
+       "tale": "(Chaucer, General Prologue)",
+       "short": "Table"
+      },
+      {
+       "type": "passage",
+       "place": "The Prioress's table",
+       "paras": [
+        "Of small coral about her arm she bare",
+        "A pair of beades, gauded all with green;",
+        "And thereon hung a brooch of gold full sheen,",
+        "On which was first y-written a crown’d A,",
+        "And after, Amor vincit omnia."
+       ],
+       "verse": true,
+       "cite": "From the selection: The Prioress",
+       "tale": "(Chaucer, General Prologue)",
+       "short": "Table"
+      },
+      {
+       "type": "passage",
+       "place": "The Miller and the Pardoner",
+       "paras": [
+        "His mouth as wide was as a furnace.",
+        "He was a jangler, and a goliardais,",
+        "And that was most of sin and harlotries.",
+        "Well could he steale corn, and tolle thrice",
+        "And yet he had a thumb of gold, pardie."
+       ],
+       "verse": true,
+       "cite": "From the selections: The Miller and The Pardoner",
+       "tale": "(Chaucer, General Prologue)",
+       "short": "Miller"
+      },
+      {
+       "type": "passage",
+       "place": "The Miller and the Pardoner",
+       "paras": [
+        "He had a cross of latoun full of stones,",
+        "And in a glass he hadde pigge’s bones.",
+        "But with these relics, whenne that he fond",
+        "A poore parson dwelling upon lond,",
+        "Upon a day he got him more money",
+        "Than that the parson got in moneths tway;",
+        "And thus with feigned flattering and japes,",
+        "He made the parson and the people his apes."
+       ],
+       "verse": true,
+       "cite": "From the selections: The Miller and The Pardoner",
+       "tale": "(Chaucer, General Prologue)",
+       "short": "Miller"
+      },
+      {
+       "type": "passage",
+       "place": "The Host's chair",
+       "paras": [
+        "Lordings (quoth he), now hearken for the best;",
+        "But take it not, I pray you, in disdain;",
+        "This is the point, to speak it plat and plain.",
+        "That each of you, to shorten with your way",
+        "In this voyage, shall tellen tales tway,",
+        "To Canterbury-ward, I mean it so,",
+        "And homeward he shall tellen other two,",
+        "Of aventures that whilom have befall."
+       ],
+       "verse": true,
+       "cite": "From the selection: The Host's plan: a contest of tales",
+       "tale": "(Chaucer, General Prologue)",
+       "short": "Chair",
+       "part": "1 of 2"
+      },
+      {
+       "type": "passage",
+       "place": "The Host's chair",
+       "paras": [
+        "And which of you that bear’th him best of all,",
+        "That is to say, that telleth in this case",
+        "Tales of best sentence and most solace,",
+        "Shall have a supper at your aller cost",
+        "Here in this place, sitting by this post,"
+       ],
+       "verse": true,
+       "cite": "From the selection: The Host's plan: a contest of tales",
+       "tale": "(Chaucer, General Prologue)",
+       "short": "Chair",
+       "part": "2 of 2"
+      }
+     ]
+    },
+    {
+     "name": "The Irony in a Portrait",
+     "folder": "Irony",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The case for praise",
+       "short": "case for praise"
+      },
+      {
+       "type": "sign",
+       "label": "The case for irony",
+       "short": "case for irony"
+      },
+      {
+       "type": "pair",
+       "label": "The Knight",
+       "parts": [
+        {
+         "k": "",
+         "line": "He never yet no villainy ne said"
+        }
+       ],
+       "cite": "(Chaucer, General Prologue)",
+       "short": "The Knight"
+      },
+      {
+       "type": "pair",
+       "label": "The Prioress",
+       "parts": [
+        {
+         "k": "",
+         "line": "And thereon hung a brooch of gold full sheen"
+        }
+       ],
+       "cite": "(Chaucer, General Prologue)",
+       "short": "The Prioress"
+      },
+      {
+       "type": "pair",
+       "label": "The Wife of Bath",
+       "parts": [
+        {
+         "k": "",
+         "line": "Husbands at the church door had she had five"
+        }
+       ],
+       "cite": "(Chaucer, General Prologue)",
+       "short": "The Wife of Bath"
+      },
+      {
+       "type": "pair",
+       "label": "The Miller",
+       "parts": [
+        {
+         "k": "",
+         "line": "And yet he had a thumb of gold, pardie."
+        }
+       ],
+       "cite": "(Chaucer, General Prologue)",
+       "short": "The Miller"
+      },
+      {
+       "type": "pair",
+       "label": "The Pardoner",
+       "parts": [
+        {
+         "k": "",
+         "line": "He was in church a noble ecclesiast."
+        }
+       ],
+       "cite": "(Chaucer, General Prologue)",
+       "short": "The Pardoner"
+      }
+     ]
+    }
+   ],
+   "week": 1,
+   "lesson": 4,
+   "ftitle": "The Tabard Inn"
+  },
+  {
+   "page": "w2-lesson1-the-knights-tale.html",
+   "title": "The Knight's Tale",
+   "activities": [
+    {
+     "name": "Portrait",
+     "folder": "Portraits",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "knight",
+       "label": "The Knight",
+       "credit": "The Ellesmere Chaucer, about 1400 to 1410. The Huntington Library, San Marino, California. Public domain.",
+       "alt": "The Knight",
+       "short": "The Knight"
+      }
+     ],
+     "verify": [
+      "The Ellesmere Chaucer"
+     ]
+    },
+    {
+     "name": "The Frame of a Romance",
+     "folder": "Romance",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Noble heroes",
+       "short": "Noble heroes"
+      },
+      {
+       "type": "sign",
+       "label": "Sworn, idealized love",
+       "short": "Sworn"
+      },
+      {
+       "type": "sign",
+       "label": "A code of honor",
+       "short": "A code of"
+      },
+      {
+       "type": "sign",
+       "label": "Ceremony and the gods",
+       "short": "Ceremony and"
+      },
+      {
+       "type": "sign",
+       "label": "An orderly world",
+       "short": "An orderly"
+      },
+      {
+       "type": "moment",
+       "text": "weren of the blood royal / Of Thebes",
+       "cite": "(Chaucer, Knight's Tale)",
+       "short": "weren of the"
+      },
+      {
+       "type": "moment",
+       "text": "To love my lady, whom I love and serve, / And ever shall, until mine hearte sterve",
+       "cite": "(Chaucer, Knight's Tale)",
+       "short": "To love my"
+      },
+      {
+       "type": "moment",
+       "text": "Neither of us in love to hinder other",
+       "cite": "(Chaucer, Knight's Tale)",
+       "short": "Neither of us"
+      },
+      {
+       "type": "moment",
+       "text": "Venus, if it be your will",
+       "cite": "(Chaucer, Knight's Tale)",
+       "short": "Venus if it"
+      },
+      {
+       "type": "moment",
+       "text": "And swore his oath, as he was true knight",
+       "cite": "(Chaucer, Knight's Tale)",
+       "short": "And swore his"
+      },
+      {
+       "type": "moment",
+       "text": "I rede that we make of sorrows two / One perfect joye lasting evermo’",
+       "cite": "(Chaucer, Knight's Tale)",
+       "short": "I rede that"
+      }
+     ]
+    }
+   ],
+   "week": 2,
+   "lesson": 1,
+   "ftitle": "The Knight's Tale"
+  },
+  {
+   "page": "w2-lesson2-the-miller-breaks-in.html",
+   "title": "The Miller Breaks In",
+   "activities": [
+    {
+     "name": "Portrait",
+     "folder": "Portraits",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "miller",
+       "label": "The Miller",
+       "credit": "The Ellesmere Chaucer, about 1400 to 1410. The Huntington Library, San Marino, California. Public domain.",
+       "alt": "The Miller",
+       "short": "The Miller"
+      }
+     ],
+     "verify": [
+      "The Ellesmere Chaucer"
+     ]
+    },
+    {
+     "name": "Point by Point",
+     "folder": "Two Tales",
+     "cards": [
+      {
+       "type": "sign",
+       "place": "Knight",
+       "label": "Two noble cousins, Palamon and Arcite",
+       "short": "Knight 1"
+      },
+      {
+       "type": "sign",
+       "place": "Knight",
+       "label": "Emily, worshiped from a tower window",
+       "short": "Knight 2"
+      },
+      {
+       "type": "sign",
+       "place": "Knight",
+       "label": "Theseus’s Athens and its great tower",
+       "short": "Knight 3"
+      },
+      {
+       "type": "sign",
+       "place": "Knight",
+       "label": "A love sworn and served: “To love my lady, whom I love and serve”",
+       "short": "Knight 4"
+      },
+      {
+       "type": "sign",
+       "place": "Knight",
+       "label": "A sworn oath between two cousins",
+       "short": "Knight 5"
+      },
+      {
+       "type": "sign",
+       "place": "Miller",
+       "label": "Two clerks, Nicholas and Absolon",
+       "short": "Miller 1"
+      },
+      {
+       "type": "sign",
+       "place": "Miller",
+       "label": "Alison, the carpenter’s young wife",
+       "short": "Miller 2"
+      },
+      {
+       "type": "sign",
+       "place": "Miller",
+       "label": "A carpenter’s boarding house in Oxford",
+       "short": "Miller 3"
+      },
+      {
+       "type": "sign",
+       "place": "Miller",
+       "label": "A serenade on the gitern, and gifts of mead and wafers",
+       "short": "Miller 4"
+      },
+      {
+       "type": "sign",
+       "place": "Miller",
+       "label": "A plan to trick the husband",
+       "short": "Miller 5"
+      }
+     ]
+    },
+    {
+     "name": "Three Portraits",
+     "folder": "Lines",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Emily",
+       "sub": "The Knight’s Tale",
+       "short": "Emily"
+      },
+      {
+       "type": "sign",
+       "label": "Alison",
+       "sub": "The Miller’s Tale",
+       "short": "Alison"
+      },
+      {
+       "type": "sign",
+       "label": "Absolon",
+       "sub": "The Miller’s Tale",
+       "short": "Absolon"
+      },
+      {
+       "type": "moment",
+       "text": "fairer was to seen / Than is the lily upon his stalke green",
+       "cite": "(Chaucer, Knight's Tale)",
+       "short": "fairer was to"
+      },
+      {
+       "type": "moment",
+       "text": "As any weasel her body gent and small",
+       "cite": "(Chaucer, Miller's Tale)",
+       "short": "As any weasel"
+      },
+      {
+       "type": "moment",
+       "text": "Curl’d was his hair, and as the gold it shone",
+       "cite": "(Chaucer, Miller's Tale)",
+       "short": "Curl’d was his"
+      },
+      {
+       "type": "moment",
+       "text": "Her mouth was sweet as braket, or as methe",
+       "cite": "(Chaucer, Miller's Tale)",
+       "short": "Her mouth was"
+      },
+      {
+       "type": "moment",
+       "text": "And as an angel heavenly she sung",
+       "cite": "(Chaucer, Knight's Tale)",
+       "short": "And as an"
+      },
+      {
+       "type": "moment",
+       "text": "With Paule’s windows carven on his shoes",
+       "cite": "(Chaucer, Miller's Tale)",
+       "short": "With Paule’s"
+      }
+     ]
+    }
+   ],
+   "week": 2,
+   "lesson": 2,
+   "ftitle": "The Miller Breaks"
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Word Study",
+     "folder": "Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "chivalry",
+       "pos": "noun",
+       "text": "The medieval code of honor for knights (courage, loyalty, courtesy, service).",
+       "short": "chivalry"
+      },
+      {
+       "type": "word",
+       "label": "romance",
+       "pos": "noun (genre)",
+       "text": "A long adventure story of noble heroes, high love, and honor.",
+       "short": "romance"
+      },
+      {
+       "type": "word",
+       "label": "in medias res",
+       "pos": "Latin phrase",
+       "text": "Beginning a story “in the middle of things,” with the action already moving.",
+       "short": "in medias res"
+      },
+      {
+       "type": "word",
+       "label": "fabliau",
+       "pos": "noun (plural fabliaux)",
+       "text": "A short, comic, often crude medieval verse tale of ordinary people and trickery.",
+       "short": "fabliau"
+      },
+      {
+       "type": "word",
+       "label": "parody",
+       "pos": "noun",
+       "text": "A mocking imitation of another work’s style or form.",
+       "short": "parody"
+      },
+      {
+       "type": "word",
+       "label": "register",
+       "pos": "noun",
+       "text": "The level of formality of a speaker’s language.",
+       "short": "register"
+      },
+      {
+       "type": "word",
+       "label": "diction",
+       "pos": "noun",
+       "text": "The writer’s choice of words.",
+       "short": "diction"
+      },
+      {
+       "type": "word",
+       "label": "adversity",
+       "pos": "noun",
+       "text": "A state of hardship or affliction; misfortune.",
+       "short": "adversity"
+      },
+      {
+       "type": "word",
+       "label": "astrology",
+       "pos": "noun",
+       "text": "The study of the positions and motions of celestial bodies in the belief that they have an influence on the course of natural earthly occurrences and human affairs.",
+       "short": "astrology"
+      },
+      {
+       "type": "word",
+       "label": "conqueror",
+       "pos": "noun",
+       "text": "One who gains control of or subdues by military force.",
+       "short": "conqueror"
+      }
+     ]
+    }
+   ],
+   "week": 2,
+   "lesson": 3,
+   "ftitle": "The Writer's Desk"
+  },
+  {
+   "page": "w2-lesson4-athens-and-oxford.html",
+   "title": "Athens and Oxford",
+   "activities": [
+    {
+     "name": "Athens and Oxford",
+     "folder": "Walk",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The road to Athens",
+       "short": "Road"
+      },
+      {
+       "type": "sign",
+       "label": "The tower window",
+       "short": "Tower"
+      },
+      {
+       "type": "sign",
+       "label": "The garden",
+       "short": "Garden"
+      },
+      {
+       "type": "sign",
+       "label": "The Miller breaks in",
+       "short": "Miller"
+      },
+      {
+       "type": "sign",
+       "label": "The carpenter’s house",
+       "short": "House"
+      },
+      {
+       "type": "passage",
+       "place": "The road to Athens",
+       "paras": [
+        "This Duke, of whom I make mentioun,",
+        "When he was come almost unto the town,",
+        "In all his weal, and in his moste pride,",
+        "He was ware, as he cast his eye aside,",
+        "Where that there kneeled in the highe way",
+        "A company of ladies, tway and tway,",
+        "Each after other, clad in clothes black:"
+       ],
+       "verse": true,
+       "cite": "From the selection: Theseus rides home; two knights are taken",
+       "tale": "(Chaucer, Knight's Tale)",
+       "short": "Road"
+      },
+      {
+       "type": "passage",
+       "place": "The road to Athens",
+       "paras": [
+        "Nought grieveth us your glory and your honour;",
+        "But we beseechen mercy and succour.",
+        "Have mercy on our woe and our distress;",
+        "Some drop of pity, through thy gentleness,",
+        "Upon us wretched women let now fall."
+       ],
+       "verse": true,
+       "cite": "From the selection: Theseus rides home; two knights are taken",
+       "tale": "(Chaucer, Knight's Tale)",
+       "short": "Road"
+      },
+      {
+       "type": "passage",
+       "place": "The tower window",
+       "paras": [
+        "And so befell, by aventure or cas,",
+        "That through a window thick of many a bar",
+        "Of iron great, and square as any spar,",
+        "He cast his eyes upon Emelia,",
+        "And therewithal he blent and cried, Ah!",
+        "As though he stungen were unto the heart."
+       ],
+       "verse": true,
+       "cite": "From the selection: The garden below the tower",
+       "tale": "(Chaucer, Knight's Tale)",
+       "short": "Tower"
+      },
+      {
+       "type": "passage",
+       "place": "The garden",
+       "paras": [
+        "Y-clothed was she fresh for to devise;",
+        "Her yellow hair was braided in a tress,",
+        "Behind her back, a yarde long I guess.",
+        "And in the garden at the sun uprist",
+        "She walketh up and down where as her list.",
+        "She gathereth flowers, party white and red,",
+        "To make a sotel garland for her head,",
+        "And as an angel heavenly she sung."
+       ],
+       "verse": true,
+       "cite": "From the selection: The garden below the tower",
+       "tale": "(Chaucer, Knight's Tale)",
+       "short": "Garden"
+      },
+      {
+       "type": "passage",
+       "place": "The Miller breaks in",
+       "paras": [
+        "The Miller that fordrunken was all pale,",
+        "So that unnethes upon his horse he sat,",
+        "He would avalen neither hood nor hat,",
+        "Nor abide no man for his courtesy,",
+        "But in Pilate’s voice he gan to cry,",
+        "And swore by armes, and by blood, and bones,",
+        "“I can a noble tale for the nones",
+        "With which I will now quite the Knighte’s tale.”"
+       ],
+       "verse": true,
+       "cite": "From the selection: The Miller breaks in",
+       "tale": "(Chaucer, Miller's Prologue)",
+       "short": "Miller"
+      },
+      {
+       "type": "passage",
+       "place": "The carpenter’s house",
+       "paras": [
+        "Whilom there was dwelling in Oxenford",
+        "A riche gnof, that guestes held to board,",
+        "And of his craft he was a carpenter."
+       ],
+       "verse": true,
+       "cite": "From the selection: The carpenter's house in Oxford",
+       "tale": "(Chaucer, Miller's Tale)",
+       "short": "House"
+      },
+      {
+       "type": "passage",
+       "place": "The carpenter’s house",
+       "paras": [
+        "This carpenter had wedded new a wife,",
+        "Which that he loved more than his life:",
+        "Of eighteen year, I guess, she was of age."
+       ],
+       "verse": true,
+       "cite": "From the selection: The carpenter's house in Oxford",
+       "tale": "(Chaucer, Miller's Tale)",
+       "short": "House"
+      }
+     ]
+    },
+    {
+     "name": "Two Tales, One Skeleton",
+     "folder": "Diagram",
+     "cards": [
+      {
+       "type": "sign",
+       "place": "The Knight’s Tale",
+       "label": "Opening situation",
+       "sub": "Two noble cousins, imprisoned by a duke, glimpse Emily from their tower",
+       "short": "Opening  Knight"
+      },
+      {
+       "type": "sign",
+       "place": "The Knight’s Tale",
+       "label": "Conflict",
+       "sub": "Sworn friends become rivals for Emily; honor forbids treachery",
+       "short": "Conflict Knight"
+      },
+      {
+       "type": "sign",
+       "place": "The Miller’s Tale",
+       "label": "Opening situation",
+       "sub": "An old carpenter, his young wife Alison, and a clever clerk boarding in their house",
+       "short": "Opening  Miller"
+      },
+      {
+       "type": "sign",
+       "place": "The Miller’s Tale",
+       "label": "Conflict",
+       "sub": "Two clerks scheme for Alison; cleverness, not honor, sets the rules",
+       "short": "Conflict Miller"
+      }
+     ]
+    },
+    {
+     "name": "Evidence on the Miller",
+     "folder": "Case File",
+     "cards": [
+      {
+       "type": "pair",
+       "label": "He will not wait for anyone.",
+       "parts": [
+        {
+         "k": "",
+         "line": "He would avalen neither hood nor hat"
+        }
+       ],
+       "cite": "(Chaucer, Miller's Prologue)",
+       "short": "Miller 1"
+      },
+      {
+       "type": "pair",
+       "label": "He says himself what is wrong with him.",
+       "parts": [
+        {
+         "k": "",
+         "line": "That I am drunk, I know it by my soun’"
+        }
+       ],
+       "cite": "(Chaucer, Miller's Prologue)",
+       "short": "Miller 2"
+      },
+      {
+       "type": "pair",
+       "label": "He will not give way to rank.",
+       "parts": [
+        {
+         "k": "",
+         "line": "For I will speak, or elles go my way!"
+        }
+       ],
+       "cite": "(Chaucer, Miller's Prologue)",
+       "short": "Miller 3"
+      },
+      {
+       "type": "pair",
+       "label": "He does things by force.",
+       "parts": [
+        {
+         "k": "",
+         "line": "There was no door, that he n’old heave off bar"
+        }
+       ],
+       "cite": "(Chaucer, General Prologue)",
+       "short": "Miller 4"
+      },
+      {
+       "type": "pair",
+       "label": "He is a talker and a joker.",
+       "parts": [
+        {
+         "k": "",
+         "line": "He was a jangler, and a goliardais"
+        }
+       ],
+       "cite": "(Chaucer, General Prologue)",
+       "short": "Miller 5"
+      },
+      {
+       "type": "pair",
+       "label": "He has a plan for what he says.",
+       "parts": [
+        {
+         "k": "",
+         "line": "With which I will now quite the Knighte’s tale"
+        }
+       ],
+       "cite": "(Chaucer, Miller's Prologue)",
+       "short": "Miller 6"
+      }
+     ]
+    }
+   ],
+   "week": 2,
+   "lesson": 4,
+   "ftitle": "Athens and Oxford"
+  },
+  {
+   "page": "w3-lesson1-the-flood-that-never-came.html",
+   "title": "The Flood That Never Came",
+   "activities": [
+    {
+     "name": "Portrait",
+     "folder": "Portraits",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "miller",
+       "label": "The Miller",
+       "credit": "The Ellesmere Chaucer, about 1400 to 1410. The Huntington Library, San Marino, California. Public domain.",
+       "alt": "The Miller",
+       "short": "The Miller"
+      }
+     ],
+     "verify": [
+      "The Ellesmere Chaucer"
+     ]
+    }
+   ],
+   "week": 3,
+   "lesson": 1,
+   "ftitle": "The Flood That"
+  },
+  {
+   "page": "w3-lesson2-the-cock-and-the-fox.html",
+   "title": "The Cock and the Fox",
+   "activities": [
+    {
+     "name": "Portrait",
+     "folder": "Portraits",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "nunspriest",
+       "label": "The Nun’s Priest",
+       "credit": "The Ellesmere Chaucer, about 1400 to 1410. The Huntington Library, San Marino, California. Public domain.",
+       "alt": "The Nun’s Priest",
+       "short": "The Nun’s Priest"
+      }
+     ],
+     "verify": [
+      "The Ellesmere Chaucer"
+     ]
+    }
+   ],
+   "week": 3,
+   "lesson": 2,
+   "ftitle": "The Cock and the"
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Word Study",
+     "folder": "Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "mock epic",
+       "pos": "noun",
+       "text": "A comic work that applies epic grandeur to a trivial subject.",
+       "short": "mock epic"
+      },
+      {
+       "type": "word",
+       "label": "beast fable",
+       "pos": "noun",
+       "text": "A story of talking animals that teaches a human lesson.",
+       "short": "beast fable"
+      },
+      {
+       "type": "word",
+       "label": "flattery",
+       "pos": "noun",
+       "text": "Excessive, insincere praise aimed at gaining something.",
+       "short": "flattery"
+      },
+      {
+       "type": "word",
+       "label": "comic relief",
+       "pos": "noun",
+       "text": "A humorous scene or figure that eases tension in a serious work.",
+       "short": "comic relief"
+      },
+      {
+       "type": "word",
+       "label": "moral",
+       "pos": "noun",
+       "text": "The lesson a story states or implies.",
+       "short": "moral"
+      },
+      {
+       "type": "word",
+       "label": "churl",
+       "pos": "noun",
+       "text": "A coarse, low-born person.",
+       "short": "churl"
+      },
+      {
+       "type": "word",
+       "label": "comeuppance",
+       "pos": "noun",
+       "text": "A deserved punishment or downfall.",
+       "short": "comeuppance"
+      },
+      {
+       "type": "word",
+       "label": "quite",
+       "pos": "verb, Middle English",
+       "text": "To pay back or answer.",
+       "short": "quite"
+      },
+      {
+       "type": "word",
+       "label": "anaphora",
+       "pos": "noun",
+       "text": "The deliberate repetition of the same word or phrase at the beginning of successive sentences, clauses, or lines.",
+       "short": "anaphora"
+      },
+      {
+       "type": "word",
+       "label": "vanity",
+       "pos": "noun",
+       "text": "Worthlessness, pointlessness, or futility.",
+       "short": "vanity"
+      }
+     ]
+    }
+   ],
+   "week": 3,
+   "lesson": 3,
+   "ftitle": "The Writer's Desk"
+  },
+  {
+   "page": "w3-lesson4-the-widows-yard.html",
+   "title": "The Widow's Yard",
+   "activities": [
+    {
+     "name": "The Widow’s Yard",
+     "folder": "Walk",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The cottage",
+       "short": "Cottage"
+      },
+      {
+       "type": "sign",
+       "label": "The hall and the perch",
+       "short": "Hall"
+      },
+      {
+       "type": "sign",
+       "label": "The yard at sunrise",
+       "short": "Sunrise"
+      },
+      {
+       "type": "sign",
+       "label": "The cabbage bed",
+       "short": "Cabbages"
+      },
+      {
+       "type": "sign",
+       "label": "The wood’s edge",
+       "short": "Wood"
+      },
+      {
+       "type": "passage",
+       "place": "The cottage",
+       "paras": [
+        "A poor widow, somedeal y-stept in age,",
+        "Was whilom dwelling in a poor cottage,",
+        "Beside a grove, standing in a dale.",
+        "This widow, of which I telle you my tale,",
+        "Since thilke day that she was last a wife,",
+        "In patience led a full simple life,",
+        "For little was her chattel and her rent."
+       ],
+       "verse": true,
+       "cite": "From the selection: The widow's yard and the dream",
+       "tale": "(Chaucer, Nun's Priest's Tale)",
+       "short": "Cottage",
+       "part": "1 of 2"
+      },
+      {
+       "type": "passage",
+       "place": "The cottage",
+       "paras": [
+        "By husbandry of such as God her sent,",
+        "She found herself, and eke her daughters two.",
+        "Three large sowes had she, and no mo’;",
+        "Three kine, and eke a sheep that highte Mall.",
+        "Full sooty was her bow’r, and eke her hall,",
+        "In which she ate full many a slender meal.",
+        "Of poignant sauce knew she never a deal.",
+        "No dainty morsel passed through her throat;",
+        "Her diet was accordant to her cote."
+       ],
+       "verse": true,
+       "cite": "From the selection: The widow's yard and the dream",
+       "tale": "(Chaucer, Nun's Priest's Tale)",
+       "short": "Cottage",
+       "part": "2 of 2"
+      },
+      {
+       "type": "passage",
+       "place": "The hall and the perch",
+       "paras": [
+        "And so befell, that in a dawening,",
+        "As Chanticleer among his wives all",
+        "Sat on his perche, that was in the hall,",
+        "And next him sat this faire Partelote,",
+        "This Chanticleer gan groanen in his throat,",
+        "As man that in his dream is dretched sore,",
+        "And when that Partelote thus heard him roar,",
+        "She was aghast, and saide, “Hearte dear,",
+        "What aileth you to groan in this mannere?",
+        "Ye be a very sleeper, fy for shame!”"
+       ],
+       "verse": true,
+       "cite": "From the selection: The widow's yard and the dream",
+       "tale": "(Chaucer, Nun's Priest's Tale)",
+       "short": "Hall",
+       "part": "1 of 2"
+      },
+      {
+       "type": "passage",
+       "place": "The hall and the perch",
+       "paras": [
+        "And he answer’d and saide thus; “Madame,",
+        "I pray you that ye take it not agrief;",
+        "By God, me mette I was in such mischief,",
+        "Right now, that yet mine heart is sore affright’.",
+        "Now God,” quoth he, “my sweven read aright",
+        "And keep my body out of foul prisoun.",
+        "Me mette, how that I roamed up and down",
+        "Within our yard, where as I saw a beast",
+        "Was like an hound, and would have made arrest",
+        "Upon my body, and would have had me dead."
+       ],
+       "verse": true,
+       "cite": "From the selection: The widow's yard and the dream",
+       "tale": "(Chaucer, Nun's Priest's Tale)",
+       "short": "Hall",
+       "part": "2 of 2"
+      },
+      {
+       "type": "passage",
+       "place": "The yard at sunrise",
+       "paras": [
+        "Befell that Chanticleer in all his pride,",
+        "His seven wives walking him beside,",
+        "Cast up his eyen to the brighte sun,",
+        "That in the sign of Taurus had y-run",
+        "Twenty degrees and one, and somewhat more;",
+        "He knew by kind, and by none other lore,",
+        "That it was prime, and crew with blissful steven."
+       ],
+       "verse": true,
+       "cite": "From the selection: The fox in the yard",
+       "tale": "(Chaucer, Nun's Priest's Tale)",
+       "short": "Sunrise",
+       "part": "1 of 2"
+      },
+      {
+       "type": "passage",
+       "place": "The yard at sunrise",
+       "paras": [
+        "“The sun,” he said, “is clomben up in heaven",
+        "Twenty degrees and one, and more y-wis.",
+        "Madame Partelote, my worlde’s bliss,",
+        "Hearken these blissful birdes how they sing,",
+        "And see the freshe flowers how they spring;",
+        "Full is mine heart of revel and solace.”",
+        "But suddenly him fell a sorrowful case;",
+        "For ever the latter end of joy is woe:"
+       ],
+       "verse": true,
+       "cite": "From the selection: The fox in the yard",
+       "tale": "(Chaucer, Nun's Priest's Tale)",
+       "short": "Sunrise",
+       "part": "2 of 2"
+      },
+      {
+       "type": "passage",
+       "place": "The cabbage bed",
+       "paras": [
+        "And so befell that, as he cast his eye",
+        "Among the wortes, on a butterfly,",
+        "He was ware of this fox that lay full low.",
+        "Nothing ne list him thenne for to crow,",
+        "But cried anon “Cock! cock!” and up he start,",
+        "As man that was affrayed in his heart."
+       ],
+       "verse": true,
+       "cite": "From the selection: The fox in the yard",
+       "tale": "(Chaucer, Nun's Priest's Tale)",
+       "short": "Cabbages",
+       "part": "1 of 2"
+      },
+      {
+       "type": "passage",
+       "place": "The cabbage bed",
+       "paras": [
+        "For naturally a beast desireth flee",
+        "From his contrary, if be may it see,",
+        "Though he ne’er erst had soon it with his eye",
+        "This Chanticleer, when he gan him espy,",
+        "He would have fled, but that the fox anon",
+        "Said, “Gentle Sir, alas! why will ye gon?",
+        "Be ye afraid of me that am your friend?",
+        "Now, certes, I were worse than any fiend,",
+        "If I to you would harm or villainy.",
+        "I am not come your counsel to espy."
+       ],
+       "verse": true,
+       "cite": "From the selection: The fox in the yard",
+       "tale": "(Chaucer, Nun's Priest's Tale)",
+       "short": "Cabbages",
+       "part": "2 of 2"
+      },
+      {
+       "type": "passage",
+       "place": "The wood’s edge",
+       "paras": [
+        "This cock, that lay upon the fox’s back,",
+        "In all his dread unto the fox he spake,",
+        "And saide, “Sir, if that I were as ye,",
+        "Yet would I say (as wisly God help me),",
+        "‘Turn ye again, ye proude churles all;",
+        "A very pestilence upon you fall."
+       ],
+       "verse": true,
+       "cite": "From the selection: The fox in the yard",
+       "tale": "(Chaucer, Nun's Priest's Tale)",
+       "short": "Wood",
+       "part": "1 of 2"
+      },
+      {
+       "type": "passage",
+       "place": "The wood’s edge",
+       "paras": [
+        "Now am I come unto the woode’s side,",
+        "Maugre your head, the cock shall here abide;",
+        "I will him eat, in faith, and that anon.’”",
+        "The fox answer’d, “In faith it shall be done:”",
+        "And, as he spake the word, all suddenly",
+        "The cock brake from his mouth deliverly,",
+        "And high upon a tree he flew anon."
+       ],
+       "verse": true,
+       "cite": "From the selection: The fox in the yard",
+       "tale": "(Chaucer, Nun's Priest's Tale)",
+       "short": "Wood",
+       "part": "2 of 2"
+      }
+     ]
+    },
+    {
+     "name": "Two Readings",
+     "folder": "Readings",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Reading one",
+       "sub": "Knowledge that does not change what you do is only decoration. Chanticleer’s learning was real, and it did not save him.",
+       "short": "Reading one"
+      },
+      {
+       "type": "sign",
+       "label": "Reading two",
+       "sub": "Pride can learn. Chanticleer finally uses his wits, and the rooster, one painful lesson wiser, refuses to sing with his eyes shut again.",
+       "short": "Reading two"
+      }
+     ]
+    },
+    {
+     "name": "Evidence from the tale",
+     "folder": "Case File",
+     "cards": [
+      {
+       "type": "pair",
+       "label": "He argues from books:",
+       "parts": [
+        {
+         "k": "",
+         "line": "By God, men may in olde bookes read"
+        }
+       ],
+       "cite": "(Chaucer, Nun's Priest's Tale)",
+       "short": "Moment 1"
+      },
+      {
+       "type": "pair",
+       "label": "His own wife’s beauty drives his fear away:",
+       "parts": [
+        {
+         "k": "",
+         "line": "Royal he was, he was no more afear’d;"
+        }
+       ],
+       "cite": "(Chaucer, Nun's Priest's Tale)",
+       "short": "Moment 2"
+      },
+      {
+       "type": "pair",
+       "label": "The praise works on him:",
+       "parts": [
+        {
+         "k": "",
+         "line": "So was he ravish’d with his flattery."
+        }
+       ],
+       "cite": "(Chaucer, Nun's Priest's Tale)",
+       "short": "Moment 3"
+      },
+      {
+       "type": "pair",
+       "label": "His wits work at last:",
+       "parts": [
+        {
+         "k": "",
+         "line": "The cock brake from his mouth deliverly,"
+        }
+       ],
+       "cite": "(Chaucer, Nun's Priest's Tale)",
+       "short": "Moment 4"
+      },
+      {
+       "type": "pair",
+       "label": "He will not be caught the same way again:",
+       "parts": [
+        {
+         "k": "",
+         "line": "If thou beguile me oftener than once."
+        }
+       ],
+       "cite": "(Chaucer, Nun's Priest's Tale)",
+       "short": "Moment 5"
+      }
+     ]
+    }
+   ],
+   "week": 3,
+   "lesson": 4,
+   "ftitle": "The Widow's Yard"
+  },
+  {
+   "page": "w4-lesson1-experience-and-authority.html",
+   "title": "Experience and Authority",
+   "activities": [
+    {
+     "name": "Portrait",
+     "folder": "Portraits",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "wife",
+       "label": "the Wife",
+       "credit": "The Ellesmere Chaucer, about 1400 to 1410. The Huntington Library, San Marino, California. Public domain.",
+       "alt": "the Wife",
+       "short": "the Wife"
+      }
+     ],
+     "verify": [
+      "The Ellesmere Chaucer"
+     ]
+    },
+    {
+     "name": "Two Grounds",
+     "folder": "Two Grounds",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Experience",
+       "short": "Experience"
+      },
+      {
+       "type": "sign",
+       "label": "Authority",
+       "short": "Authority"
+      },
+      {
+       "type": "moment",
+       "text": "Husbands at the church door have I had five",
+       "cite": "(Chaucer, Wife of Bath's Prologue)",
+       "short": "Husbands at"
+      },
+      {
+       "type": "moment",
+       "text": "I trow that he had wives more than one",
+       "cite": "(Chaucer, Wife of Bath's Prologue)",
+       "short": "I trow that"
+      },
+      {
+       "type": "moment",
+       "text": "God bade us for to wax and multiply",
+       "cite": "(Chaucer, Wife of Bath's Prologue)",
+       "short": "God bade us"
+      },
+      {
+       "type": "moment",
+       "text": "since I twelve year was of age",
+       "cite": "(Chaucer, Wife of Bath's Prologue)",
+       "short": "since I twelve"
+      },
+      {
+       "type": "moment",
+       "text": "I wot well Abraham was a holy man",
+       "cite": "(Chaucer, Wife of Bath's Prologue)",
+       "short": "I wot well"
+      },
+      {
+       "type": "moment",
+       "text": "But at the last, with muche care and woe / We fell accorded by ourselves two",
+       "cite": "(Chaucer, Wife of Bath's Prologue)",
+       "short": "But at the"
+      }
+     ]
+    }
+   ],
+   "week": 4,
+   "lesson": 1,
+   "ftitle": "Experience and"
+  },
+  {
+   "page": "w4-lesson2-what-women-most-desire.html",
+   "title": "What Women Most Desire",
+   "activities": [
+    {
+     "name": "The Road of the Tale",
+     "folder": "Road",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "1 · The sentence",
+       "short": "The sentence"
+      },
+      {
+       "type": "sign",
+       "label": "2 · The riddle",
+       "short": "The riddle"
+      },
+      {
+       "type": "sign",
+       "label": "3 · The bargain",
+       "short": "The bargain"
+      },
+      {
+       "type": "sign",
+       "label": "4 · The answer",
+       "short": "The answer"
+      },
+      {
+       "type": "sign",
+       "label": "5 · The choice",
+       "short": "The choice"
+      },
+      {
+       "type": "moment",
+       "text": "With manly voice, that all the court it heard",
+       "cite": "(Chaucer, Wife of Bath's Tale)",
+       "short": "With manly"
+      },
+      {
+       "type": "moment",
+       "text": "What thing is it that women most desiren",
+       "cite": "(Chaucer, Wife of Bath's Tale)",
+       "short": "What thing is"
+      },
+      {
+       "type": "moment",
+       "text": "Choose for yourself which may be most pleasance",
+       "cite": "(Chaucer, Wife of Bath's Tale)",
+       "short": "Choose for"
+      },
+      {
+       "type": "moment",
+       "text": "By course of law, and should have lost his head",
+       "cite": "(Chaucer, Wife of Bath's Tale)",
+       "short": "By course of"
+      },
+      {
+       "type": "moment",
+       "text": "Plight me thy troth here in mine hand",
+       "cite": "(Chaucer, Wife of Bath's Tale)",
+       "short": "Plight me thy"
+      }
+     ]
+    }
+   ],
+   "week": 4,
+   "lesson": 2,
+   "ftitle": "What Women Most"
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Word Study",
+     "folder": "Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "rhetoric",
+       "pos": "noun",
+       "text": "The art of persuasion: the deliberate choices a speaker makes to move an audience.",
+       "short": "rhetoric"
+      },
+      {
+       "type": "word",
+       "label": "auctoritee",
+       "pos": "noun",
+       "text": "Authority: the settled wisdom of books, scripture, and learned men.",
+       "short": "auctoritee"
+      },
+      {
+       "type": "word",
+       "label": "sovereignty",
+       "pos": "noun",
+       "text": "Supreme power or self-rule; the right to decide for oneself.",
+       "short": "sovereignty"
+      },
+      {
+       "type": "word",
+       "label": "gentilesse",
+       "pos": "noun",
+       "text": "Gentility: true nobility of character.",
+       "short": "gentilesse"
+      },
+      {
+       "type": "word",
+       "label": "trouthe",
+       "pos": "noun",
+       "text": "Faithfulness: a pledged word; keeping faith.",
+       "short": "trouthe"
+      },
+      {
+       "type": "word",
+       "label": "paradox",
+       "pos": "noun",
+       "text": "A statement that seems to contradict itself but, looked at closely, reveals a truth.",
+       "short": "paradox"
+      },
+      {
+       "type": "word",
+       "label": "precept",
+       "pos": "noun",
+       "text": "A rule or principle prescribing a particular course of action or conduct.",
+       "short": "precept"
+      },
+      {
+       "type": "word",
+       "label": "oppression",
+       "pos": "noun",
+       "text": "The action of oppressing; arbitrary and cruel exercise of power.",
+       "short": "oppression"
+      },
+      {
+       "type": "word",
+       "label": "villainy",
+       "pos": "noun",
+       "text": "Villainous conduct or action.",
+       "short": "villainy"
+      },
+      {
+       "type": "word",
+       "label": "governance",
+       "pos": "noun",
+       "text": "The action, manner, or power of governing.",
+       "short": "governance"
+      }
+     ]
+    }
+   ],
+   "week": 4,
+   "lesson": 3,
+   "ftitle": "The Writer's Desk"
+  },
+  {
+   "page": "w4-lesson4-king-arthurs-court.html",
+   "title": "King Arthur's Court",
+   "activities": [
+    {
+     "name": "King Arthur’s Court",
+     "folder": "Walk",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The queen’s court",
+       "short": "Queen"
+      },
+      {
+       "type": "sign",
+       "label": "The forest edge",
+       "short": "Forest"
+      },
+      {
+       "type": "sign",
+       "label": "The court again",
+       "short": "Answer"
+      },
+      {
+       "type": "sign",
+       "label": "The knight’s hall",
+       "short": "Hall"
+      },
+      {
+       "type": "passage",
+       "place": "The queen’s court",
+       "paras": [
+        "“Thou standest yet,” quoth she, “in such array,",
+        "That of thy life yet hast thou no surety;",
+        "I grant thee life, if thou canst tell to me",
+        "What thing is it that women most desiren:",
+        "Beware, and keep thy neck-bone from the iron",
+        "And if thou canst not tell it me anon,",
+        "Yet will I give thee leave for to gon",
+        "A twelvemonth and a day, to seek and lear",
+        "An answer suffisant in this mattere."
+       ],
+       "verse": true,
+       "cite": "From the selection: The crime, the riddle and the answer",
+       "tale": "(Chaucer, Wife of Bath's Tale)",
+       "short": "Queen"
+      },
+      {
+       "type": "passage",
+       "place": "The forest edge",
+       "paras": [
+        "My leve mother,” quoth this knight, “certain,",
+        "I am but dead, but if that I can sayn",
+        "What thing it is that women most desire:",
+        "Could ye me wiss, I would well quite your hire.”",
+        "“Plight me thy troth here in mine hand,” quoth she,",
+        "“The nexte thing that I require of thee",
+        "Thou shalt it do, if it be in thy might,",
+        "And I will tell it thee ere it be night.”",
+        "“Have here my trothe,” quoth the knight; “I grant.”"
+       ],
+       "verse": true,
+       "cite": "From the selection: The crime, the riddle and the answer",
+       "tale": "(Chaucer, Wife of Bath's Tale)",
+       "short": "Forest"
+      },
+      {
+       "type": "passage",
+       "place": "The court again",
+       "paras": [
+        "“My liege lady, generally,” quoth he,",
+        "“Women desire to have the sovereignty",
+        "As well over their husband as their love",
+        "And for to be in mast’ry him above.",
+        "This is your most desire, though ye me kill,",
+        "Do as you list, I am here at your will.”",
+        "In all the court there was no wife nor maid",
+        "Nor widow, that contraried what he said,",
+        "But said, he worthy was to have his life."
+       ],
+       "verse": true,
+       "cite": "From the selection: The crime, the riddle and the answer",
+       "tale": "(Chaucer, Wife of Bath's Tale)",
+       "short": "Answer"
+      },
+      {
+       "type": "passage",
+       "place": "The knight’s hall",
+       "paras": [
+        "For gentleness is but the renomee",
+        "Of thine ancestors, for their high bounte,",
+        "Which is a strange thing to thy person:",
+        "Thy gentleness cometh from God alone.",
+        "Then comes our very gentleness of grace;",
+        "It was no thing bequeath’d us with our place."
+       ],
+       "verse": true,
+       "cite": "From the selection: The wedding night and the choice",
+       "tale": "(Chaucer, Wife of Bath's Tale)",
+       "short": "Hall"
+      },
+      {
+       "type": "passage",
+       "place": "The knight’s hall",
+       "paras": [
+        "This knight adviseth him and sore he siketh,",
+        "But at the last he said in this mannere;",
+        "“My lady and my love, and wife so dear,",
+        "I put me in your wise governance,",
+        "Choose for yourself which may be most pleasance",
+        "And most honour to you and me also;",
+        "I do no force the whether of the two:",
+        "For as you liketh, it sufficeth me.”"
+       ],
+       "verse": true,
+       "cite": "From the selection: The wedding night and the choice",
+       "tale": "(Chaucer, Wife of Bath's Tale)",
+       "short": "Hall"
+      }
+     ]
+    },
+    {
+     "name": "Her Case, Laid Out",
+     "folder": "Argument",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Wife’s claim, to be tested",
+       "sub": "What women most desire is sovereignty, and a marriage where the wife rules is a happy one.",
+       "short": "Claim"
+      },
+      {
+       "type": "sign",
+       "label": "Appeals to experience",
+       "sub": "Three notes, one moment each: her five marriages, what each husband taught her, what “worked.”",
+       "short": "Experience"
+      },
+      {
+       "type": "sign",
+       "label": "Appeals to authority",
+       "sub": "Two notes, one moment each: places where she quotes scripture or the scholars (even to argue against them).",
+       "short": "Authority"
+      },
+      {
+       "type": "sign",
+       "label": "Does the case hold?",
+       "sub": "One sentence, your own voice.",
+       "short": "Verdict"
+      }
+     ]
+    }
+   ],
+   "week": 4,
+   "lesson": 4,
+   "ftitle": "King Arthur's"
+  },
+  {
+   "page": "w5-lesson1-the-pardoner-confesses.html",
+   "title": "The Pardoner Confesses",
+   "activities": [
+    {
+     "name": "Portrait",
+     "folder": "Portraits",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "ell",
+       "label": "The Pardoner",
+       "credit": "The Ellesmere Chaucer, about 1400 to 1410. The Huntington Library, San Marino, California. Public domain.",
+       "alt": "The Pardoner",
+       "short": "The Pardoner"
+      }
+     ],
+     "verify": [
+      "The Ellesmere Chaucer"
+     ]
+    },
+    {
+     "name": "What He Shows, What He Wants",
+     "folder": "Show and Want",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The pulpit: what he shows the people",
+       "short": "The pulpit"
+      },
+      {
+       "type": "sign",
+       "label": "The purse: what he tells the pilgrims he is after",
+       "short": "The purse what"
+      },
+      {
+       "type": "moment",
+       "text": "Bulles of popes, and of cardinales,",
+       "cite": "(Chaucer, Pardoner's Prologue)",
+       "short": "Bulles of"
+      },
+      {
+       "type": "moment",
+       "text": "in Latin I speak a wordes few,",
+       "cite": "(Chaucer, Pardoner's Prologue)",
+       "short": "in Latin I"
+      },
+      {
+       "type": "moment",
+       "text": "Then show I forth my longe crystal stones,",
+       "cite": "(Chaucer, Pardoner's Prologue)",
+       "short": "Then show I"
+      },
+      {
+       "type": "moment",
+       "text": "For mine intent is not but for to win,",
+       "cite": "(Chaucer, Pardoner's Prologue)",
+       "short": "For mine"
+      },
+      {
+       "type": "moment",
+       "text": "I will have money, wool, and cheese, and wheat,",
+       "cite": "(Chaucer, Pardoner's Prologue)",
+       "short": "I will have"
+      },
+      {
+       "type": "moment",
+       "text": "Which that I use, and that is avarice.",
+       "cite": "(Chaucer, Pardoner's Prologue)",
+       "short": "Which that I"
+      }
+     ]
+    }
+   ],
+   "week": 5,
+   "lesson": 1,
+   "ftitle": "The Pardoner"
+  },
+  {
+   "page": "w5-lesson2-three-rioters.html",
+   "title": "Three Rioters",
+   "activities": [
+    {
+     "name": "The Shape of an Exemplum",
+     "folder": "Exemplum",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "1. The tavern",
+       "short": "The tavern"
+      },
+      {
+       "type": "sign",
+       "label": "2. The old man",
+       "short": "The old man"
+      },
+      {
+       "type": "sign",
+       "label": "3. The gold",
+       "short": "The gold"
+      },
+      {
+       "type": "sign",
+       "label": "4. Death, found",
+       "short": "Death found"
+      },
+      {
+       "type": "moment",
+       "text": "There came a privy thief, men clepe Death,",
+       "cite": "(Chaucer, Pardoner's Tale)",
+       "short": "There came a"
+      },
+      {
+       "type": "moment",
+       "text": "turn up this crooked way,",
+       "cite": "(Chaucer, Pardoner's Tale)",
+       "short": "turn up this"
+      },
+      {
+       "type": "moment",
+       "text": "there they found / Of florins fine",
+       "cite": "(Chaucer, Pardoner's Tale)",
+       "short": "there they"
+      },
+      {
+       "type": "moment",
+       "text": "No longer as then after Death they sought;",
+       "cite": "(Chaucer, Pardoner's Tale)",
+       "short": "No longer as"
+      },
+      {
+       "type": "moment",
+       "text": "Thus ended be these homicides two,",
+       "cite": "(Chaucer, Pardoner's Tale)",
+       "short": "Thus ended be"
+      }
+     ]
+    }
+   ],
+   "week": 5,
+   "lesson": 2,
+   "ftitle": "Three Rioters"
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Word Study",
+     "folder": "Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "indulgence",
+       "pos": "noun",
+       "text": "An official pardon remitting the penalty for sin.",
+       "short": "indulgence"
+      },
+      {
+       "type": "word",
+       "label": "radix malorum",
+       "pos": "Latin phrase",
+       "text": "Latin for “the root of evils”; the Pardoner’s whole text is Radix malorum est cupiditas, “greed is the root of evil.”",
+       "short": "radix malorum"
+      },
+      {
+       "type": "word",
+       "label": "hypocrisy",
+       "pos": "noun",
+       "text": "Pretending to a virtue or belief one does not hold.",
+       "short": "hypocrisy"
+      },
+      {
+       "type": "word",
+       "label": "exemplum",
+       "pos": "noun",
+       "text": "A short story told to prove a moral.",
+       "short": "exemplum"
+      },
+      {
+       "type": "word",
+       "label": "frame narrative",
+       "pos": "noun",
+       "text": "A story that contains other stories; the outer story shapes how every inner tale is heard.",
+       "short": "frame narrative"
+      },
+      {
+       "type": "word",
+       "label": "synthesis",
+       "pos": "noun",
+       "text": "Combining separate ideas or texts into one new claim that none of them makes alone.",
+       "short": "synthesis"
+      },
+      {
+       "type": "word",
+       "label": "retraction",
+       "pos": "noun",
+       "text": "A formal taking-back of earlier words or works.",
+       "short": "retraction"
+      },
+      {
+       "type": "word",
+       "label": "avarice",
+       "pos": "noun",
+       "text": "Immoderate desire for wealth; cupidity.",
+       "short": "avarice"
+      },
+      {
+       "type": "word",
+       "label": "pestilence",
+       "pos": "noun",
+       "text": "A usually fatal epidemic disease, especially bubonic plague.",
+       "short": "pestilence"
+      },
+      {
+       "type": "word",
+       "label": "apothecary",
+       "pos": "noun",
+       "text": "One that prepares and sells drugs and other medicines; a pharmacist.",
+       "short": "apothecary"
+      }
+     ]
+    }
+   ],
+   "week": 5,
+   "lesson": 3,
+   "ftitle": "The Writer's Desk"
+  },
+  {
+   "page": "w5-lesson4-the-roads-end.html",
+   "title": "The Road's End",
+   "activities": [
+    {
+     "name": "The Road’s End",
+     "folder": "Walk",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The tavern",
+       "short": "Tavern"
+      },
+      {
+       "type": "sign",
+       "label": "The old man at the stile",
+       "short": "Old man"
+      },
+      {
+       "type": "sign",
+       "label": "The oak",
+       "short": "Oak"
+      },
+      {
+       "type": "sign",
+       "label": "Where the Knight makes peace",
+       "short": "Road"
+      },
+      {
+       "type": "sign",
+       "label": "The writer’s desk",
+       "short": "Desk"
+      },
+      {
+       "type": "passage",
+       "place": "The tavern",
+       "paras": [
+        "“Sir,” quoth the boy, “it needeth never a deal;",
+        "It was me told ere ye came here two hours;",
+        "He was, pardie, an old fellow of yours,",
+        "And suddenly he was y-slain to-night;",
+        "Fordrunk as he sat on his bench upright,",
+        "There came a privy thief, men clepe Death,",
+        "That in this country all the people slay’th,",
+        "And with his spear he smote his heart in two,",
+        "And went his way withoute wordes mo’."
+       ],
+       "verse": true,
+       "cite": "From the selection: The three rioters",
+       "tale": "(Chaucer, Pardoner's Tale)",
+       "short": "Tavern"
+      },
+      {
+       "type": "passage",
+       "place": "The tavern",
+       "paras": [
+        "Hearken, fellows, we three be alle ones:",
+        "Let each of us hold up his hand to other,",
+        "And each of us become the other’s brother,",
+        "And we will slay this false traitor Death;",
+        "He shall be slain, he that so many slay’th,",
+        "By Godde’s dignity, ere it be night.”"
+       ],
+       "verse": true,
+       "cite": "From the selection: The three rioters",
+       "tale": "(Chaucer, Pardoner's Tale)",
+       "short": "Tavern"
+      },
+      {
+       "type": "passage",
+       "place": "The old man at the stile",
+       "paras": [
+        "And Death, alas! he will not have my life.",
+        "Thus walk I like a resteless caitife,",
+        "And on the ground, which is my mother’s gate,",
+        "I knocke with my staff, early and late,",
+        "And say to her, ‘Leve mother, let me in.",
+        "Lo, how I wane, flesh, and blood, and skin;",
+        "Alas! when shall my bones be at rest?"
+       ],
+       "verse": true,
+       "cite": "From the selection: The three rioters",
+       "tale": "(Chaucer, Pardoner's Tale)",
+       "short": "Old man"
+      },
+      {
+       "type": "passage",
+       "place": "The old man at the stile",
+       "paras": [
+        "“Now, Sirs,” quoth he, “if it be you so lief",
+        "To finde Death, turn up this crooked way,",
+        "For in that grove I left him, by my fay,",
+        "Under a tree, and there he will abide;"
+       ],
+       "verse": true,
+       "cite": "From the selection: The three rioters",
+       "tale": "(Chaucer, Pardoner's Tale)",
+       "short": "Old man"
+      },
+      {
+       "type": "passage",
+       "place": "The oak",
+       "paras": [
+        "Till they came to the tree, and there they found",
+        "Of florins fine, of gold y-coined round,",
+        "Well nigh a seven bushels, as them thought.",
+        "No longer as then after Death they sought;",
+        "But each of them so glad was of the sight,",
+        "For that the florins were so fair and bright,",
+        "That down they sat them by the precious hoard."
+       ],
+       "verse": true,
+       "cite": "From the selection: The three rioters",
+       "tale": "(Chaucer, Pardoner's Tale)",
+       "short": "Oak"
+      },
+      {
+       "type": "passage",
+       "place": "Where the Knight makes peace",
+       "paras": [
+        "“Now,” quoth our Host, “I will no longer play",
+        "With thee, nor with none other angry man.”",
+        "But right anon the worthy Knight began",
+        "(When that he saw that all the people lough),",
+        "“No more of this, for it is right enough.",
+        "Sir Pardoner, be merry and glad of cheer;",
+        "And ye, Sir Host, that be to me so dear,",
+        "I pray you that ye kiss the Pardoner;",
+        "And, Pardoner, I pray thee draw thee ner,",
+        "And as we didde, let us laugh and play.”",
+        "Anon they kiss’d, and rode forth their way."
+       ],
+       "verse": true,
+       "cite": "From the selection: The sermon ends; the offer",
+       "tale": "(Chaucer, Pardoner's Tale)",
+       "short": "Road"
+      },
+      {
+       "type": "passage",
+       "place": "The writer’s desk",
+       "paras": [
+        "That each of you, to shorten with your way",
+        "In this voyage, shall tellen tales tway,",
+        "To Canterbury-ward, I mean it so,",
+        "And homeward he shall tellen other two,"
+       ],
+       "verse": true,
+       "cite": "From the selections: The Host's plan: a contest of tales and The prayer of Chaucer",
+       "tale": "(Chaucer, General Prologue)",
+       "short": "Desk"
+      },
+      {
+       "type": "passage",
+       "place": "The writer’s desk",
+       "paras": [
+        "Wherefore I beseech you meekly for the mercy of God that ye pray for me, that God have mercy on me and forgive me my guilts, and namely [specially] my translations and of inditing in worldly vanities, which I revoke in my Retractions, as is the Book of Troilus, the Book also of Fame, the Book of Twenty-five Ladies, the Book of the Duchess, the Book of Saint Valentine’s Day and of the Parliament of Birds, the Tales of Canter bury, all those that sounen unto sin,"
+       ],
+       "verse": false,
+       "cite": "From the selections: The Host's plan: a contest of tales and The prayer of Chaucer",
+       "tale": "(Chaucer, Retraction)",
+       "short": "Desk"
+      }
+     ]
+    },
+    {
+     "name": "The case file",
+     "folder": "Case File",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Knight.",
+       "sub": "He tells a high romance that fits him like armor.",
+       "short": "Teller 1"
+      },
+      {
+       "type": "sign",
+       "label": "The Miller.",
+       "sub": "He barges in with a fabliau that suits him just as well.",
+       "short": "Teller 2"
+      },
+      {
+       "type": "sign",
+       "label": "The Nun’s Priest.",
+       "sub": "He hides a sermon on pride inside a barnyard comedy.",
+       "short": "Teller 3"
+      },
+      {
+       "type": "sign",
+       "label": "The Wife of Bath.",
+       "sub": "She argues her own case for well over a hundred lines before her tale even starts.",
+       "short": "Teller 4"
+      },
+      {
+       "type": "sign",
+       "label": "The Pardoner.",
+       "sub": "He confesses his fraud, then preaches a true sermon anyway.",
+       "short": "Teller 5"
+      }
+     ]
+    }
+   ],
+   "week": 5,
+   "lesson": 4,
+   "ftitle": "The Road's End"
+  },
+  {
+   "page": "project-lesson1-plan-your-portrait.html",
+   "title": "Plan Your Portrait",
+   "activities": [
+    {
+     "name": "Your Five-Station Outline",
+     "folder": "Stations",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The working claim",
+       "short": "Claim"
+      },
+      {
+       "type": "sign",
+       "label": "Introduction and thesis",
+       "sub": "Introduce the pilgrim and the virtue; state the claim.",
+       "short": "Station 1"
+      },
+      {
+       "type": "sign",
+       "label": "Body paragraph 1",
+       "sub": "A portrait detail from the General Prologue.",
+       "short": "Station 2"
+      },
+      {
+       "type": "sign",
+       "label": "Body paragraph 2",
+       "sub": "A moment from the pilgrim’s tale (or how they tell it).",
+       "short": "Station 3"
+      },
+      {
+       "type": "sign",
+       "label": "Body paragraph 3",
+       "sub": "A third detail or moment that proves your claim.",
+       "short": "Station 4"
+      },
+      {
+       "type": "sign",
+       "label": "Counterargument and conclusion",
+       "sub": "The strongest reading against you, and your answer. Then what this pilgrim shows about human character.",
+       "short": "Station 5"
+      }
+     ]
+    },
+    {
+     "name": "The virtue",
+     "folder": "Virtues",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Courage",
+       "sub": "Doing what is right when it is hard or frightening.",
+       "short": "Courage"
+      },
+      {
+       "type": "sign",
+       "label": "Courtesy",
+       "sub": "Treating others with respect and good manners, whatever their rank.",
+       "short": "Courtesy"
+      },
+      {
+       "type": "sign",
+       "label": "Honesty",
+       "sub": "Telling the truth and acting without deceit.",
+       "short": "Honesty"
+      },
+      {
+       "type": "sign",
+       "label": "Perseverance",
+       "sub": "Keeping on with what matters when it gets difficult.",
+       "short": "Perseverance"
+      },
+      {
+       "type": "sign",
+       "label": "Self-government",
+       "sub": "Ruling your own appetites and impulses.",
+       "short": "Self-government"
+      },
+      {
+       "type": "sign",
+       "label": "Service",
+       "sub": "Putting the needs of others ahead of your own comfort.",
+       "short": "Service"
+      },
+      {
+       "type": "sign",
+       "label": "Responsibility",
+       "sub": "Doing what you owe, and owning what you do.",
+       "short": "Responsibility"
+      }
+     ]
+    }
+   ],
+   "lesson": 1,
+   "heading": "Project · Lesson 1",
+   "folder": "Project/Lesson 1 - Plan"
+  }
+ ],
+ "note": "Ellesmere manuscript portraits, the signs and labels of the sorting activities, lines of Chaucer and walk passages word for word with their citation, and the Word Study words with their definitions. Nothing a page does not show; no AI pictures."
+}

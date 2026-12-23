@@ -1,0 +1,2134 @@
+{
+ "version": 1,
+ "module": "The Canterbury Tales",
+ "made": "2026-12-22",
+ "lessons": [
+  {
+   "page": "w1-lesson1-the-world-chaucer-walked-in.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "The World Chaucer Walked In",
+   "folder": "Week 1/Lesson 1 - The World Chaucer",
+   "combined": {
+    "path": "Week 1/Lesson 1 - The World Chaucer/Lesson 1 - all cards.pdf",
+    "bytes": 337986
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - The World Chaucer/Portraits/01 - Chaucer.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The World Chaucer/Portraits/01 - Chaucer.jpg",
+     "activity": "Portrait",
+     "label": "Chaucer painted as one of his own pilgrims.",
+     "bytes": 325592
+    },
+    {
+     "path": "Week 1/Lesson 1 - The World Chaucer/Estates/01 - Sign - First estate.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The World Chaucer/Estates/01 - Sign - First estate.jpg",
+     "activity": "The Three Estates",
+     "label": "First estate: those who pray",
+     "bytes": 18041
+    },
+    {
+     "path": "Week 1/Lesson 1 - The World Chaucer/Estates/02 - Sign - Second estate.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The World Chaucer/Estates/02 - Sign - Second estate.jpg",
+     "activity": "The Three Estates",
+     "label": "Second estate: those who fight",
+     "bytes": 18767
+    },
+    {
+     "path": "Week 1/Lesson 1 - The World Chaucer/Estates/03 - Sign - Third estate.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The World Chaucer/Estates/03 - Sign - Third estate.jpg",
+     "activity": "The Three Estates",
+     "label": "Third estate: those who work",
+     "bytes": 17711
+    },
+    {
+     "path": "Week 1/Lesson 1 - The World Chaucer/Estates/04 - Sign - The misfit.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The World Chaucer/Estates/04 - Sign - The misfit.jpg",
+     "activity": "The Three Estates",
+     "label": "The misfit spot",
+     "bytes": 17852
+    },
+    {
+     "path": "Week 1/Lesson 1 - The World Chaucer/Estates/05 - Sign - Prioress head.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The World Chaucer/Estates/05 - Sign - Prioress head.jpg",
+     "activity": "The Three Estates",
+     "label": "the Prioress, head of a convent",
+     "bytes": 18321
+    },
+    {
+     "path": "Week 1/Lesson 1 - The World Chaucer/Estates/06 - Sign - Miller who.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The World Chaucer/Estates/06 - Sign - Miller who.jpg",
+     "activity": "The Three Estates",
+     "label": "the Miller, who grinds grain",
+     "bytes": 18635
+    },
+    {
+     "path": "Week 1/Lesson 1 - The World Chaucer/Estates/07 - Sign - Knight.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The World Chaucer/Estates/07 - Sign - Knight.jpg",
+     "activity": "The Three Estates",
+     "label": "the Knight",
+     "bytes": 17575
+    },
+    {
+     "path": "Week 1/Lesson 1 - The World Chaucer/Estates/08 - Sign - Pardoner who.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The World Chaucer/Estates/08 - Sign - Pardoner who.jpg",
+     "activity": "The Three Estates",
+     "label": "the Pardoner, who deals in Church pardons",
+     "bytes": 18652
+    },
+    {
+     "path": "Week 1/Lesson 1 - The World Chaucer/Estates/09 - Sign - Wife of Bath.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The World Chaucer/Estates/09 - Sign - Wife of Bath.jpg",
+     "activity": "The Three Estates",
+     "label": "the Wife of Bath, a prosperous businesswoman",
+     "bytes": 18942
+    },
+    {
+     "path": "Week 1/Lesson 1 - The World Chaucer/Estates/10 - Sign - Plowman.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The World Chaucer/Estates/10 - Sign - Plowman.jpg",
+     "activity": "The Three Estates",
+     "label": "the Plowman",
+     "bytes": 17664
+    },
+    {
+     "path": "Week 1/Lesson 1 - The World Chaucer/Estates/11 - Sign - Squire.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The World Chaucer/Estates/11 - Sign - Squire.jpg",
+     "activity": "The Three Estates",
+     "label": "the Squire, the Knight’s son",
+     "bytes": 18349
+    },
+    {
+     "path": "Week 1/Lesson 1 - The World Chaucer/Estates/12 - Sign - Monk.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The World Chaucer/Estates/12 - Sign - Monk.jpg",
+     "activity": "The Three Estates",
+     "label": "the Monk",
+     "bytes": 16844
+    },
+    {
+     "path": "Week 1/Lesson 1 - The World Chaucer/Estates/13 - Sign - merchant.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The World Chaucer/Estates/13 - Sign - merchant.jpg",
+     "activity": "The Three Estates",
+     "label": "a merchant",
+     "bytes": 17193
+    },
+    {
+     "path": "Week 1/Lesson 1 - The World Chaucer/Estates/14 - Sign - Cook.pdf",
+     "thumb": "th/Week 1/Lesson 1 - The World Chaucer/Estates/14 - Sign - Cook.jpg",
+     "activity": "The Three Estates",
+     "label": "the Cook",
+     "bytes": 16440
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-a-society-in-motion.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "A Society in Motion",
+   "folder": "Week 1/Lesson 2 - A Society in",
+   "combined": {
+    "path": "Week 1/Lesson 2 - A Society in/Lesson 2 - all cards.pdf",
+    "bytes": 2255106
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Portraits/01 - The Knight.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Portraits/01 - The Knight.jpg",
+     "activity": "Portraits",
+     "label": "The Knight",
+     "bytes": 395474
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Portraits/02 - The Prioress.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Portraits/02 - The Prioress.jpg",
+     "activity": "Portraits",
+     "label": "The Prioress",
+     "bytes": 252586
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Portraits/03 - The Monk.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Portraits/03 - The Monk.jpg",
+     "activity": "Portraits",
+     "label": "The Monk",
+     "bytes": 310650
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Portraits/04 - The Wife of Bath.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Portraits/04 - The Wife of Bath.jpg",
+     "activity": "Portraits",
+     "label": "The Wife of Bath",
+     "bytes": 115939
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Portraits/05 - The Parson.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Portraits/05 - The Parson.jpg",
+     "activity": "Portraits",
+     "label": "The Parson",
+     "bytes": 163603
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Portraits/06 - The Miller.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Portraits/06 - The Miller.jpg",
+     "activity": "Portraits",
+     "label": "The Miller",
+     "bytes": 821036
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Portraits/07 - The Pardoner.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Portraits/07 - The Pardoner.jpg",
+     "activity": "Portraits",
+     "label": "The Pardoner",
+     "bytes": 305231
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Which Portrait/01 - Line - Husbands at.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Which Portrait/01 - Line - Husbands at.jpg",
+     "activity": "Which Portrait?",
+     "label": "Husbands at the church door had she had five",
+     "bytes": 19797
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Which Portrait/02 - Line - And in a.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Which Portrait/02 - Line - And in a.jpg",
+     "activity": "Which Portrait?",
+     "label": "And in a glass he hadde pigge’s bones",
+     "bytes": 19842
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Which Portrait/03 - Line - Of fustian he.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Which Portrait/03 - Line - Of fustian he.jpg",
+     "activity": "Which Portrait?",
+     "label": "Of fustian he weared a gipon, / Alle besmotter’d with his habergeon",
+     "bytes": 21166
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Which Portrait/04 - Line - A wart and.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Which Portrait/04 - Line - A wart and.jpg",
+     "activity": "Which Portrait?",
+     "label": "A wart, and thereon stood a tuft of hairs",
+     "bytes": 20027
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Which Portrait/05 - Line - Greyhounds he.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Which Portrait/05 - Line - Greyhounds he.jpg",
+     "activity": "Which Portrait?",
+     "label": "Greyhounds he had as swift as fowl of flight",
+     "bytes": 20035
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Which Portrait/06 - Line - Upon his feet.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Which Portrait/06 - Line - Upon his feet.jpg",
+     "activity": "Which Portrait?",
+     "label": "Upon his feet, and in his hand a staff",
+     "bytes": 20298
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Which Portrait/07 - Line - She let no.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Which Portrait/07 - Line - She let no.jpg",
+     "activity": "Which Portrait?",
+     "label": "She let no morsel from her lippes fall",
+     "bytes": 20476
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Evidence/01 - Sign - Support.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Evidence/01 - Sign - Support.jpg",
+     "activity": "Does the Evidence Match the Verdict?",
+     "label": "Support matches the verdict",
+     "bytes": 20950
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Evidence/02 - Sign - Support.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Evidence/02 - Sign - Support.jpg",
+     "activity": "Does the Evidence Match the Verdict?",
+     "label": "Support undercuts the verdict",
+     "bytes": 20465
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Evidence/03 - Line - The Monk.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Evidence/03 - Line - The Monk.jpg",
+     "activity": "Does the Evidence Match the Verdict?",
+     "label": "The Monk.",
+     "bytes": 23723
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Evidence/04 - Line - The Knight.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Evidence/04 - Line - The Knight.jpg",
+     "activity": "Does the Evidence Match the Verdict?",
+     "label": "The Knight.",
+     "bytes": 23865
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Evidence/05 - Line - The Prioress.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Evidence/05 - Line - The Prioress.jpg",
+     "activity": "Does the Evidence Match the Verdict?",
+     "label": "The Prioress.",
+     "bytes": 22953
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Evidence/06 - Line - The Pardoner.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Evidence/06 - Line - The Pardoner.jpg",
+     "activity": "Does the Evidence Match the Verdict?",
+     "label": "The Pardoner.",
+     "bytes": 22982
+    },
+    {
+     "path": "Week 1/Lesson 2 - A Society in/Evidence/07 - Line - The Parson.pdf",
+     "thumb": "th/Week 1/Lesson 2 - A Society in/Evidence/07 - Line - The Parson.jpg",
+     "activity": "Does the Evidence Match the Verdict?",
+     "label": "The Parson.",
+     "bytes": 23953
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 1/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 1/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 36389
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/01 - Word - estates.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/01 - Word - estates.jpg",
+     "activity": "Word Study",
+     "label": "estates",
+     "bytes": 26367
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/02 - Word - pilgrimage.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/02 - Word - pilgrimage.jpg",
+     "activity": "Word Study",
+     "label": "pilgrimage",
+     "bytes": 26421
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/03 - Word - framing device.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/03 - Word - framing device.jpg",
+     "activity": "Word Study",
+     "label": "framing device",
+     "bytes": 26703
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/04 - Word - portrait.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/04 - Word - portrait.jpg",
+     "activity": "Word Study",
+     "label": "portrait",
+     "bytes": 27572
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/05 - Word - irony.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/05 - Word - irony.jpg",
+     "activity": "Word Study",
+     "label": "irony",
+     "bytes": 26991
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/06 - Word - satire.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/06 - Word - satire.jpg",
+     "activity": "Word Study",
+     "label": "satire",
+     "bytes": 27749
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/07 - Word - prioress.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/07 - Word - prioress.jpg",
+     "activity": "Word Study",
+     "label": "prioress",
+     "bytes": 26733
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/08 - Word - relic.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/08 - Word - relic.jpg",
+     "activity": "Word Study",
+     "label": "relic",
+     "bytes": 26054
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/09 - Word - couplet.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/09 - Word - couplet.jpg",
+     "activity": "Word Study",
+     "label": "couplet",
+     "bytes": 26299
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/10 - Word - gloss.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/10 - Word - gloss.jpg",
+     "activity": "Word Study",
+     "label": "gloss",
+     "bytes": 26567
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-the-tabard-inn.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "The Tabard Inn",
+   "folder": "Week 1/Lesson 4 - The Tabard Inn",
+   "combined": {
+    "path": "Week 1/Lesson 4 - The Tabard Inn/Lesson 4 - all cards.pdf",
+    "bytes": 43992
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Walk/01 - Sign - Yard.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Walk/01 - Sign - Yard.jpg",
+     "activity": "The Tabard Inn",
+     "label": "The yard in April",
+     "bytes": 18579
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Walk/02 - Sign - Knight.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Walk/02 - Sign - Knight.jpg",
+     "activity": "The Tabard Inn",
+     "label": "The Knight's corner",
+     "bytes": 19112
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Walk/03 - Sign - Table.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Walk/03 - Sign - Table.jpg",
+     "activity": "The Tabard Inn",
+     "label": "The Prioress's table",
+     "bytes": 18211
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Walk/04 - Sign - Miller.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Walk/04 - Sign - Miller.jpg",
+     "activity": "The Tabard Inn",
+     "label": "The Miller and the Pardoner",
+     "bytes": 18828
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Walk/05 - Sign - Chair.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Walk/05 - Sign - Chair.jpg",
+     "activity": "The Tabard Inn",
+     "label": "The Host's chair",
+     "bytes": 18235
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Walk/06 - Passage - Yard.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Walk/06 - Passage - Yard.jpg",
+     "activity": "The Tabard Inn",
+     "label": "The yard in April",
+     "bytes": 24616
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Walk/07 - Passage - Knight.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Walk/07 - Passage - Knight.jpg",
+     "activity": "The Tabard Inn",
+     "label": "The Knight's corner",
+     "bytes": 23881
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Walk/08 - Passage - Table.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Walk/08 - Passage - Table.jpg",
+     "activity": "The Tabard Inn",
+     "label": "The Prioress's table",
+     "bytes": 23511
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Walk/09 - Passage - Table.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Walk/09 - Passage - Table.jpg",
+     "activity": "The Tabard Inn",
+     "label": "The Prioress's table",
+     "bytes": 23240
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Walk/10 - Passage - Miller.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Walk/10 - Passage - Miller.jpg",
+     "activity": "The Tabard Inn",
+     "label": "The Miller and the Pardoner",
+     "bytes": 22849
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Walk/11 - Passage - Miller.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Walk/11 - Passage - Miller.jpg",
+     "activity": "The Tabard Inn",
+     "label": "The Miller and the Pardoner",
+     "bytes": 24032
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Walk/12 - Passage - Chair.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Walk/12 - Passage - Chair.jpg",
+     "activity": "The Tabard Inn",
+     "label": "The Host's chair",
+     "bytes": 23792
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Walk/13 - Passage - Chair.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Walk/13 - Passage - Chair.jpg",
+     "activity": "The Tabard Inn",
+     "label": "The Host's chair",
+     "bytes": 22871
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Irony/01 - Sign - case for praise.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Irony/01 - Sign - case for praise.jpg",
+     "activity": "The Irony in a Portrait",
+     "label": "The case for praise",
+     "bytes": 18971
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Irony/02 - Sign - case for irony.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Irony/02 - Sign - case for irony.jpg",
+     "activity": "The Irony in a Portrait",
+     "label": "The case for irony",
+     "bytes": 18584
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Irony/03 - Line - The Knight.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Irony/03 - Line - The Knight.jpg",
+     "activity": "The Irony in a Portrait",
+     "label": "The Knight",
+     "bytes": 20716
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Irony/04 - Line - The Prioress.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Irony/04 - Line - The Prioress.jpg",
+     "activity": "The Irony in a Portrait",
+     "label": "The Prioress",
+     "bytes": 20338
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Irony/05 - Line - The Wife of Bath.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Irony/05 - Line - The Wife of Bath.jpg",
+     "activity": "The Irony in a Portrait",
+     "label": "The Wife of Bath",
+     "bytes": 21048
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Irony/06 - Line - The Miller.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Irony/06 - Line - The Miller.jpg",
+     "activity": "The Irony in a Portrait",
+     "label": "The Miller",
+     "bytes": 21583
+    },
+    {
+     "path": "Week 1/Lesson 4 - The Tabard Inn/Irony/07 - Line - The Pardoner.pdf",
+     "thumb": "th/Week 1/Lesson 4 - The Tabard Inn/Irony/07 - Line - The Pardoner.jpg",
+     "activity": "The Irony in a Portrait",
+     "label": "The Pardoner",
+     "bytes": 20548
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-the-knights-tale.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "The Knight's Tale",
+   "folder": "Week 2/Lesson 1 - The Knight's Tale",
+   "combined": {
+    "path": "Week 2/Lesson 1 - The Knight's Tale/Lesson 1 - all cards.pdf",
+    "bytes": 407410
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - The Knight's Tale/Portraits/01 - The Knight.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Knight's Tale/Portraits/01 - The Knight.jpg",
+     "activity": "Portrait",
+     "label": "The Knight",
+     "bytes": 395453
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Knight's Tale/Romance/01 - Sign - Noble heroes.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Knight's Tale/Romance/01 - Sign - Noble heroes.jpg",
+     "activity": "The Frame of a Romance",
+     "label": "Noble heroes",
+     "bytes": 17621
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Knight's Tale/Romance/02 - Sign - Sworn.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Knight's Tale/Romance/02 - Sign - Sworn.jpg",
+     "activity": "The Frame of a Romance",
+     "label": "Sworn, idealized love",
+     "bytes": 19808
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Knight's Tale/Romance/03 - Sign - A code of.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Knight's Tale/Romance/03 - Sign - A code of.jpg",
+     "activity": "The Frame of a Romance",
+     "label": "A code of honor",
+     "bytes": 18559
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Knight's Tale/Romance/04 - Sign - Ceremony and.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Knight's Tale/Romance/04 - Sign - Ceremony and.jpg",
+     "activity": "The Frame of a Romance",
+     "label": "Ceremony and the gods",
+     "bytes": 18974
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Knight's Tale/Romance/05 - Sign - An orderly.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Knight's Tale/Romance/05 - Sign - An orderly.jpg",
+     "activity": "The Frame of a Romance",
+     "label": "An orderly world",
+     "bytes": 18480
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Knight's Tale/Romance/06 - Line - weren of the.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Knight's Tale/Romance/06 - Line - weren of the.jpg",
+     "activity": "The Frame of a Romance",
+     "label": "weren of the blood royal / Of Thebes",
+     "bytes": 20813
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Knight's Tale/Romance/07 - Line - To love my.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Knight's Tale/Romance/07 - Line - To love my.jpg",
+     "activity": "The Frame of a Romance",
+     "label": "To love my lady, whom I love and serve, / And ever shall, until mine hearte sterve",
+     "bytes": 21505
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Knight's Tale/Romance/08 - Line - Neither of us.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Knight's Tale/Romance/08 - Line - Neither of us.jpg",
+     "activity": "The Frame of a Romance",
+     "label": "Neither of us in love to hinder other",
+     "bytes": 20561
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Knight's Tale/Romance/09 - Line - Venus if it.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Knight's Tale/Romance/09 - Line - Venus if it.jpg",
+     "activity": "The Frame of a Romance",
+     "label": "Venus, if it be your will",
+     "bytes": 20738
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Knight's Tale/Romance/10 - Line - And swore his.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Knight's Tale/Romance/10 - Line - And swore his.jpg",
+     "activity": "The Frame of a Romance",
+     "label": "And swore his oath, as he was true knight",
+     "bytes": 20518
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Knight's Tale/Romance/11 - Line - I rede that.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Knight's Tale/Romance/11 - Line - I rede that.jpg",
+     "activity": "The Frame of a Romance",
+     "label": "I rede that we make of sorrows two / One perfect joye lasting evermo’",
+     "bytes": 22604
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-the-miller-breaks-in.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "The Miller Breaks In",
+   "folder": "Week 2/Lesson 2 - The Miller Breaks",
+   "combined": {
+    "path": "Week 2/Lesson 2 - The Miller Breaks/Lesson 2 - all cards.pdf",
+    "bytes": 838691
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Portraits/01 - The Miller.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Portraits/01 - The Miller.jpg",
+     "activity": "Portrait",
+     "label": "The Miller",
+     "bytes": 820513
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Two Tales/01 - Sign - Knight 1.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Two Tales/01 - Sign - Knight 1.jpg",
+     "activity": "Point by Point",
+     "label": "Two noble cousins, Palamon and Arcite",
+     "bytes": 18934
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Two Tales/02 - Sign - Knight 2.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Two Tales/02 - Sign - Knight 2.jpg",
+     "activity": "Point by Point",
+     "label": "Emily, worshiped from a tower window",
+     "bytes": 19144
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Two Tales/03 - Sign - Knight 3.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Two Tales/03 - Sign - Knight 3.jpg",
+     "activity": "Point by Point",
+     "label": "Theseus’s Athens and its great tower",
+     "bytes": 18474
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Two Tales/04 - Sign - Knight 4.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Two Tales/04 - Sign - Knight 4.jpg",
+     "activity": "Point by Point",
+     "label": "A love sworn and served: “To love my lady, whom I love and serve”",
+     "bytes": 19098
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Two Tales/05 - Sign - Knight 5.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Two Tales/05 - Sign - Knight 5.jpg",
+     "activity": "Point by Point",
+     "label": "A sworn oath between two cousins",
+     "bytes": 17682
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Two Tales/06 - Sign - Miller 1.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Two Tales/06 - Sign - Miller 1.jpg",
+     "activity": "Point by Point",
+     "label": "Two clerks, Nicholas and Absolon",
+     "bytes": 18252
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Two Tales/07 - Sign - Miller 2.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Two Tales/07 - Sign - Miller 2.jpg",
+     "activity": "Point by Point",
+     "label": "Alison, the carpenter’s young wife",
+     "bytes": 18958
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Two Tales/08 - Sign - Miller 3.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Two Tales/08 - Sign - Miller 3.jpg",
+     "activity": "Point by Point",
+     "label": "A carpenter’s boarding house in Oxford",
+     "bytes": 19439
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Two Tales/09 - Sign - Miller 4.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Two Tales/09 - Sign - Miller 4.jpg",
+     "activity": "Point by Point",
+     "label": "A serenade on the gitern, and gifts of mead and wafers",
+     "bytes": 18946
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Two Tales/10 - Sign - Miller 5.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Two Tales/10 - Sign - Miller 5.jpg",
+     "activity": "Point by Point",
+     "label": "A plan to trick the husband",
+     "bytes": 17676
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Lines/01 - Sign - Emily.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Lines/01 - Sign - Emily.jpg",
+     "activity": "Three Portraits",
+     "label": "Emily",
+     "bytes": 19093
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Lines/02 - Sign - Alison.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Lines/02 - Sign - Alison.jpg",
+     "activity": "Three Portraits",
+     "label": "Alison",
+     "bytes": 18123
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Lines/03 - Sign - Absolon.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Lines/03 - Sign - Absolon.jpg",
+     "activity": "Three Portraits",
+     "label": "Absolon",
+     "bytes": 18124
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Lines/04 - Line - fairer was to.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Lines/04 - Line - fairer was to.jpg",
+     "activity": "Three Portraits",
+     "label": "fairer was to seen / Than is the lily upon his stalke green",
+     "bytes": 20545
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Lines/05 - Line - As any weasel.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Lines/05 - Line - As any weasel.jpg",
+     "activity": "Three Portraits",
+     "label": "As any weasel her body gent and small",
+     "bytes": 20701
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Lines/06 - Line - Curl'd was his.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Lines/06 - Line - Curl'd was his.jpg",
+     "activity": "Three Portraits",
+     "label": "Curl’d was his hair, and as the gold it shone",
+     "bytes": 20407
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Lines/07 - Line - Her mouth was.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Lines/07 - Line - Her mouth was.jpg",
+     "activity": "Three Portraits",
+     "label": "Her mouth was sweet as braket, or as methe",
+     "bytes": 19791
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Lines/08 - Line - And as an.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Lines/08 - Line - And as an.jpg",
+     "activity": "Three Portraits",
+     "label": "And as an angel heavenly she sung",
+     "bytes": 19949
+    },
+    {
+     "path": "Week 2/Lesson 2 - The Miller Breaks/Lines/09 - Line - With Paule's.pdf",
+     "thumb": "th/Week 2/Lesson 2 - The Miller Breaks/Lines/09 - Line - With Paule's.jpg",
+     "activity": "Three Portraits",
+     "label": "With Paule’s windows carven on his shoes",
+     "bytes": 20153
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 2/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 2/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 41813
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/01 - Word - chivalry.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/01 - Word - chivalry.jpg",
+     "activity": "Word Study",
+     "label": "chivalry",
+     "bytes": 26924
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/02 - Word - romance.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/02 - Word - romance.jpg",
+     "activity": "Word Study",
+     "label": "romance",
+     "bytes": 28324
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/03 - Word - in medias res.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/03 - Word - in medias res.jpg",
+     "activity": "Word Study",
+     "label": "in medias res",
+     "bytes": 30200
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/04 - Word - fabliau.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/04 - Word - fabliau.jpg",
+     "activity": "Word Study",
+     "label": "fabliau",
+     "bytes": 29725
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/05 - Word - parody.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/05 - Word - parody.jpg",
+     "activity": "Word Study",
+     "label": "parody",
+     "bytes": 27631
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/06 - Word - register.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/06 - Word - register.jpg",
+     "activity": "Word Study",
+     "label": "register",
+     "bytes": 26408
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/07 - Word - diction.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/07 - Word - diction.jpg",
+     "activity": "Word Study",
+     "label": "diction",
+     "bytes": 25869
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/08 - Word - adversity.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/08 - Word - adversity.jpg",
+     "activity": "Word Study",
+     "label": "adversity",
+     "bytes": 26881
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/09 - Word - astrology.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/09 - Word - astrology.jpg",
+     "activity": "Word Study",
+     "label": "astrology",
+     "bytes": 26919
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/10 - Word - conqueror.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/10 - Word - conqueror.jpg",
+     "activity": "Word Study",
+     "label": "conqueror",
+     "bytes": 27059
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-athens-and-oxford.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "Athens and Oxford",
+   "folder": "Week 2/Lesson 4 - Athens and Oxford",
+   "combined": {
+    "path": "Week 2/Lesson 4 - Athens and Oxford/Lesson 4 - all cards.pdf",
+    "bytes": 46226
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Walk/01 - Sign - Road.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Walk/01 - Sign - Road.jpg",
+     "activity": "Athens and Oxford",
+     "label": "The road to Athens",
+     "bytes": 18889
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Walk/02 - Sign - Tower.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Walk/02 - Sign - Tower.jpg",
+     "activity": "Athens and Oxford",
+     "label": "The tower window",
+     "bytes": 19610
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Walk/03 - Sign - Garden.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Walk/03 - Sign - Garden.jpg",
+     "activity": "Athens and Oxford",
+     "label": "The garden",
+     "bytes": 19372
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Walk/04 - Sign - Miller.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Walk/04 - Sign - Miller.jpg",
+     "activity": "Athens and Oxford",
+     "label": "The Miller breaks in",
+     "bytes": 19117
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Walk/05 - Sign - House.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Walk/05 - Sign - House.jpg",
+     "activity": "Athens and Oxford",
+     "label": "The carpenter’s house",
+     "bytes": 19396
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Walk/06 - Passage - Road.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Walk/06 - Passage - Road.jpg",
+     "activity": "Athens and Oxford",
+     "label": "The road to Athens",
+     "bytes": 22830
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Walk/07 - Passage - Road.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Walk/07 - Passage - Road.jpg",
+     "activity": "Athens and Oxford",
+     "label": "The road to Athens",
+     "bytes": 23557
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Walk/08 - Passage - Tower.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Walk/08 - Passage - Tower.jpg",
+     "activity": "Athens and Oxford",
+     "label": "The tower window",
+     "bytes": 22995
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Walk/09 - Passage - Garden.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Walk/09 - Passage - Garden.jpg",
+     "activity": "Athens and Oxford",
+     "label": "The garden",
+     "bytes": 24028
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Walk/10 - Passage - Miller.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Walk/10 - Passage - Miller.jpg",
+     "activity": "Athens and Oxford",
+     "label": "The Miller breaks in",
+     "bytes": 24333
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Walk/11 - Passage - House.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Walk/11 - Passage - House.jpg",
+     "activity": "Athens and Oxford",
+     "label": "The carpenter’s house",
+     "bytes": 23251
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Walk/12 - Passage - House.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Walk/12 - Passage - House.jpg",
+     "activity": "Athens and Oxford",
+     "label": "The carpenter’s house",
+     "bytes": 23749
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Diagram/01 - Sign - Opening Knight.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Diagram/01 - Sign - Opening Knight.jpg",
+     "activity": "Two Tales, One Skeleton",
+     "label": "Opening situation",
+     "bytes": 21539
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Diagram/02 - Sign - Conflict Knight.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Diagram/02 - Sign - Conflict Knight.jpg",
+     "activity": "Two Tales, One Skeleton",
+     "label": "Conflict",
+     "bytes": 20681
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Diagram/03 - Sign - Opening Miller.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Diagram/03 - Sign - Opening Miller.jpg",
+     "activity": "Two Tales, One Skeleton",
+     "label": "Opening situation",
+     "bytes": 21011
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Diagram/04 - Sign - Conflict Miller.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Diagram/04 - Sign - Conflict Miller.jpg",
+     "activity": "Two Tales, One Skeleton",
+     "label": "Conflict",
+     "bytes": 20075
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Case File/01 - Line - Miller 1.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Case File/01 - Line - Miller 1.jpg",
+     "activity": "Evidence on the Miller",
+     "label": "He will not wait for anyone.",
+     "bytes": 21235
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Case File/02 - Line - Miller 2.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Case File/02 - Line - Miller 2.jpg",
+     "activity": "Evidence on the Miller",
+     "label": "He says himself what is wrong with him.",
+     "bytes": 21665
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Case File/03 - Line - Miller 3.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Case File/03 - Line - Miller 3.jpg",
+     "activity": "Evidence on the Miller",
+     "label": "He will not give way to rank.",
+     "bytes": 21875
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Case File/04 - Line - Miller 4.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Case File/04 - Line - Miller 4.jpg",
+     "activity": "Evidence on the Miller",
+     "label": "He does things by force.",
+     "bytes": 21656
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Case File/05 - Line - Miller 5.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Case File/05 - Line - Miller 5.jpg",
+     "activity": "Evidence on the Miller",
+     "label": "He is a talker and a joker.",
+     "bytes": 21170
+    },
+    {
+     "path": "Week 2/Lesson 4 - Athens and Oxford/Case File/06 - Line - Miller 6.pdf",
+     "thumb": "th/Week 2/Lesson 4 - Athens and Oxford/Case File/06 - Line - Miller 6.jpg",
+     "activity": "Evidence on the Miller",
+     "label": "He has a plan for what he says.",
+     "bytes": 21963
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-the-flood-that-never-came.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "The Flood That Never Came",
+   "folder": "Week 3/Lesson 1 - The Flood That",
+   "combined": {
+    "path": "Week 3/Lesson 1 - The Flood That/Lesson 1 - all cards.pdf",
+    "bytes": 820683
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 1 - The Flood That/Portraits/01 - The Miller.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Flood That/Portraits/01 - The Miller.jpg",
+     "activity": "Portrait",
+     "label": "The Miller",
+     "bytes": 820683
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-the-cock-and-the-fox.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "The Cock and the Fox",
+   "folder": "Week 3/Lesson 2 - The Cock and the",
+   "combined": {
+    "path": "Week 3/Lesson 2 - The Cock and the/Lesson 2 - all cards.pdf",
+    "bytes": 271679
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 2 - The Cock and the/Portraits/01 - The Nun's Priest.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Cock and the/Portraits/01 - The Nun's Priest.jpg",
+     "activity": "Portrait",
+     "label": "The Nun’s Priest",
+     "bytes": 271679
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 3/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 3/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 40628
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/01 - Word - mock epic.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/01 - Word - mock epic.jpg",
+     "activity": "Word Study",
+     "label": "mock epic",
+     "bytes": 27418
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/02 - Word - beast fable.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/02 - Word - beast fable.jpg",
+     "activity": "Word Study",
+     "label": "beast fable",
+     "bytes": 25899
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/03 - Word - flattery.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/03 - Word - flattery.jpg",
+     "activity": "Word Study",
+     "label": "flattery",
+     "bytes": 27615
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/04 - Word - comic relief.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/04 - Word - comic relief.jpg",
+     "activity": "Word Study",
+     "label": "comic relief",
+     "bytes": 26396
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/05 - Word - moral.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/05 - Word - moral.jpg",
+     "activity": "Word Study",
+     "label": "moral",
+     "bytes": 24856
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/06 - Word - churl.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/06 - Word - churl.jpg",
+     "activity": "Word Study",
+     "label": "churl",
+     "bytes": 25491
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/07 - Word - comeuppance.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/07 - Word - comeuppance.jpg",
+     "activity": "Word Study",
+     "label": "comeuppance",
+     "bytes": 26874
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/08 - Word - quite.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/08 - Word - quite.jpg",
+     "activity": "Word Study",
+     "label": "quite",
+     "bytes": 29133
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/09 - Word - anaphora.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/09 - Word - anaphora.jpg",
+     "activity": "Word Study",
+     "label": "anaphora",
+     "bytes": 27271
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/10 - Word - vanity.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/10 - Word - vanity.jpg",
+     "activity": "Word Study",
+     "label": "vanity",
+     "bytes": 25107
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-the-widows-yard.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "The Widow's Yard",
+   "folder": "Week 3/Lesson 4 - The Widow's Yard",
+   "combined": {
+    "path": "Week 3/Lesson 4 - The Widow's Yard/Lesson 4 - all cards.pdf",
+    "bytes": 48550
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Walk/01 - Sign - Cottage.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Walk/01 - Sign - Cottage.jpg",
+     "activity": "The Widow’s Yard",
+     "label": "The cottage",
+     "bytes": 19155
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Walk/02 - Sign - Hall.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Walk/02 - Sign - Hall.jpg",
+     "activity": "The Widow’s Yard",
+     "label": "The hall and the perch",
+     "bytes": 19401
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Walk/03 - Sign - Sunrise.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Walk/03 - Sign - Sunrise.jpg",
+     "activity": "The Widow’s Yard",
+     "label": "The yard at sunrise",
+     "bytes": 18982
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Walk/04 - Sign - Cabbages.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Walk/04 - Sign - Cabbages.jpg",
+     "activity": "The Widow’s Yard",
+     "label": "The cabbage bed",
+     "bytes": 19510
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Walk/05 - Sign - Wood.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Walk/05 - Sign - Wood.jpg",
+     "activity": "The Widow’s Yard",
+     "label": "The wood’s edge",
+     "bytes": 19767
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Walk/06 - Passage - Cottage.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Walk/06 - Passage - Cottage.jpg",
+     "activity": "The Widow’s Yard",
+     "label": "The cottage",
+     "bytes": 23619
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Walk/07 - Passage - Cottage.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Walk/07 - Passage - Cottage.jpg",
+     "activity": "The Widow’s Yard",
+     "label": "The cottage",
+     "bytes": 24110
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Walk/08 - Passage - Hall.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Walk/08 - Passage - Hall.jpg",
+     "activity": "The Widow’s Yard",
+     "label": "The hall and the perch",
+     "bytes": 25019
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Walk/09 - Passage - Hall.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Walk/09 - Passage - Hall.jpg",
+     "activity": "The Widow’s Yard",
+     "label": "The hall and the perch",
+     "bytes": 25446
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Walk/10 - Passage - Sunrise.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Walk/10 - Passage - Sunrise.jpg",
+     "activity": "The Widow’s Yard",
+     "label": "The yard at sunrise",
+     "bytes": 25224
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Walk/11 - Passage - Sunrise.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Walk/11 - Passage - Sunrise.jpg",
+     "activity": "The Widow’s Yard",
+     "label": "The yard at sunrise",
+     "bytes": 26248
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Walk/12 - Passage - Cabbages.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Walk/12 - Passage - Cabbages.jpg",
+     "activity": "The Widow’s Yard",
+     "label": "The cabbage bed",
+     "bytes": 23941
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Walk/13 - Passage - Cabbages.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Walk/13 - Passage - Cabbages.jpg",
+     "activity": "The Widow’s Yard",
+     "label": "The cabbage bed",
+     "bytes": 25033
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Walk/14 - Passage - Wood.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Walk/14 - Passage - Wood.jpg",
+     "activity": "The Widow’s Yard",
+     "label": "The wood’s edge",
+     "bytes": 24838
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Walk/15 - Passage - Wood.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Walk/15 - Passage - Wood.jpg",
+     "activity": "The Widow’s Yard",
+     "label": "The wood’s edge",
+     "bytes": 24756
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Readings/01 - Sign - Reading one.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Readings/01 - Sign - Reading one.jpg",
+     "activity": "Two Readings",
+     "label": "Reading one",
+     "bytes": 21674
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Readings/02 - Sign - Reading two.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Readings/02 - Sign - Reading two.jpg",
+     "activity": "Two Readings",
+     "label": "Reading two",
+     "bytes": 21299
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Case File/01 - Line - Moment 1.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Case File/01 - Line - Moment 1.jpg",
+     "activity": "Evidence from the tale",
+     "label": "He argues from books:",
+     "bytes": 22612
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Case File/02 - Line - Moment 2.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Case File/02 - Line - Moment 2.jpg",
+     "activity": "Evidence from the tale",
+     "label": "His own wife’s beauty drives his fear away:",
+     "bytes": 22500
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Case File/03 - Line - Moment 3.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Case File/03 - Line - Moment 3.jpg",
+     "activity": "Evidence from the tale",
+     "label": "The praise works on him:",
+     "bytes": 23104
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Case File/04 - Line - Moment 4.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Case File/04 - Line - Moment 4.jpg",
+     "activity": "Evidence from the tale",
+     "label": "His wits work at last:",
+     "bytes": 22155
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Widow's Yard/Case File/05 - Line - Moment 5.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Widow's Yard/Case File/05 - Line - Moment 5.jpg",
+     "activity": "Evidence from the tale",
+     "label": "He will not be caught the same way again:",
+     "bytes": 22071
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson1-experience-and-authority.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "Experience and Authority",
+   "folder": "Week 4/Lesson 1 - Experience and",
+   "combined": {
+    "path": "Week 4/Lesson 1 - Experience and/Lesson 1 - all cards.pdf",
+    "bytes": 722020
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 1 - Experience and/Portraits/01 - The Wife.pdf",
+     "thumb": "th/Week 4/Lesson 1 - Experience and/Portraits/01 - The Wife.jpg",
+     "activity": "Portrait",
+     "label": "the Wife",
+     "bytes": 712061
+    },
+    {
+     "path": "Week 4/Lesson 1 - Experience and/Two Grounds/01 - Sign - Experience.pdf",
+     "thumb": "th/Week 4/Lesson 1 - Experience and/Two Grounds/01 - Sign - Experience.jpg",
+     "activity": "Two Grounds",
+     "label": "Experience",
+     "bytes": 19095
+    },
+    {
+     "path": "Week 4/Lesson 1 - Experience and/Two Grounds/02 - Sign - Authority.pdf",
+     "thumb": "th/Week 4/Lesson 1 - Experience and/Two Grounds/02 - Sign - Authority.jpg",
+     "activity": "Two Grounds",
+     "label": "Authority",
+     "bytes": 17910
+    },
+    {
+     "path": "Week 4/Lesson 1 - Experience and/Two Grounds/03 - Line - Husbands at.pdf",
+     "thumb": "th/Week 4/Lesson 1 - Experience and/Two Grounds/03 - Line - Husbands at.jpg",
+     "activity": "Two Grounds",
+     "label": "Husbands at the church door have I had five",
+     "bytes": 21149
+    },
+    {
+     "path": "Week 4/Lesson 1 - Experience and/Two Grounds/04 - Line - I trow that.pdf",
+     "thumb": "th/Week 4/Lesson 1 - Experience and/Two Grounds/04 - Line - I trow that.jpg",
+     "activity": "Two Grounds",
+     "label": "I trow that he had wives more than one",
+     "bytes": 21788
+    },
+    {
+     "path": "Week 4/Lesson 1 - Experience and/Two Grounds/05 - Line - God bade us.pdf",
+     "thumb": "th/Week 4/Lesson 1 - Experience and/Two Grounds/05 - Line - God bade us.jpg",
+     "activity": "Two Grounds",
+     "label": "God bade us for to wax and multiply",
+     "bytes": 22158
+    },
+    {
+     "path": "Week 4/Lesson 1 - Experience and/Two Grounds/06 - Line - since I twelve.pdf",
+     "thumb": "th/Week 4/Lesson 1 - Experience and/Two Grounds/06 - Line - since I twelve.jpg",
+     "activity": "Two Grounds",
+     "label": "since I twelve year was of age",
+     "bytes": 20990
+    },
+    {
+     "path": "Week 4/Lesson 1 - Experience and/Two Grounds/07 - Line - I wot well.pdf",
+     "thumb": "th/Week 4/Lesson 1 - Experience and/Two Grounds/07 - Line - I wot well.jpg",
+     "activity": "Two Grounds",
+     "label": "I wot well Abraham was a holy man",
+     "bytes": 21527
+    },
+    {
+     "path": "Week 4/Lesson 1 - Experience and/Two Grounds/08 - Line - But at the.pdf",
+     "thumb": "th/Week 4/Lesson 1 - Experience and/Two Grounds/08 - Line - But at the.jpg",
+     "activity": "Two Grounds",
+     "label": "But at the last, with muche care and woe / We fell accorded by ourselves two",
+     "bytes": 21627
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson2-what-women-most-desire.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "What Women Most Desire",
+   "folder": "Week 4/Lesson 2 - What Women Most",
+   "combined": {
+    "path": "Week 4/Lesson 2 - What Women Most/Lesson 2 - all cards.pdf",
+    "bytes": 29892
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 2 - What Women Most/Road/01 - Sign - The sentence.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Women Most/Road/01 - Sign - The sentence.jpg",
+     "activity": "The Road of the Tale",
+     "label": "1 · The sentence",
+     "bytes": 17746
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Women Most/Road/02 - Sign - The riddle.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Women Most/Road/02 - Sign - The riddle.jpg",
+     "activity": "The Road of the Tale",
+     "label": "2 · The riddle",
+     "bytes": 17880
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Women Most/Road/03 - Sign - The bargain.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Women Most/Road/03 - Sign - The bargain.jpg",
+     "activity": "The Road of the Tale",
+     "label": "3 · The bargain",
+     "bytes": 18432
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Women Most/Road/04 - Sign - The answer.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Women Most/Road/04 - Sign - The answer.jpg",
+     "activity": "The Road of the Tale",
+     "label": "4 · The answer",
+     "bytes": 17742
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Women Most/Road/05 - Sign - The choice.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Women Most/Road/05 - Sign - The choice.jpg",
+     "activity": "The Road of the Tale",
+     "label": "5 · The choice",
+     "bytes": 18187
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Women Most/Road/06 - Line - With manly.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Women Most/Road/06 - Line - With manly.jpg",
+     "activity": "The Road of the Tale",
+     "label": "With manly voice, that all the court it heard",
+     "bytes": 20239
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Women Most/Road/07 - Line - What thing is.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Women Most/Road/07 - Line - What thing is.jpg",
+     "activity": "The Road of the Tale",
+     "label": "What thing is it that women most desiren",
+     "bytes": 20984
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Women Most/Road/08 - Line - Choose for.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Women Most/Road/08 - Line - Choose for.jpg",
+     "activity": "The Road of the Tale",
+     "label": "Choose for yourself which may be most pleasance",
+     "bytes": 20524
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Women Most/Road/09 - Line - By course of.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Women Most/Road/09 - Line - By course of.jpg",
+     "activity": "The Road of the Tale",
+     "label": "By course of law, and should have lost his head",
+     "bytes": 20264
+    },
+    {
+     "path": "Week 4/Lesson 2 - What Women Most/Road/10 - Line - Plight me thy.pdf",
+     "thumb": "th/Week 4/Lesson 2 - What Women Most/Road/10 - Line - Plight me thy.jpg",
+     "activity": "The Road of the Tale",
+     "label": "Plight me thy troth here in mine hand",
+     "bytes": 20739
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson3-writers-desk.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 4/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 4/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 37122
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/01 - Word - rhetoric.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/01 - Word - rhetoric.jpg",
+     "activity": "Word Study",
+     "label": "rhetoric",
+     "bytes": 26486
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/02 - Word - auctoritee.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/02 - Word - auctoritee.jpg",
+     "activity": "Word Study",
+     "label": "auctoritee",
+     "bytes": 27195
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/03 - Word - sovereignty.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/03 - Word - sovereignty.jpg",
+     "activity": "Word Study",
+     "label": "sovereignty",
+     "bytes": 27653
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/04 - Word - gentilesse.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/04 - Word - gentilesse.jpg",
+     "activity": "Word Study",
+     "label": "gentilesse",
+     "bytes": 25834
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/05 - Word - trouthe.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/05 - Word - trouthe.jpg",
+     "activity": "Word Study",
+     "label": "trouthe",
+     "bytes": 26926
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/06 - Word - paradox.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/06 - Word - paradox.jpg",
+     "activity": "Word Study",
+     "label": "paradox",
+     "bytes": 27348
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/07 - Word - precept.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/07 - Word - precept.jpg",
+     "activity": "Word Study",
+     "label": "precept",
+     "bytes": 26421
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/08 - Word - oppression.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/08 - Word - oppression.jpg",
+     "activity": "Word Study",
+     "label": "oppression",
+     "bytes": 27253
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/09 - Word - villainy.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/09 - Word - villainy.jpg",
+     "activity": "Word Study",
+     "label": "villainy",
+     "bytes": 25418
+    },
+    {
+     "path": "Week 4/Lesson 3 - The Writer's Desk/Words/10 - Word - governance.pdf",
+     "thumb": "th/Week 4/Lesson 3 - The Writer's Desk/Words/10 - Word - governance.jpg",
+     "activity": "Word Study",
+     "label": "governance",
+     "bytes": 27108
+    }
+   ]
+  },
+  {
+   "page": "w4-lesson4-king-arthurs-court.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "King Arthur's Court",
+   "folder": "Week 4/Lesson 4 - King Arthur's",
+   "combined": {
+    "path": "Week 4/Lesson 4 - King Arthur's/Lesson 4 - all cards.pdf",
+    "bytes": 37973
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 4 - King Arthur's/Walk/01 - Sign - Queen.pdf",
+     "thumb": "th/Week 4/Lesson 4 - King Arthur's/Walk/01 - Sign - Queen.jpg",
+     "activity": "King Arthur’s Court",
+     "label": "The queen’s court",
+     "bytes": 18935
+    },
+    {
+     "path": "Week 4/Lesson 4 - King Arthur's/Walk/02 - Sign - Forest.pdf",
+     "thumb": "th/Week 4/Lesson 4 - King Arthur's/Walk/02 - Sign - Forest.jpg",
+     "activity": "King Arthur’s Court",
+     "label": "The forest edge",
+     "bytes": 19433
+    },
+    {
+     "path": "Week 4/Lesson 4 - King Arthur's/Walk/03 - Sign - Answer.pdf",
+     "thumb": "th/Week 4/Lesson 4 - King Arthur's/Walk/03 - Sign - Answer.jpg",
+     "activity": "King Arthur’s Court",
+     "label": "The court again",
+     "bytes": 19260
+    },
+    {
+     "path": "Week 4/Lesson 4 - King Arthur's/Walk/04 - Sign - Hall.pdf",
+     "thumb": "th/Week 4/Lesson 4 - King Arthur's/Walk/04 - Sign - Hall.jpg",
+     "activity": "King Arthur’s Court",
+     "label": "The knight’s hall",
+     "bytes": 18996
+    },
+    {
+     "path": "Week 4/Lesson 4 - King Arthur's/Walk/05 - Passage - Queen.pdf",
+     "thumb": "th/Week 4/Lesson 4 - King Arthur's/Walk/05 - Passage - Queen.jpg",
+     "activity": "King Arthur’s Court",
+     "label": "The queen’s court",
+     "bytes": 24593
+    },
+    {
+     "path": "Week 4/Lesson 4 - King Arthur's/Walk/06 - Passage - Forest.pdf",
+     "thumb": "th/Week 4/Lesson 4 - King Arthur's/Walk/06 - Passage - Forest.jpg",
+     "activity": "King Arthur’s Court",
+     "label": "The forest edge",
+     "bytes": 24434
+    },
+    {
+     "path": "Week 4/Lesson 4 - King Arthur's/Walk/07 - Passage - Answer.pdf",
+     "thumb": "th/Week 4/Lesson 4 - King Arthur's/Walk/07 - Passage - Answer.jpg",
+     "activity": "King Arthur’s Court",
+     "label": "The court again",
+     "bytes": 23968
+    },
+    {
+     "path": "Week 4/Lesson 4 - King Arthur's/Walk/08 - Passage - Hall.pdf",
+     "thumb": "th/Week 4/Lesson 4 - King Arthur's/Walk/08 - Passage - Hall.jpg",
+     "activity": "King Arthur’s Court",
+     "label": "The knight’s hall",
+     "bytes": 23439
+    },
+    {
+     "path": "Week 4/Lesson 4 - King Arthur's/Walk/09 - Passage - Hall.pdf",
+     "thumb": "th/Week 4/Lesson 4 - King Arthur's/Walk/09 - Passage - Hall.jpg",
+     "activity": "King Arthur’s Court",
+     "label": "The knight’s hall",
+     "bytes": 23606
+    },
+    {
+     "path": "Week 4/Lesson 4 - King Arthur's/Argument/01 - Sign - Claim.pdf",
+     "thumb": "th/Week 4/Lesson 4 - King Arthur's/Argument/01 - Sign - Claim.jpg",
+     "activity": "Her Case, Laid Out",
+     "label": "The Wife’s claim, to be tested",
+     "bytes": 21516
+    },
+    {
+     "path": "Week 4/Lesson 4 - King Arthur's/Argument/02 - Sign - Experience.pdf",
+     "thumb": "th/Week 4/Lesson 4 - King Arthur's/Argument/02 - Sign - Experience.jpg",
+     "activity": "Her Case, Laid Out",
+     "label": "Appeals to experience",
+     "bytes": 22341
+    },
+    {
+     "path": "Week 4/Lesson 4 - King Arthur's/Argument/03 - Sign - Authority.pdf",
+     "thumb": "th/Week 4/Lesson 4 - King Arthur's/Argument/03 - Sign - Authority.jpg",
+     "activity": "Her Case, Laid Out",
+     "label": "Appeals to authority",
+     "bytes": 21508
+    },
+    {
+     "path": "Week 4/Lesson 4 - King Arthur's/Argument/04 - Sign - Verdict.pdf",
+     "thumb": "th/Week 4/Lesson 4 - King Arthur's/Argument/04 - Sign - Verdict.jpg",
+     "activity": "Her Case, Laid Out",
+     "label": "Does the case hold?",
+     "bytes": 19860
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson1-the-pardoner-confesses.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "The Pardoner Confesses",
+   "folder": "Week 5/Lesson 1 - The Pardoner",
+   "combined": {
+    "path": "Week 5/Lesson 1 - The Pardoner/Lesson 1 - all cards.pdf",
+    "bytes": 313656
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 1 - The Pardoner/Portraits/01 - The Pardoner.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Pardoner/Portraits/01 - The Pardoner.jpg",
+     "activity": "Portrait",
+     "label": "The Pardoner",
+     "bytes": 304460
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Pardoner/Show and Want/01 - Sign - The pulpit.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Pardoner/Show and Want/01 - Sign - The pulpit.jpg",
+     "activity": "What He Shows, What He Wants",
+     "label": "The pulpit: what he shows the people",
+     "bytes": 18637
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Pardoner/Show and Want/02 - Sign - The purse what.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Pardoner/Show and Want/02 - Sign - The purse what.jpg",
+     "activity": "What He Shows, What He Wants",
+     "label": "The purse: what he tells the pilgrims he is after",
+     "bytes": 19901
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Pardoner/Show and Want/03 - Line - Bulles of.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Pardoner/Show and Want/03 - Line - Bulles of.jpg",
+     "activity": "What He Shows, What He Wants",
+     "label": "Bulles of popes, and of cardinales,",
+     "bytes": 20580
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Pardoner/Show and Want/04 - Line - in Latin I.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Pardoner/Show and Want/04 - Line - in Latin I.jpg",
+     "activity": "What He Shows, What He Wants",
+     "label": "in Latin I speak a wordes few,",
+     "bytes": 20894
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Pardoner/Show and Want/05 - Line - Then show I.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Pardoner/Show and Want/05 - Line - Then show I.jpg",
+     "activity": "What He Shows, What He Wants",
+     "label": "Then show I forth my longe crystal stones,",
+     "bytes": 20753
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Pardoner/Show and Want/06 - Line - For mine.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Pardoner/Show and Want/06 - Line - For mine.jpg",
+     "activity": "What He Shows, What He Wants",
+     "label": "For mine intent is not but for to win,",
+     "bytes": 21051
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Pardoner/Show and Want/07 - Line - I will have.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Pardoner/Show and Want/07 - Line - I will have.jpg",
+     "activity": "What He Shows, What He Wants",
+     "label": "I will have money, wool, and cheese, and wheat,",
+     "bytes": 20963
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Pardoner/Show and Want/08 - Line - Which that I.pdf",
+     "thumb": "th/Week 5/Lesson 1 - The Pardoner/Show and Want/08 - Line - Which that I.jpg",
+     "activity": "What He Shows, What He Wants",
+     "label": "Which that I use, and that is avarice.",
+     "bytes": 19965
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson2-three-rioters.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "Three Rioters",
+   "folder": "Week 5/Lesson 2 - Three Rioters",
+   "combined": {
+    "path": "Week 5/Lesson 2 - Three Rioters/Lesson 2 - all cards.pdf",
+    "bytes": 30710
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 2 - Three Rioters/Exemplum/01 - Sign - The tavern.pdf",
+     "thumb": "th/Week 5/Lesson 2 - Three Rioters/Exemplum/01 - Sign - The tavern.jpg",
+     "activity": "The Shape of an Exemplum",
+     "label": "1. The tavern",
+     "bytes": 19527
+    },
+    {
+     "path": "Week 5/Lesson 2 - Three Rioters/Exemplum/02 - Sign - The old man.pdf",
+     "thumb": "th/Week 5/Lesson 2 - Three Rioters/Exemplum/02 - Sign - The old man.jpg",
+     "activity": "The Shape of an Exemplum",
+     "label": "2. The old man",
+     "bytes": 19904
+    },
+    {
+     "path": "Week 5/Lesson 2 - Three Rioters/Exemplum/03 - Sign - The gold.pdf",
+     "thumb": "th/Week 5/Lesson 2 - Three Rioters/Exemplum/03 - Sign - The gold.jpg",
+     "activity": "The Shape of an Exemplum",
+     "label": "3. The gold",
+     "bytes": 20388
+    },
+    {
+     "path": "Week 5/Lesson 2 - Three Rioters/Exemplum/04 - Sign - Death found.pdf",
+     "thumb": "th/Week 5/Lesson 2 - Three Rioters/Exemplum/04 - Sign - Death found.jpg",
+     "activity": "The Shape of an Exemplum",
+     "label": "4. Death, found",
+     "bytes": 20472
+    },
+    {
+     "path": "Week 5/Lesson 2 - Three Rioters/Exemplum/05 - Line - There came a.pdf",
+     "thumb": "th/Week 5/Lesson 2 - Three Rioters/Exemplum/05 - Line - There came a.jpg",
+     "activity": "The Shape of an Exemplum",
+     "label": "There came a privy thief, men clepe Death,",
+     "bytes": 22295
+    },
+    {
+     "path": "Week 5/Lesson 2 - Three Rioters/Exemplum/06 - Line - turn up this.pdf",
+     "thumb": "th/Week 5/Lesson 2 - Three Rioters/Exemplum/06 - Line - turn up this.jpg",
+     "activity": "The Shape of an Exemplum",
+     "label": "turn up this crooked way,",
+     "bytes": 21479
+    },
+    {
+     "path": "Week 5/Lesson 2 - Three Rioters/Exemplum/07 - Line - there they.pdf",
+     "thumb": "th/Week 5/Lesson 2 - Three Rioters/Exemplum/07 - Line - there they.jpg",
+     "activity": "The Shape of an Exemplum",
+     "label": "there they found / Of florins fine",
+     "bytes": 20896
+    },
+    {
+     "path": "Week 5/Lesson 2 - Three Rioters/Exemplum/08 - Line - No longer as.pdf",
+     "thumb": "th/Week 5/Lesson 2 - Three Rioters/Exemplum/08 - Line - No longer as.jpg",
+     "activity": "The Shape of an Exemplum",
+     "label": "No longer as then after Death they sought;",
+     "bytes": 21643
+    },
+    {
+     "path": "Week 5/Lesson 2 - Three Rioters/Exemplum/09 - Line - Thus ended be.pdf",
+     "thumb": "th/Week 5/Lesson 2 - Three Rioters/Exemplum/09 - Line - Thus ended be.jpg",
+     "activity": "The Shape of an Exemplum",
+     "label": "Thus ended be these homicides two,",
+     "bytes": 21558
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson3-writers-desk.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 5/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 5/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 40028
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/01 - Word - indulgence.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/01 - Word - indulgence.jpg",
+     "activity": "Word Study",
+     "label": "indulgence",
+     "bytes": 27035
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/02 - Word - radix malorum.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/02 - Word - radix malorum.jpg",
+     "activity": "Word Study",
+     "label": "radix malorum",
+     "bytes": 31289
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/03 - Word - hypocrisy.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/03 - Word - hypocrisy.jpg",
+     "activity": "Word Study",
+     "label": "hypocrisy",
+     "bytes": 26745
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/04 - Word - exemplum.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/04 - Word - exemplum.jpg",
+     "activity": "Word Study",
+     "label": "exemplum",
+     "bytes": 26479
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/05 - Word - frame narrative.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/05 - Word - frame narrative.jpg",
+     "activity": "Word Study",
+     "label": "frame narrative",
+     "bytes": 27592
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/06 - Word - synthesis.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/06 - Word - synthesis.jpg",
+     "activity": "Word Study",
+     "label": "synthesis",
+     "bytes": 27718
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/07 - Word - retraction.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/07 - Word - retraction.jpg",
+     "activity": "Word Study",
+     "label": "retraction",
+     "bytes": 27272
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/08 - Word - avarice.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/08 - Word - avarice.jpg",
+     "activity": "Word Study",
+     "label": "avarice",
+     "bytes": 27466
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/09 - Word - pestilence.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/09 - Word - pestilence.jpg",
+     "activity": "Word Study",
+     "label": "pestilence",
+     "bytes": 27210
+    },
+    {
+     "path": "Week 5/Lesson 3 - The Writer's Desk/Words/10 - Word - apothecary.pdf",
+     "thumb": "th/Week 5/Lesson 3 - The Writer's Desk/Words/10 - Word - apothecary.jpg",
+     "activity": "Word Study",
+     "label": "apothecary",
+     "bytes": 26639
+    }
+   ]
+  },
+  {
+   "page": "w5-lesson4-the-roads-end.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "The Road's End",
+   "folder": "Week 5/Lesson 4 - The Road's End",
+   "combined": {
+    "path": "Week 5/Lesson 4 - The Road's End/Lesson 4 - all cards.pdf",
+    "bytes": 42634
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Walk/01 - Sign - Tavern.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Walk/01 - Sign - Tavern.jpg",
+     "activity": "The Road’s End",
+     "label": "The tavern",
+     "bytes": 18326
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Walk/02 - Sign - Old man.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Walk/02 - Sign - Old man.jpg",
+     "activity": "The Road’s End",
+     "label": "The old man at the stile",
+     "bytes": 19153
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Walk/03 - Sign - Oak.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Walk/03 - Sign - Oak.jpg",
+     "activity": "The Road’s End",
+     "label": "The oak",
+     "bytes": 18063
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Walk/04 - Sign - Road.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Walk/04 - Sign - Road.jpg",
+     "activity": "The Road’s End",
+     "label": "Where the Knight makes peace",
+     "bytes": 20344
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Walk/05 - Sign - Desk.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Walk/05 - Sign - Desk.jpg",
+     "activity": "The Road’s End",
+     "label": "The writer’s desk",
+     "bytes": 19148
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Walk/06 - Passage - Tavern.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Walk/06 - Passage - Tavern.jpg",
+     "activity": "The Road’s End",
+     "label": "The tavern",
+     "bytes": 24182
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Walk/07 - Passage - Tavern.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Walk/07 - Passage - Tavern.jpg",
+     "activity": "The Road’s End",
+     "label": "The tavern",
+     "bytes": 23266
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Walk/08 - Passage - Old man.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Walk/08 - Passage - Old man.jpg",
+     "activity": "The Road’s End",
+     "label": "The old man at the stile",
+     "bytes": 23522
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Walk/09 - Passage - Old man.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Walk/09 - Passage - Old man.jpg",
+     "activity": "The Road’s End",
+     "label": "The old man at the stile",
+     "bytes": 24181
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Walk/10 - Passage - Oak.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Walk/10 - Passage - Oak.jpg",
+     "activity": "The Road’s End",
+     "label": "The oak",
+     "bytes": 22984
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Walk/11 - Passage - Road.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Walk/11 - Passage - Road.jpg",
+     "activity": "The Road’s End",
+     "label": "Where the Knight makes peace",
+     "bytes": 24798
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Walk/12 - Passage - Desk.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Walk/12 - Passage - Desk.jpg",
+     "activity": "The Road’s End",
+     "label": "The writer’s desk",
+     "bytes": 23266
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Walk/13 - Passage - Desk.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Walk/13 - Passage - Desk.jpg",
+     "activity": "The Road’s End",
+     "label": "The writer’s desk",
+     "bytes": 24060
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Case File/01 - Sign - Teller 1.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Case File/01 - Sign - Teller 1.jpg",
+     "activity": "The case file",
+     "label": "The Knight.",
+     "bytes": 19352
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Case File/02 - Sign - Teller 2.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Case File/02 - Sign - Teller 2.jpg",
+     "activity": "The case file",
+     "label": "The Miller.",
+     "bytes": 19828
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Case File/03 - Sign - Teller 3.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Case File/03 - Sign - Teller 3.jpg",
+     "activity": "The case file",
+     "label": "The Nun’s Priest.",
+     "bytes": 19709
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Case File/04 - Sign - Teller 4.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Case File/04 - Sign - Teller 4.jpg",
+     "activity": "The case file",
+     "label": "The Wife of Bath.",
+     "bytes": 20014
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Road's End/Case File/05 - Sign - Teller 5.pdf",
+     "thumb": "th/Week 5/Lesson 4 - The Road's End/Case File/05 - Sign - Teller 5.jpg",
+     "activity": "The case file",
+     "label": "The Pardoner.",
+     "bytes": 20099
+    }
+   ]
+  },
+  {
+   "page": "project-lesson1-plan-your-portrait.html",
+   "heading": "Project · Lesson 1",
+   "title": "Plan Your Portrait",
+   "folder": "Project/Lesson 1 - Plan",
+   "combined": {
+    "path": "Project/Lesson 1 - Plan/Lesson 1 - all cards.pdf",
+    "bytes": 34791
+   },
+   "files": [
+    {
+     "path": "Project/Lesson 1 - Plan/Stations/01 - Sign - Claim.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan/Stations/01 - Sign - Claim.jpg",
+     "activity": "Your Five-Station Outline",
+     "label": "The working claim",
+     "bytes": 20487
+    },
+    {
+     "path": "Project/Lesson 1 - Plan/Stations/02 - Sign - Station 1.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan/Stations/02 - Sign - Station 1.jpg",
+     "activity": "Your Five-Station Outline",
+     "label": "Introduction and thesis",
+     "bytes": 20870
+    },
+    {
+     "path": "Project/Lesson 1 - Plan/Stations/03 - Sign - Station 2.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan/Stations/03 - Sign - Station 2.jpg",
+     "activity": "Your Five-Station Outline",
+     "label": "Body paragraph 1",
+     "bytes": 21419
+    },
+    {
+     "path": "Project/Lesson 1 - Plan/Stations/04 - Sign - Station 3.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan/Stations/04 - Sign - Station 3.jpg",
+     "activity": "Your Five-Station Outline",
+     "label": "Body paragraph 2",
+     "bytes": 22377
+    },
+    {
+     "path": "Project/Lesson 1 - Plan/Stations/05 - Sign - Station 4.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan/Stations/05 - Sign - Station 4.jpg",
+     "activity": "Your Five-Station Outline",
+     "label": "Body paragraph 3",
+     "bytes": 21496
+    },
+    {
+     "path": "Project/Lesson 1 - Plan/Stations/06 - Sign - Station 5.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan/Stations/06 - Sign - Station 5.jpg",
+     "activity": "Your Five-Station Outline",
+     "label": "Counterargument and conclusion",
+     "bytes": 21113
+    },
+    {
+     "path": "Project/Lesson 1 - Plan/Virtues/01 - Sign - Courage.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan/Virtues/01 - Sign - Courage.jpg",
+     "activity": "The virtue",
+     "label": "Courage",
+     "bytes": 18750
+    },
+    {
+     "path": "Project/Lesson 1 - Plan/Virtues/02 - Sign - Courtesy.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan/Virtues/02 - Sign - Courtesy.jpg",
+     "activity": "The virtue",
+     "label": "Courtesy",
+     "bytes": 19842
+    },
+    {
+     "path": "Project/Lesson 1 - Plan/Virtues/03 - Sign - Honesty.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan/Virtues/03 - Sign - Honesty.jpg",
+     "activity": "The virtue",
+     "label": "Honesty",
+     "bytes": 18133
+    },
+    {
+     "path": "Project/Lesson 1 - Plan/Virtues/04 - Sign - Perseverance.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan/Virtues/04 - Sign - Perseverance.jpg",
+     "activity": "The virtue",
+     "label": "Perseverance",
+     "bytes": 19920
+    },
+    {
+     "path": "Project/Lesson 1 - Plan/Virtues/05 - Sign - Self-government.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan/Virtues/05 - Sign - Self-government.jpg",
+     "activity": "The virtue",
+     "label": "Self-government",
+     "bytes": 20058
+    },
+    {
+     "path": "Project/Lesson 1 - Plan/Virtues/06 - Sign - Service.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan/Virtues/06 - Sign - Service.jpg",
+     "activity": "The virtue",
+     "label": "Service",
+     "bytes": 19568
+    },
+    {
+     "path": "Project/Lesson 1 - Plan/Virtues/07 - Sign - Responsibility.pdf",
+     "thumb": "th/Project/Lesson 1 - Plan/Virtues/07 - Sign - Responsibility.jpg",
+     "activity": "The virtue",
+     "label": "Responsibility",
+     "bytes": 18987
+    }
+   ]
+  }
+ ]
+}
