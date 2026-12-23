@@ -1,0 +1,1293 @@
+{
+ "version": 1,
+ "module": "Shakespeare's Sonnets",
+ "made": "2026-12-22",
+ "lessons": [
+  {
+   "page": "w1-lesson1-fourteen-lines.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "Fourteen Lines",
+   "folder": "Week 1/Lesson 1 - Fourteen Lines",
+   "combined": {
+    "path": "Week 1/Lesson 1 - Fourteen Lines/Lesson 1 - all cards.pdf",
+    "bytes": 710824
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - Fourteen Lines/Title/01 - Sign - Fourteen Lin.pdf",
+     "thumb": "th/Week 1/Lesson 1 - Fourteen Lines/Title/01 - Sign - Fourteen Lin.jpg",
+     "activity": "Title",
+     "label": "Fourteen Lines",
+     "bytes": 17723
+    },
+    {
+     "path": "Week 1/Lesson 1 - Fourteen Lines/Header/01 - Header.pdf",
+     "thumb": "th/Week 1/Lesson 1 - Fourteen Lines/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "The bare oak frame of a small house being built beside a garden",
+     "bytes": 274654
+    },
+    {
+     "path": "Week 1/Lesson 1 - Fourteen Lines/Sonnet/01 - S18.pdf",
+     "thumb": "th/Week 1/Lesson 1 - Fourteen Lines/Sonnet/01 - S18.jpg",
+     "activity": "Read",
+     "label": "Sonnet 18",
+     "bytes": 25620
+    },
+    {
+     "path": "Week 1/Lesson 1 - Fourteen Lines/The Book of/01 - The title page.pdf",
+     "thumb": "th/Week 1/Lesson 1 - Fourteen Lines/The Book of/01 - The title page.jpg",
+     "activity": "The Book of 1609",
+     "label": "The title page of the 1609 book",
+     "bytes": 199394
+    },
+    {
+     "path": "Week 1/Lesson 1 - Fourteen Lines/Look at the/01 - A printed page.pdf",
+     "thumb": "th/Week 1/Lesson 1 - Fourteen Lines/Look at the/01 - A printed page.jpg",
+     "activity": "Look at the Page of 1609",
+     "label": "A printed page of 1609 with the number 18 above fourteen lines",
+     "bytes": 270950
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson2-summers-lease.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "Summer's Lease",
+   "folder": "Week 1/Lesson 2 - Summer's Lease",
+   "combined": {
+    "path": "Week 1/Lesson 2 - Summer's Lease/Lesson 2 - all cards.pdf",
+    "bytes": 433794
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - Summer's Lease/Title/01 - Sign - Summer's Lea.pdf",
+     "thumb": "th/Week 1/Lesson 2 - Summer's Lease/Title/01 - Sign - Summer's Lea.jpg",
+     "activity": "Title",
+     "label": "Summer’s Lease",
+     "bytes": 17909
+    },
+    {
+     "path": "Week 1/Lesson 2 - Summer's Lease/Header/01 - Header.pdf",
+     "thumb": "th/Week 1/Lesson 2 - Summer's Lease/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "Brass scales by a window, with white blossom in one pan and folded paper in the other",
+     "bytes": 188296
+    },
+    {
+     "path": "Week 1/Lesson 2 - Summer's Lease/Sonnet/01 - S18.pdf",
+     "thumb": "th/Week 1/Lesson 2 - Summer's Lease/Sonnet/01 - S18.jpg",
+     "activity": "Read",
+     "label": "Sonnet 18",
+     "bytes": 25620
+    },
+    {
+     "path": "Week 1/Lesson 2 - Summer's Lease/A Painted Park/01 - A painting of.pdf",
+     "thumb": "th/Week 1/Lesson 2 - Summer's Lease/A Painted Park/01 - A painting of.jpg",
+     "activity": "A Painted Park",
+     "label": "A painting of an English park under a cloudy sky",
+     "bytes": 245879
+    },
+    {
+     "path": "Week 1/Lesson 2 - Summer's Lease/The Case/01 - Sign - Left pan fau.pdf",
+     "thumb": "th/Week 1/Lesson 2 - Summer's Lease/The Case/01 - Sign - Left pan fau.jpg",
+     "activity": "The Case Against Summer",
+     "label": "Left pan: faults found",
+     "bytes": 18991
+    },
+    {
+     "path": "Week 1/Lesson 2 - Summer's Lease/The Case/02 - Sign - Right pan pr.pdf",
+     "thumb": "th/Week 1/Lesson 2 - Summer's Lease/The Case/02 - Sign - Right pan pr.jpg",
+     "activity": "The Case Against Summer",
+     "label": "Right pan: promises to the beloved",
+     "bytes": 19252
+    },
+    {
+     "path": "Week 1/Lesson 2 - Summer's Lease/The Case/03 - S18 line 10.pdf",
+     "thumb": "th/Week 1/Lesson 2 - Summer's Lease/The Case/03 - S18 line 10.jpg",
+     "activity": "The Case Against Summer",
+     "label": "Sonnet 18, line 10",
+     "bytes": 20598
+    },
+    {
+     "path": "Week 1/Lesson 2 - Summer's Lease/The Case/04 - S18 line 3.pdf",
+     "thumb": "th/Week 1/Lesson 2 - Summer's Lease/The Case/04 - S18 line 3.jpg",
+     "activity": "The Case Against Summer",
+     "label": "Sonnet 18, line 3",
+     "bytes": 21645
+    },
+    {
+     "path": "Week 1/Lesson 2 - Summer's Lease/The Case/05 - S18 line 6.pdf",
+     "thumb": "th/Week 1/Lesson 2 - Summer's Lease/The Case/05 - S18 line 6.jpg",
+     "activity": "The Case Against Summer",
+     "label": "Sonnet 18, line 6",
+     "bytes": 21160
+    },
+    {
+     "path": "Week 1/Lesson 2 - Summer's Lease/The Case/06 - S18 line 9.pdf",
+     "thumb": "th/Week 1/Lesson 2 - Summer's Lease/The Case/06 - S18 line 9.jpg",
+     "activity": "The Case Against Summer",
+     "label": "Sonnet 18, line 9",
+     "bytes": 21500
+    },
+    {
+     "path": "Week 1/Lesson 2 - Summer's Lease/The Case/07 - S18 line 8.pdf",
+     "thumb": "th/Week 1/Lesson 2 - Summer's Lease/The Case/07 - S18 line 8.jpg",
+     "activity": "The Case Against Summer",
+     "label": "Sonnet 18, line 8",
+     "bytes": 21379
+    },
+    {
+     "path": "Week 1/Lesson 2 - Summer's Lease/The Case/08 - S18 line 5.pdf",
+     "thumb": "th/Week 1/Lesson 2 - Summer's Lease/The Case/08 - S18 line 5.jpg",
+     "activity": "The Case Against Summer",
+     "label": "Sonnet 18, line 5",
+     "bytes": 20923
+    },
+    {
+     "path": "Week 1/Lesson 2 - Summer's Lease/The Case/09 - S18 line 11.pdf",
+     "thumb": "th/Week 1/Lesson 2 - Summer's Lease/The Case/09 - S18 line 11.jpg",
+     "activity": "The Case Against Summer",
+     "label": "Sonnet 18, line 11",
+     "bytes": 20624
+    },
+    {
+     "path": "Week 1/Lesson 2 - Summer's Lease/The Case/10 - S18 line 4.pdf",
+     "thumb": "th/Week 1/Lesson 2 - Summer's Lease/The Case/10 - S18 line 4.jpg",
+     "activity": "The Case Against Summer",
+     "label": "Sonnet 18, line 4",
+     "bytes": 20631
+    },
+    {
+     "path": "Week 1/Lesson 2 - Summer's Lease/The Case/11 - S18 line 7.pdf",
+     "thumb": "th/Week 1/Lesson 2 - Summer's Lease/The Case/11 - S18 line 7.jpg",
+     "activity": "The Case Against Summer",
+     "label": "Sonnet 18, line 7",
+     "bytes": 21214
+    },
+    {
+     "path": "Week 1/Lesson 2 - Summer's Lease/Ruling/01 - S18 lines 13-14.pdf",
+     "thumb": "th/Week 1/Lesson 2 - Summer's Lease/Ruling/01 - S18 lines 13-14.jpg",
+     "activity": "The Ruling",
+     "label": "Sonnet 18, lines 13-14",
+     "bytes": 21861
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 1/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 1/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 362068
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Title/01 - Sign - The Writer's.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Title/01 - Sign - The Writer's.jpg",
+     "activity": "Title",
+     "label": "The Writer’s Desk",
+     "bytes": 17684
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Header/01 - Header.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A quill, an ink pot and blank paper on an oak desk by an open window",
+     "bytes": 172050
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/The Appositive/01 - An engraving of.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/The Appositive/01 - An engraving of.jpg",
+     "activity": "The Appositive",
+     "label": "An engraving of a winged figure holding up a small sun",
+     "bytes": 186601
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/01 - Word - temperate.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/01 - Word - temperate.jpg",
+     "activity": "Eight Words",
+     "label": "temperate",
+     "bytes": 27749
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/02 - Word - lease.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/02 - Word - lease.jpg",
+     "activity": "Eight Words",
+     "label": "lease",
+     "bytes": 26547
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/03 - Word - complexion.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/03 - Word - complexion.jpg",
+     "activity": "Eight Words",
+     "label": "complexion",
+     "bytes": 26605
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/04 - Word - decline.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/04 - Word - decline.jpg",
+     "activity": "Eight Words",
+     "label": "decline",
+     "bytes": 25983
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/05 - Word - untrimmed.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/05 - Word - untrimmed.jpg",
+     "activity": "Eight Words",
+     "label": "untrimmed",
+     "bytes": 27458
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/06 - Word - eternal.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/06 - Word - eternal.jpg",
+     "activity": "Eight Words",
+     "label": "eternal",
+     "bytes": 26514
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/07 - Word - possession.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/07 - Word - possession.jpg",
+     "activity": "Eight Words",
+     "label": "possession",
+     "bytes": 24257
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Words/08 - Word - brag.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Words/08 - Word - brag.jpg",
+     "activity": "Eight Words",
+     "label": "brag",
+     "bytes": 26266
+    },
+    {
+     "path": "Week 1/Lesson 3 - The Writer's Desk/Say It Aloud/01 - S18 line 1.pdf",
+     "thumb": "th/Week 1/Lesson 3 - The Writer's Desk/Say It Aloud/01 - S18 line 1.jpg",
+     "activity": "Say It Aloud",
+     "label": "Sonnet 18, line 1",
+     "bytes": 20283
+    }
+   ]
+  },
+  {
+   "page": "w1-lesson4-a-summers-day.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "A Summer's Day",
+   "folder": "Week 1/Lesson 4 - A Summer's Day",
+   "combined": {
+    "path": "Week 1/Lesson 4 - A Summer's Day/Lesson 4 - all cards.pdf",
+    "bytes": 1812451
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 4 - A Summer's Day/Title/01 - Sign - A Summer's D.pdf",
+     "thumb": "th/Week 1/Lesson 4 - A Summer's Day/Title/01 - Sign - A Summer's D.jpg",
+     "activity": "Title",
+     "label": "A Summer’s Day",
+     "bytes": 18453
+    },
+    {
+     "path": "Week 1/Lesson 4 - A Summer's Day/Header/01 - Header.pdf",
+     "thumb": "th/Week 1/Lesson 4 - A Summer's Day/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A blossoming tree bent by the wind in a hedged garden, petals blowing loose",
+     "bytes": 318753
+    },
+    {
+     "path": "Week 1/Lesson 4 - A Summer's Day/A Poem Goes to/01 - A printing shop.pdf",
+     "thumb": "th/Week 1/Lesson 4 - A Summer's Day/A Poem Goes to/01 - A printing shop.jpg",
+     "activity": "A Poem Goes to the Press",
+     "label": "A printing shop, from a picture published in Antwerp about 1590: part of the left side",
+     "bytes": 454508
+    },
+    {
+     "path": "Week 1/Lesson 4 - A Summer's Day/A Poem Goes to/02 - The right side.pdf",
+     "thumb": "th/Week 1/Lesson 4 - A Summer's Day/A Poem Goes to/02 - The right side.jpg",
+     "activity": "A Poem Goes to the Press",
+     "label": "The right side of the same shop",
+     "bytes": 789920
+    },
+    {
+     "path": "Week 1/Lesson 4 - A Summer's Day/Walk/01 - Sign - The May orch.pdf",
+     "thumb": "th/Week 1/Lesson 4 - A Summer's Day/Walk/01 - Sign - The May orch.jpg",
+     "activity": "A Summer’s Day",
+     "label": "The May orchard",
+     "bytes": 20380
+    },
+    {
+     "path": "Week 1/Lesson 4 - A Summer's Day/Walk/02 - S18 lines 3-4.pdf",
+     "thumb": "th/Week 1/Lesson 4 - A Summer's Day/Walk/02 - S18 lines 3-4.jpg",
+     "activity": "A Summer’s Day",
+     "label": "Sonnet 18, lines 3-4",
+     "bytes": 22702
+    },
+    {
+     "path": "Week 1/Lesson 4 - A Summer's Day/Walk/03 - Sign - The noon fie.pdf",
+     "thumb": "th/Week 1/Lesson 4 - A Summer's Day/Walk/03 - Sign - The noon fie.jpg",
+     "activity": "A Summer’s Day",
+     "label": "The noon field",
+     "bytes": 19184
+    },
+    {
+     "path": "Week 1/Lesson 4 - A Summer's Day/Walk/04 - S18 lines 5-6.pdf",
+     "thumb": "th/Week 1/Lesson 4 - A Summer's Day/Walk/04 - S18 lines 5-6.jpg",
+     "activity": "A Summer’s Day",
+     "label": "Sonnet 18, lines 5-6",
+     "bytes": 22136
+    },
+    {
+     "path": "Week 1/Lesson 4 - A Summer's Day/Walk/05 - Sign - The shade.pdf",
+     "thumb": "th/Week 1/Lesson 4 - A Summer's Day/Walk/05 - Sign - The shade.jpg",
+     "activity": "A Summer’s Day",
+     "label": "The shade",
+     "bytes": 18872
+    },
+    {
+     "path": "Week 1/Lesson 4 - A Summer's Day/Walk/06 - S18 line 11.pdf",
+     "thumb": "th/Week 1/Lesson 4 - A Summer's Day/Walk/06 - S18 line 11.jpg",
+     "activity": "A Summer’s Day",
+     "label": "Sonnet 18, line 11",
+     "bytes": 18934
+    },
+    {
+     "path": "Week 1/Lesson 4 - A Summer's Day/Walk/07 - Sign - The printed.pdf",
+     "thumb": "th/Week 1/Lesson 4 - A Summer's Day/Walk/07 - Sign - The printed.jpg",
+     "activity": "A Summer’s Day",
+     "label": "The printed page",
+     "bytes": 19067
+    },
+    {
+     "path": "Week 1/Lesson 4 - A Summer's Day/Walk/08 - S18 lines 12-14.pdf",
+     "thumb": "th/Week 1/Lesson 4 - A Summer's Day/Walk/08 - S18 lines 12-14.jpg",
+     "activity": "A Summer’s Day",
+     "label": "Sonnet 18, lines 12-14",
+     "bytes": 23653
+    },
+    {
+     "path": "Week 1/Lesson 4 - A Summer's Day/Props/01 - Hawthorn.pdf",
+     "thumb": "th/Week 1/Lesson 4 - A Summer's Day/Props/01 - Hawthorn.jpg",
+     "activity": "A Summer’s Day",
+     "label": "The May orchard",
+     "bytes": 226155
+    },
+    {
+     "path": "Week 1/Lesson 4 - A Summer's Day/Props/02 - Sundial.pdf",
+     "thumb": "th/Week 1/Lesson 4 - A Summer's Day/Props/02 - Sundial.jpg",
+     "activity": "A Summer’s Day",
+     "label": "The noon field",
+     "bytes": 85930
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson1-the-lark-at-break-of-day.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "The Lark at Break of Day",
+   "folder": "Week 2/Lesson 1 - The Lark at Break",
+   "combined": {
+    "path": "Week 2/Lesson 1 - The Lark at Break/Lesson 1 - all cards.pdf",
+    "bytes": 1310325
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - The Lark at Break/Title/01 - Sign - The Lark at.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Lark at Break/Title/01 - Sign - The Lark at.jpg",
+     "activity": "Title",
+     "label": "The Lark at Break of Day",
+     "bytes": 18504
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Lark at Break/Header/01 - Header.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Lark at Break/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A small bird climbing high above a barley field at sunrise",
+     "bytes": 143542
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Lark at Break/Sonnet/01 - S29.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Lark at Break/Sonnet/01 - S29.jpg",
+     "activity": "Read",
+     "label": "Sonnet 29",
+     "bytes": 25640
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Lark at Break/The Page of/01 - The first two.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Lark at Break/The Page of/01 - The first two.jpg",
+     "activity": "The Page of 1609",
+     "label": "The first two lines of Sonnet 29 as printed in 1609",
+     "bytes": 89350
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Lark at Break/The Page of/02 - Twelve lines of.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Lark at Break/The Page of/02 - Twelve lines of.jpg",
+     "activity": "The Page of 1609",
+     "label": "Twelve lines of Sonnet 29 as printed in 1609",
+     "bytes": 213336
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Lark at Break/The Lark Lines/01 - Three lines of.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Lark at Break/The Lark Lines/01 - Three lines of.jpg",
+     "activity": "The Lark Lines",
+     "label": "Three lines of Sonnet 29 as printed in 1609",
+     "bytes": 62289
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Lark at Break/Two Pictures/01 - Engraving of a.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Lark at Break/Two Pictures/01 - Engraving of a.jpg",
+     "activity": "Two Pictures, Two Movements",
+     "label": "Engraving of a downcast winged figure",
+     "bytes": 281139
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Lark at Break/Two Pictures/02 - Etching of a.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Lark at Break/Two Pictures/02 - Etching of a.jpg",
+     "activity": "Two Pictures, Two Movements",
+     "label": "Etching of a person looking up at a small bird",
+     "bytes": 614878
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Lark at Break/Two Movements/01 - Sign - Answers bein.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Lark at Break/Two Movements/01 - Sign - Answers bein.jpg",
+     "activity": "Two Movements",
+     "label": "Answers being alone and out of favor",
+     "bytes": 18934
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Lark at Break/Two Movements/02 - Sign - Answers pray.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Lark at Break/Two Movements/02 - Sign - Answers pray.jpg",
+     "activity": "Two Movements",
+     "label": "Answers praying and cursing",
+     "bytes": 18691
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Lark at Break/Two Movements/03 - Sign - Answers want.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Lark at Break/Two Movements/03 - Sign - Answers want.jpg",
+     "activity": "Two Movements",
+     "label": "Answers wanting what others have",
+     "bytes": 17560
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Lark at Break/Two Movements/04 - Phrase - S29 line 13.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Lark at Break/Two Movements/04 - Phrase - S29 line 13.jpg",
+     "activity": "Two Movements",
+     "label": "Sonnet 29, line 13",
+     "bytes": 19895
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Lark at Break/Two Movements/05 - Phrase - S29 line 10.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Lark at Break/Two Movements/05 - Phrase - S29 line 10.jpg",
+     "activity": "Two Movements",
+     "label": "Sonnet 29, line 10",
+     "bytes": 18395
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Lark at Break/Two Movements/06 - Phrase - S29 line 12.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Lark at Break/Two Movements/06 - Phrase - S29 line 12.jpg",
+     "activity": "Two Movements",
+     "label": "Sonnet 29, line 12",
+     "bytes": 19149
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Lark at Break/Two Movements/07 - Phrase - S29 line 14.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Lark at Break/Two Movements/07 - Phrase - S29 line 14.jpg",
+     "activity": "Two Movements",
+     "label": "Sonnet 29, line 14",
+     "bytes": 20143
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Lark at Break/Two Movements/08 - Phrase - S29 line 13.pdf",
+     "thumb": "th/Week 2/Lesson 1 - The Lark at Break/Two Movements/08 - Phrase - S29 line 13.jpg",
+     "activity": "Two Movements",
+     "label": "Sonnet 29, line 13",
+     "bytes": 20787
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson2-nothing-like-the-sun.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "Nothing Like the Sun",
+   "folder": "Week 2/Lesson 2 - Nothing Like the",
+   "combined": {
+    "path": "Week 2/Lesson 2 - Nothing Like the/Lesson 2 - all cards.pdf",
+    "bytes": 594203
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2 - Nothing Like the/Title/01 - Sign - Nothing Like.pdf",
+     "thumb": "th/Week 2/Lesson 2 - Nothing Like the/Title/01 - Sign - Nothing Like.jpg",
+     "activity": "Title",
+     "label": "Nothing Like the Sun",
+     "bytes": 17435
+    },
+    {
+     "path": "Week 2/Lesson 2 - Nothing Like the/Header/01 - Header.pdf",
+     "thumb": "th/Week 2/Lesson 2 - Nothing Like the/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "Red coral, a red rose and a white rose, a scent bottle and a lute on an oak table",
+     "bytes": 170494
+    },
+    {
+     "path": "Week 2/Lesson 2 - Nothing Like the/Sonnet/01 - S130.pdf",
+     "thumb": "th/Week 2/Lesson 2 - Nothing Like the/Sonnet/01 - S130.jpg",
+     "activity": "Read",
+     "label": "Sonnet 130",
+     "bytes": 25279
+    },
+    {
+     "path": "Week 2/Lesson 2 - Nothing Like the/The Page of/01 - Sonnet 130 as.pdf",
+     "thumb": "th/Week 2/Lesson 2 - Nothing Like the/The Page of/01 - Sonnet 130 as.jpg",
+     "activity": "The Page of 1609",
+     "label": "Sonnet 130 as printed in 1609",
+     "bytes": 253181
+    },
+    {
+     "path": "Week 2/Lesson 2 - Nothing Like the/The Painter/01 - A miniature portrait.pdf",
+     "thumb": "th/Week 2/Lesson 2 - Nothing Like the/The Painter/01 - A miniature portrait.jpg",
+     "activity": "The Painter and the Poet",
+     "label": "A miniature portrait by Nicholas Hilliard",
+     "bytes": 197187
+    },
+    {
+     "path": "Week 2/Lesson 2 - Nothing Like the/The Portrait/01 - S130 lines 5-6.pdf",
+     "thumb": "th/Week 2/Lesson 2 - Nothing Like the/The Portrait/01 - S130 lines 5-6.jpg",
+     "activity": "The Portrait",
+     "label": "Sonnet 130, lines 5-6",
+     "bytes": 22047
+    },
+    {
+     "path": "Week 2/Lesson 2 - Nothing Like the/The Portrait/02 - S130 line 1.pdf",
+     "thumb": "th/Week 2/Lesson 2 - Nothing Like the/The Portrait/02 - S130 line 1.jpg",
+     "activity": "The Portrait",
+     "label": "Sonnet 130, line 1",
+     "bytes": 19830
+    },
+    {
+     "path": "Week 2/Lesson 2 - Nothing Like the/The Portrait/03 - S130 lines 9-10.pdf",
+     "thumb": "th/Week 2/Lesson 2 - Nothing Like the/The Portrait/03 - S130 lines 9-10.jpg",
+     "activity": "The Portrait",
+     "label": "Sonnet 130, lines 9-10",
+     "bytes": 21705
+    },
+    {
+     "path": "Week 2/Lesson 2 - Nothing Like the/The Portrait/04 - S130 line 4.pdf",
+     "thumb": "th/Week 2/Lesson 2 - Nothing Like the/The Portrait/04 - S130 line 4.jpg",
+     "activity": "The Portrait",
+     "label": "Sonnet 130, line 4",
+     "bytes": 20008
+    },
+    {
+     "path": "Week 2/Lesson 2 - Nothing Like the/The Portrait/05 - S130 lines 11-12.pdf",
+     "thumb": "th/Week 2/Lesson 2 - Nothing Like the/The Portrait/05 - S130 lines 11-12.jpg",
+     "activity": "The Portrait",
+     "label": "Sonnet 130, lines 11-12",
+     "bytes": 21385
+    },
+    {
+     "path": "Week 2/Lesson 2 - Nothing Like the/The Portrait/06 - S130 line 2.pdf",
+     "thumb": "th/Week 2/Lesson 2 - Nothing Like the/The Portrait/06 - S130 line 2.jpg",
+     "activity": "The Portrait",
+     "label": "Sonnet 130, line 2",
+     "bytes": 19811
+    },
+    {
+     "path": "Week 2/Lesson 2 - Nothing Like the/The Portrait/07 - S130 lines 7-8.pdf",
+     "thumb": "th/Week 2/Lesson 2 - Nothing Like the/The Portrait/07 - S130 lines 7-8.jpg",
+     "activity": "The Portrait",
+     "label": "Sonnet 130, lines 7-8",
+     "bytes": 21101
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 2/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 2/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 424226
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Title/01 - Sign - The Writer's.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Title/01 - Sign - The Writer's.jpg",
+     "activity": "Title",
+     "label": "The Writer’s Desk",
+     "bytes": 17684
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Header/01 - Header.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "Two quills in a pewter pot, blank sheets and an unlit candle by a window over rooftops",
+     "bytes": 154628
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Two Words You/01 - A painted damask.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Two Words You/01 - A painted damask.jpg",
+     "activity": "Two Words You Can See",
+     "label": "A painted damask rose",
+     "bytes": 114956
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Two Words You/02 - A painted skylark.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Two Words You/02 - A painted skylark.jpg",
+     "activity": "Two Words You Can See",
+     "label": "A painted skylark",
+     "bytes": 173964
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/01 - Word - disgrace.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/01 - Word - disgrace.jpg",
+     "activity": "Ten Words",
+     "label": "disgrace",
+     "bytes": 25461
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/02 - Word - outcast.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/02 - Word - outcast.jpg",
+     "activity": "Ten Words",
+     "label": "outcast",
+     "bytes": 27224
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/03 - Word - bootless.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/03 - Word - bootless.jpg",
+     "activity": "Ten Words",
+     "label": "bootless",
+     "bytes": 27364
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/04 - Word - scope.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/04 - Word - scope.jpg",
+     "activity": "Ten Words",
+     "label": "scope",
+     "bytes": 25127
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/05 - Word - haply.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/05 - Word - haply.jpg",
+     "activity": "Ten Words",
+     "label": "haply",
+     "bytes": 25604
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/06 - Word - sullen.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/06 - Word - sullen.jpg",
+     "activity": "Ten Words",
+     "label": "sullen",
+     "bytes": 26972
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/07 - Word - scorn.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/07 - Word - scorn.jpg",
+     "activity": "Ten Words",
+     "label": "scorn",
+     "bytes": 25919
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/08 - Word - dun.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/08 - Word - dun.jpg",
+     "activity": "Ten Words",
+     "label": "dun",
+     "bytes": 26251
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/09 - Word - damask.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/09 - Word - damask.jpg",
+     "activity": "Ten Words",
+     "label": "damask",
+     "bytes": 25925
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Words/10 - Word - belie.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Words/10 - Word - belie.jpg",
+     "activity": "Ten Words",
+     "label": "belie",
+     "bytes": 25073
+    },
+    {
+     "path": "Week 2/Lesson 3 - The Writer's Desk/Say It Aloud/01 - S29 lines 9-10.pdf",
+     "thumb": "th/Week 2/Lesson 3 - The Writer's Desk/Say It Aloud/01 - S29 lines 9-10.jpg",
+     "activity": "Say It Aloud: The Turn",
+     "label": "Sonnet 29, lines 9-10",
+     "bytes": 22180
+    }
+   ]
+  },
+  {
+   "page": "w2-lesson4-false-compare.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "False Compare",
+   "folder": "Week 2/Lesson 4 - False Compare",
+   "combined": {
+    "path": "Week 2/Lesson 4 - False Compare/Lesson 4 - all cards.pdf",
+    "bytes": 685553
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - False Compare/Title/01 - Sign - False Compar.pdf",
+     "thumb": "th/Week 2/Lesson 4 - False Compare/Title/01 - Sign - False Compar.jpg",
+     "activity": "Title",
+     "label": "False Compare",
+     "bytes": 17916
+    },
+    {
+     "path": "Week 2/Lesson 4 - False Compare/Header/01 - Header.pdf",
+     "thumb": "th/Week 2/Lesson 4 - False Compare/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A long panelled gallery with sun on the floor and a far door open onto bare earth",
+     "bytes": 208111
+    },
+    {
+     "path": "Week 2/Lesson 4 - False Compare/Six Things the/01 - A pomander it.pdf",
+     "thumb": "th/Week 2/Lesson 4 - False Compare/Six Things the/01 - A pomander it.jpg",
+     "activity": "Six Things the Poem Turns Down",
+     "label": "A pomander: it held perfume and was worn",
+     "bytes": 80274
+    },
+    {
+     "path": "Week 2/Lesson 4 - False Compare/Six Things the/02 - The sun, with.pdf",
+     "thumb": "th/Week 2/Lesson 4 - False Compare/Six Things the/02 - The sun, with.jpg",
+     "activity": "Six Things the Poem Turns Down",
+     "label": "The sun, with a face",
+     "bytes": 99849
+    },
+    {
+     "path": "Week 2/Lesson 4 - False Compare/Six Things the/03 - A goddess on.pdf",
+     "thumb": "th/Week 2/Lesson 4 - False Compare/Six Things the/03 - A goddess on.jpg",
+     "activity": "Six Things the Poem Turns Down",
+     "label": "A goddess on a cloud",
+     "bytes": 217303
+    },
+    {
+     "path": "Week 2/Lesson 4 - False Compare/Six Things the/04 - A damask rose.pdf",
+     "thumb": "th/Week 2/Lesson 4 - False Compare/Six Things the/04 - A damask rose.jpg",
+     "activity": "Six Things the Poem Turns Down",
+     "label": "A damask rose",
+     "bytes": 68002
+    },
+    {
+     "path": "Week 2/Lesson 4 - False Compare/Six Things the/05 - A lute.pdf",
+     "thumb": "th/Week 2/Lesson 4 - False Compare/Six Things the/05 - A lute.jpg",
+     "activity": "Six Things the Poem Turns Down",
+     "label": "A lute",
+     "bytes": 77392
+    },
+    {
+     "path": "Week 2/Lesson 4 - False Compare/Six Things the/06 - Red coral.pdf",
+     "thumb": "th/Week 2/Lesson 4 - False Compare/Six Things the/06 - Red coral.jpg",
+     "activity": "Six Things the Poem Turns Down",
+     "label": "Red coral",
+     "bytes": 56782
+    },
+    {
+     "path": "Week 2/Lesson 4 - False Compare/Walk/01 - S130 line 1.pdf",
+     "thumb": "th/Week 2/Lesson 4 - False Compare/Walk/01 - S130 line 1.jpg",
+     "activity": "The Gallery",
+     "label": "Sonnet 130, line 1",
+     "bytes": 20663
+    },
+    {
+     "path": "Week 2/Lesson 4 - False Compare/Walk/02 - S130 line 2.pdf",
+     "thumb": "th/Week 2/Lesson 4 - False Compare/Walk/02 - S130 line 2.jpg",
+     "activity": "The Gallery",
+     "label": "Sonnet 130, line 2",
+     "bytes": 20699
+    },
+    {
+     "path": "Week 2/Lesson 4 - False Compare/Walk/03 - S130 lines 5-6.pdf",
+     "thumb": "th/Week 2/Lesson 4 - False Compare/Walk/03 - S130 lines 5-6.jpg",
+     "activity": "The Gallery",
+     "label": "Sonnet 130, lines 5-6",
+     "bytes": 22375
+    },
+    {
+     "path": "Week 2/Lesson 4 - False Compare/Walk/04 - S130 lines 7-8.pdf",
+     "thumb": "th/Week 2/Lesson 4 - False Compare/Walk/04 - S130 lines 7-8.jpg",
+     "activity": "The Gallery",
+     "label": "Sonnet 130, lines 7-8",
+     "bytes": 22692
+    },
+    {
+     "path": "Week 2/Lesson 4 - False Compare/Walk/05 - S130 lines 9-10.pdf",
+     "thumb": "th/Week 2/Lesson 4 - False Compare/Walk/05 - S130 lines 9-10.jpg",
+     "activity": "The Gallery",
+     "label": "Sonnet 130, lines 9-10",
+     "bytes": 22972
+    },
+    {
+     "path": "Week 2/Lesson 4 - False Compare/Walk/06 - S130 lines 11-12.pdf",
+     "thumb": "th/Week 2/Lesson 4 - False Compare/Walk/06 - S130 lines 11-12.jpg",
+     "activity": "The Gallery",
+     "label": "Sonnet 130, lines 11-12",
+     "bytes": 23983
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson1-the-ever-fixed-mark.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "The Ever-Fixed Mark",
+   "folder": "Week 3/Lesson 1 - The Ever-Fixed",
+   "combined": {
+    "path": "Week 3/Lesson 1 - The Ever-Fixed/Lesson 1 - all cards.pdf",
+    "bytes": 1109428
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 1 - The Ever-Fixed/Title/01 - Sign - The Ever-Fix.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Ever-Fixed/Title/01 - Sign - The Ever-Fix.jpg",
+     "activity": "Title",
+     "label": "The Ever-Fixed Mark",
+     "bytes": 18854
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Ever-Fixed/Header/01 - Header.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Ever-Fixed/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A stone tower with a fire on top, standing on a headland above rough sea",
+     "bytes": 180548
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Ever-Fixed/Sonnet/01 - S116.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Ever-Fixed/Sonnet/01 - S116.jpg",
+     "activity": "Read",
+     "label": "Sonnet 116",
+     "bytes": 25565
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Ever-Fixed/The Page From/01 - A photograph of.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Ever-Fixed/The Page From/01 - A photograph of.jpg",
+     "activity": "The Page From 1609",
+     "label": "A photograph of the 1609 page, from a 1905 facsimile",
+     "bytes": 257663
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Ever-Fixed/The Mark the/01 - Two views of.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Ever-Fixed/The Mark the/01 - Two views of.jpg",
+     "activity": "The Mark, the Star, the Sickle",
+     "label": "Two views of a low coast from the water",
+     "bytes": 419405
+    },
+    {
+     "path": "Week 3/Lesson 1 - The Ever-Fixed/The Mark the/02 - A man aims.pdf",
+     "thumb": "th/Week 3/Lesson 1 - The Ever-Fixed/The Mark the/02 - A man aims.jpg",
+     "activity": "The Mark, the Star, the Sickle",
+     "label": "A man aims a cross-staff, a long staff with a crosspiece",
+     "bytes": 307754
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson2-the-last-two-lines.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "The Last Two Lines",
+   "folder": "Week 3/Lesson 2 - The Last Two Lines",
+   "combined": {
+    "path": "Week 3/Lesson 2 - The Last Two Lines/Lesson 2 - all cards.pdf",
+    "bytes": 323454
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 2 - The Last Two Lines/Title/01 - Sign - The Last Two.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Last Two Lines/Title/01 - Sign - The Last Two.jpg",
+     "activity": "Title",
+     "label": "The Last Two Lines",
+     "bytes": 17580
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Last Two Lines/Header/01 - Header.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Last Two Lines/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A stack of printed sheets on a printer’s table, with one sheet lying apart beside metal type",
+     "bytes": 156350
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Last Two Lines/Sonnet/01 - S18.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Last Two Lines/Sonnet/01 - S18.jpg",
+     "activity": "Read",
+     "label": "Sonnet 18",
+     "bytes": 25620
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Last Two Lines/Sonnet/02 - S29.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Last Two Lines/Sonnet/02 - S29.jpg",
+     "activity": "Read",
+     "label": "Sonnet 29",
+     "bytes": 25640
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Last Two Lines/Sonnet/03 - S130.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Last Two Lines/Sonnet/03 - S130.jpg",
+     "activity": "Read",
+     "label": "Sonnet 130",
+     "bytes": 25279
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Last Two Lines/Sonnet/04 - S116.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Last Two Lines/Sonnet/04 - S116.jpg",
+     "activity": "Read",
+     "label": "Sonnet 116",
+     "bytes": 25565
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Last Two Lines/Where Does the/01 - S18 lines 13-14.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Last Two Lines/Where Does the/01 - S18 lines 13-14.jpg",
+     "activity": "Where Does the Ending Start?",
+     "label": "Sonnet 18, lines 13 and 14",
+     "bytes": 64627
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Last Two Lines/Where Does the/02 - S29 lines 13-14.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Last Two Lines/Where Does the/02 - S29 lines 13-14.jpg",
+     "activity": "Where Does the Ending Start?",
+     "label": "Sonnet 29, lines 13 and 14",
+     "bytes": 62503
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Last Two Lines/Where Does the/03 - S130 lines 13-14.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Last Two Lines/Where Does the/03 - S130 lines 13-14.jpg",
+     "activity": "Where Does the Ending Start?",
+     "label": "Sonnet 130, lines 13 and 14",
+     "bytes": 58634
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Last Two Lines/Where Does the/04 - S116 lines 13-14.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Last Two Lines/Where Does the/04 - S116 lines 13-14.jpg",
+     "activity": "Where Does the Ending Start?",
+     "label": "Sonnet 116, lines 13 and 14",
+     "bytes": 57480
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Last Two Lines/Couplets/01 - S18 lines 13-14.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Last Two Lines/Couplets/01 - S18 lines 13-14.jpg",
+     "activity": "Four Turns, Four Endings",
+     "label": "Sonnet 18, lines 13-14",
+     "bytes": 22258
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Last Two Lines/Couplets/02 - S29 lines 13-14.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Last Two Lines/Couplets/02 - S29 lines 13-14.jpg",
+     "activity": "Four Turns, Four Endings",
+     "label": "Sonnet 29, lines 13-14",
+     "bytes": 22908
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Last Two Lines/Couplets/03 - S130 lines 13-14.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Last Two Lines/Couplets/03 - S130 lines 13-14.jpg",
+     "activity": "Four Turns, Four Endings",
+     "label": "Sonnet 130, lines 13-14",
+     "bytes": 22875
+    },
+    {
+     "path": "Week 3/Lesson 2 - The Last Two Lines/Couplets/04 - S116 lines 13-14.pdf",
+     "thumb": "th/Week 3/Lesson 2 - The Last Two Lines/Couplets/04 - S116 lines 13-14.jpg",
+     "activity": "Four Turns, Four Endings",
+     "label": "Sonnet 116, lines 13-14",
+     "bytes": 22250
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "The Writer's Desk",
+   "folder": "Week 3/Lesson 3 - The Writer's Desk",
+   "combined": {
+    "path": "Week 3/Lesson 3 - The Writer's Desk/Lesson 3 - all cards.pdf",
+    "bytes": 406278
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Title/01 - Sign - The Writer's.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Title/01 - Sign - The Writer's.jpg",
+     "activity": "Title",
+     "label": "The Writer’s Desk",
+     "bytes": 17684
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Header/01 - Header.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A bound sheaf of wheat in a cut field with a small sickle leaning against it",
+     "bytes": 277184
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Two Words One/01 - Time, drawn with.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Two Words One/01 - Time, drawn with.jpg",
+     "activity": "Two Words, One Picture",
+     "label": "Time, drawn with wings, an hourglass and a scythe",
+     "bytes": 127533
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/01 - Word - impediment.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/01 - Word - impediment.jpg",
+     "activity": "Eight Words",
+     "label": "impediment",
+     "bytes": 25770
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/02 - Word - alter.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/02 - Word - alter.jpg",
+     "activity": "Eight Words",
+     "label": "alter",
+     "bytes": 25758
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/03 - Word - tempest.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/03 - Word - tempest.jpg",
+     "activity": "Eight Words",
+     "label": "tempest",
+     "bytes": 27932
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/04 - Word - bark.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/04 - Word - bark.jpg",
+     "activity": "Eight Words",
+     "label": "bark",
+     "bytes": 25970
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/05 - Word - compass.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/05 - Word - compass.jpg",
+     "activity": "Eight Words",
+     "label": "compass",
+     "bytes": 26089
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/06 - Word - sickle.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/06 - Word - sickle.jpg",
+     "activity": "Eight Words",
+     "label": "sickle",
+     "bytes": 26785
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/07 - Word - doom.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/07 - Word - doom.jpg",
+     "activity": "Eight Words",
+     "label": "doom",
+     "bytes": 25592
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Words/08 - Word - writ.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Words/08 - Word - writ.jpg",
+     "activity": "Eight Words",
+     "label": "writ",
+     "bytes": 25811
+    },
+    {
+     "path": "Week 3/Lesson 3 - The Writer's Desk/Say It Aloud/01 - S116 lines 13-14.pdf",
+     "thumb": "th/Week 3/Lesson 3 - The Writer's Desk/Say It Aloud/01 - S116 lines 13-14.jpg",
+     "activity": "Say It Aloud",
+     "label": "Sonnet 116, lines 13-14",
+     "bytes": 21872
+    }
+   ]
+  },
+  {
+   "page": "w3-lesson4-the-wandering-bark.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "The Wandering Bark",
+   "folder": "Week 3/Lesson 4 - The Wandering Bark",
+   "combined": {
+    "path": "Week 3/Lesson 4 - The Wandering Bark/Lesson 4 - all cards.pdf",
+    "bytes": 970833
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 4 - The Wandering Bark/Title/01 - Sign - The Wanderin.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Wandering Bark/Title/01 - Sign - The Wanderin.jpg",
+     "activity": "Title",
+     "label": "The Wandering Bark",
+     "bytes": 18176
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Wandering Bark/Header/01 - Header.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Wandering Bark/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A night sea under stars, one star brighter than the rest, a small boat and a far beacon fire",
+     "bytes": 110031
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Wandering Bark/A Bark on the/01 - One vessel under.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Wandering Bark/A Bark on the/01 - One vessel under.jpg",
+     "activity": "A Bark on the Water",
+     "label": "One vessel under sail",
+     "bytes": 321177
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Wandering Bark/Walk/01 - Sign - The sea-mark.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Wandering Bark/Walk/01 - Sign - The sea-mark.jpg",
+     "activity": "The Night Shore",
+     "label": "The sea-mark",
+     "bytes": 19077
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Wandering Bark/Walk/02 - S116 lines 5-6.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Wandering Bark/Walk/02 - S116 lines 5-6.jpg",
+     "activity": "The Night Shore",
+     "label": "Sonnet 116, lines 5-6",
+     "bytes": 21023
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Wandering Bark/Walk/03 - Sign - The star and.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Wandering Bark/Walk/03 - Sign - The star and.jpg",
+     "activity": "The Night Shore",
+     "label": "The star and the bark",
+     "bytes": 19382
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Wandering Bark/Walk/04 - S116 lines 7-8.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Wandering Bark/Walk/04 - S116 lines 7-8.jpg",
+     "activity": "The Night Shore",
+     "label": "Sonnet 116, lines 7-8",
+     "bytes": 22407
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Wandering Bark/Walk/05 - Sign - The sickle's.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Wandering Bark/Walk/05 - Sign - The sickle's.jpg",
+     "activity": "The Night Shore",
+     "label": "The sickle’s field",
+     "bytes": 18784
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Wandering Bark/Walk/06 - S116 lines 9-10.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Wandering Bark/Walk/06 - S116 lines 9-10.jpg",
+     "activity": "The Night Shore",
+     "label": "Sonnet 116, lines 9-10",
+     "bytes": 22635
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Wandering Bark/Walk/07 - Sign - The edge of.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Wandering Bark/Walk/07 - Sign - The edge of.jpg",
+     "activity": "The Night Shore",
+     "label": "The edge of doom",
+     "bytes": 19783
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Wandering Bark/Walk/08 - S116 lines 11-12.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Wandering Bark/Walk/08 - S116 lines 11-12.jpg",
+     "activity": "The Night Shore",
+     "label": "Sonnet 116, lines 11-12",
+     "bytes": 21843
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Wandering Bark/Props/01 - Seamark.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Wandering Bark/Props/01 - Seamark.jpg",
+     "activity": "The Night Shore",
+     "label": "The sea-mark",
+     "bytes": 111238
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Wandering Bark/Props/02 - Bark.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Wandering Bark/Props/02 - Bark.jpg",
+     "activity": "The Night Shore",
+     "label": "The star and the bark",
+     "bytes": 119799
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Wandering Bark/Props/03 - Sickle.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Wandering Bark/Props/03 - Sickle.jpg",
+     "activity": "The Night Shore",
+     "label": "The sickle’s field",
+     "bytes": 178826
+    },
+    {
+     "path": "Week 3/Lesson 4 - The Wandering Bark/Props/04 - Cliff.pdf",
+     "thumb": "th/Week 3/Lesson 4 - The Wandering Bark/Props/04 - Cliff.jpg",
+     "activity": "The Night Shore",
+     "label": "The edge of doom",
+     "bytes": 209013
+    }
+   ]
+  },
+  {
+   "page": "project-lesson1-test-your-sonnet.html",
+   "heading": "Test Your Sonnet",
+   "title": "Test Your Sonnet",
+   "folder": "Project/Lesson 1 - Test Your Sonnet",
+   "combined": {
+    "path": "Project/Lesson 1 - Test Your Sonnet/Lesson 1 - all cards.pdf",
+    "bytes": 675875
+   },
+   "files": [
+    {
+     "path": "Project/Lesson 1 - Test Your Sonnet/Title/01 - Sign - Test Your So.pdf",
+     "thumb": "th/Project/Lesson 1 - Test Your Sonnet/Title/01 - Sign - Test Your So.jpg",
+     "activity": "Title",
+     "label": "Test Your Sonnet",
+     "bytes": 17652
+    },
+    {
+     "path": "Project/Lesson 1 - Test Your Sonnet/Header/01 - Header.pdf",
+     "thumb": "th/Project/Lesson 1 - Test Your Sonnet/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A sheet of lined paper, a pencil and an eraser on a desk by a window in autumn",
+     "bytes": 125369
+    },
+    {
+     "path": "Project/Lesson 1 - Test Your Sonnet/Read It Aloud/01 - Two workers in.pdf",
+     "thumb": "th/Project/Lesson 1 - Test Your Sonnet/Read It Aloud/01 - Two workers in.jpg",
+     "activity": "Read It Aloud",
+     "label": "Two workers in a printing shop, about 1590",
+     "bytes": 567718
+    }
+   ]
+  },
+  {
+   "page": "project-lesson2-finish-and-perform.html",
+   "heading": "Finish and Perform",
+   "title": "Finish and Perform",
+   "folder": "Project/Lesson 2 - Finish and Perform",
+   "combined": {
+    "path": "Project/Lesson 2 - Finish and Perform/Lesson 2 - all cards.pdf",
+    "bytes": 563917
+   },
+   "files": [
+    {
+     "path": "Project/Lesson 2 - Finish and Perform/Title/01 - Sign - Finish and P.pdf",
+     "thumb": "th/Project/Lesson 2 - Finish and Perform/Title/01 - Sign - Finish and P.jpg",
+     "activity": "Title",
+     "label": "Finish and Perform",
+     "bytes": 18279
+    },
+    {
+     "path": "Project/Lesson 2 - Finish and Perform/Header/01 - Header.pdf",
+     "thumb": "th/Project/Lesson 2 - Finish and Perform/Header/01 - Header.jpg",
+     "activity": "Header Picture",
+     "label": "A music stand holding one sheet of paper beside a lamp in a library corner",
+     "bytes": 125787
+    },
+    {
+     "path": "Project/Lesson 2 - Finish and Perform/Read a Title/01 - The front of.pdf",
+     "thumb": "th/Project/Lesson 2 - Finish and Perform/Read a Title/01 - The front of.jpg",
+     "activity": "Read a Title Page",
+     "label": "The front of a book of poems, 1609",
+     "bytes": 245995
+    },
+    {
+     "path": "Project/Lesson 2 - Finish and Perform/Rehearse/01 - A sketch of.pdf",
+     "thumb": "th/Project/Lesson 2 - Finish and Perform/Rehearse/01 - A sketch of.jpg",
+     "activity": "Rehearse",
+     "label": "A sketch of a London playhouse, 1596",
+     "bytes": 230095
+    }
+   ]
+  }
+ ]
+}

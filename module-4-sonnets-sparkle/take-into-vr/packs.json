@@ -1,0 +1,2622 @@
+{
+ "module": "Shakespeare's Sonnets",
+ "foot": "English 1 · Shakespeare’s Sonnets",
+ "look": {
+  "accent": "#3D4FA3",
+  "paper": "#FBFAF7",
+  "ink": "#1F2A33",
+  "muted": "#4A5560"
+ },
+ "lessons": [
+  {
+   "page": "w1-lesson1-fourteen-lines.html",
+   "title": "Fourteen Lines",
+   "activities": [
+    {
+     "name": "Title",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Fourteen Lines",
+       "kicker": "Shakespeare’s Sonnets"
+      }
+     ],
+     "folder": "Title",
+     "verify": [
+      "Fourteen Lines"
+     ]
+    },
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "The bare oak frame of a small house being built beside a garden",
+       "credit": "AI-generated image.",
+       "alt": "The bare oak frame of a small house being built beside a garden",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image."
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "verse",
+       "mode": "whole",
+       "label": "Sonnet 18",
+       "cite": "(Sonnet 18)",
+       "sonnet": "Sonnet 18",
+       "author": "William Shakespeare",
+       "lines": [
+        {
+         "n": 1,
+         "text": "Shall I compare thee to a summer’s day?"
+        },
+        {
+         "n": 2,
+         "text": "Thou art more lovely and more temperate:"
+        },
+        {
+         "n": 3,
+         "text": "Rough winds do shake the darling buds of May,"
+        },
+        {
+         "n": 4,
+         "text": "And summer’s lease hath all too short a date:"
+        },
+        {
+         "n": 5,
+         "text": "Sometime too hot the eye of heaven shines,"
+        },
+        {
+         "n": 6,
+         "text": "And often is his gold complexion dimm’d,"
+        },
+        {
+         "n": 7,
+         "text": "And every fair from fair sometime declines,"
+        },
+        {
+         "n": 8,
+         "text": "By chance, or nature’s changing course untrimm’d:"
+        },
+        {
+         "n": 9,
+         "text": "But thy eternal summer shall not fade,"
+        },
+        {
+         "n": 10,
+         "text": "Nor lose possession of that fair thou ow’st,"
+        },
+        {
+         "n": 11,
+         "text": "Nor shall death brag thou wander’st in his shade,"
+        },
+        {
+         "n": 12,
+         "text": "When in eternal lines to time thou grow’st,"
+        },
+        {
+         "n": 13,
+         "text": "So long as men can breathe, or eyes can see,"
+        },
+        {
+         "n": 14,
+         "text": "So long lives this, and this gives life to thee."
+        }
+       ]
+      }
+     ],
+     "folder": "Sonnet"
+    },
+    {
+     "name": "The Book of 1609",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "title",
+       "label": "The title page of the 1609 book",
+       "credit": "Shake-speares Sonnets, 1609, Bodleian Library copy, from the 1905 Clarendon Press facsimile. University of California Libraries, Internet Archive. Public domain.",
+       "alt": "The title page of the 1609 book",
+       "short": "The title page"
+      }
+     ],
+     "folder": "The Book of"
+    },
+    {
+     "name": "Look at the Page of 1609",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "q18",
+       "label": "A printed page of 1609 with the number 18 above fourteen lines",
+       "credit": "Shake-speares Sonnets, 1609, Bodleian Library copy, from the 1905 Clarendon Press facsimile. University of California Libraries, Internet Archive. Public domain.",
+       "alt": "A printed page of 1609 with the number 18 above fourteen lines",
+       "short": "A printed page"
+      }
+     ],
+     "folder": "Look at the"
+    }
+   ],
+   "ftitle": "Fourteen Lines",
+   "week": 1,
+   "lesson": 1
+  },
+  {
+   "page": "w1-lesson2-summers-lease.html",
+   "title": "Summer's Lease",
+   "activities": [
+    {
+     "name": "Title",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Summer’s Lease",
+       "kicker": "Shakespeare’s Sonnets"
+      }
+     ],
+     "folder": "Title",
+     "verify": [
+      "Summer’s Lease"
+     ]
+    },
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Brass scales by a window, with white blossom in one pan and folded paper in the other",
+       "credit": "AI-generated image.",
+       "alt": "Brass scales by a window, with white blossom in one pan and folded paper in the other",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image."
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "verse",
+       "mode": "whole",
+       "label": "Sonnet 18",
+       "cite": "(Sonnet 18)",
+       "sonnet": "Sonnet 18",
+       "author": "William Shakespeare",
+       "lines": [
+        {
+         "n": 1,
+         "text": "Shall I compare thee to a summer’s day?"
+        },
+        {
+         "n": 2,
+         "text": "Thou art more lovely and more temperate:"
+        },
+        {
+         "n": 3,
+         "text": "Rough winds do shake the darling buds of May,"
+        },
+        {
+         "n": 4,
+         "text": "And summer’s lease hath all too short a date:"
+        },
+        {
+         "n": 5,
+         "text": "Sometime too hot the eye of heaven shines,"
+        },
+        {
+         "n": 6,
+         "text": "And often is his gold complexion dimm’d,"
+        },
+        {
+         "n": 7,
+         "text": "And every fair from fair sometime declines,"
+        },
+        {
+         "n": 8,
+         "text": "By chance, or nature’s changing course untrimm’d:"
+        },
+        {
+         "n": 9,
+         "text": "But thy eternal summer shall not fade,"
+        },
+        {
+         "n": 10,
+         "text": "Nor lose possession of that fair thou ow’st,"
+        },
+        {
+         "n": 11,
+         "text": "Nor shall death brag thou wander’st in his shade,"
+        },
+        {
+         "n": 12,
+         "text": "When in eternal lines to time thou grow’st,"
+        },
+        {
+         "n": 13,
+         "text": "So long as men can breathe, or eyes can see,"
+        },
+        {
+         "n": 14,
+         "text": "So long lives this, and this gives life to thee."
+        }
+       ]
+      }
+     ],
+     "folder": "Sonnet"
+    },
+    {
+     "name": "A Painted Park",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "constable",
+       "label": "A painting of an English park under a cloudy sky",
+       "credit": "John Constable, Wivenhoe Park, Essex, 1816. National Gallery of Art, Washington. Open access.",
+       "alt": "A painting of an English park under a cloudy sky",
+       "short": "A painting of"
+      }
+     ],
+     "folder": "A Painted Park"
+    },
+    {
+     "name": "The Case Against Summer",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Left pan: faults found"
+      },
+      {
+       "type": "sign",
+       "label": "Right pan: promises to the beloved"
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 18, line 10",
+       "cite": "(Sonnet 18, line 10)",
+       "sonnet": "Sonnet 18",
+       "lines": [
+        {
+         "n": 10,
+         "text": "Nor lose possession of that fair thou ow’st,"
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 18, line 3",
+       "cite": "(Sonnet 18, line 3)",
+       "sonnet": "Sonnet 18",
+       "lines": [
+        {
+         "n": 3,
+         "text": "Rough winds do shake the darling buds of May,"
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 18, line 6",
+       "cite": "(Sonnet 18, line 6)",
+       "sonnet": "Sonnet 18",
+       "lines": [
+        {
+         "n": 6,
+         "text": "And often is his gold complexion dimm’d,"
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 18, line 9",
+       "cite": "(Sonnet 18, line 9)",
+       "sonnet": "Sonnet 18",
+       "lines": [
+        {
+         "n": 9,
+         "text": "But thy eternal summer shall not fade,"
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 18, line 8",
+       "cite": "(Sonnet 18, line 8)",
+       "sonnet": "Sonnet 18",
+       "lines": [
+        {
+         "n": 8,
+         "text": "By chance, or nature’s changing course untrimm’d:"
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 18, line 5",
+       "cite": "(Sonnet 18, line 5)",
+       "sonnet": "Sonnet 18",
+       "lines": [
+        {
+         "n": 5,
+         "text": "Sometime too hot the eye of heaven shines,"
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 18, line 11",
+       "cite": "(Sonnet 18, line 11)",
+       "sonnet": "Sonnet 18",
+       "lines": [
+        {
+         "n": 11,
+         "text": "Nor shall death brag thou wander’st in his shade,"
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 18, line 4",
+       "cite": "(Sonnet 18, line 4)",
+       "sonnet": "Sonnet 18",
+       "lines": [
+        {
+         "n": 4,
+         "text": "And summer’s lease hath all too short a date:"
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 18, line 7",
+       "cite": "(Sonnet 18, line 7)",
+       "sonnet": "Sonnet 18",
+       "lines": [
+        {
+         "n": 7,
+         "text": "And every fair from fair sometime declines,"
+        }
+       ]
+      }
+     ],
+     "folder": "The Case"
+    },
+    {
+     "name": "The Ruling",
+     "cards": [
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 18, lines 13-14",
+       "cite": "(Sonnet 18, lines 13-14)",
+       "sonnet": "Sonnet 18",
+       "lines": [
+        {
+         "n": 13,
+         "text": "So long as men can breathe, or eyes can see,"
+        },
+        {
+         "n": 14,
+         "text": "So long lives this, and this gives life to thee."
+        }
+       ]
+      }
+     ],
+     "folder": "Ruling"
+    }
+   ],
+   "ftitle": "Summer's Lease",
+   "week": 1,
+   "lesson": 2
+  },
+  {
+   "page": "w1-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Title",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Writer’s Desk",
+       "kicker": "Shakespeare’s Sonnets"
+      }
+     ],
+     "folder": "Title",
+     "verify": [
+      "The Writer’s Desk"
+     ]
+    },
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A quill, an ink pot and blank paper on an oak desk by an open window",
+       "credit": "AI-generated image.",
+       "alt": "A quill, an ink pot and blank paper on an oak desk by an open window",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image."
+     ]
+    },
+    {
+     "name": "The Appositive",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "sun",
+       "label": "An engraving of a winged figure holding up a small sun",
+       "credit": "Genius of the Sun, Italian engraving, before 1467. The Cleveland Museum of Art. CC0.",
+       "alt": "An engraving of a winged figure holding up a small sun",
+       "short": "An engraving of"
+      }
+     ],
+     "folder": "The Appositive"
+    },
+    {
+     "name": "Eight Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "temperate",
+       "pos": "adjective",
+       "text": "Moderate in degree or quality; restrained.",
+       "short": "temperate"
+      },
+      {
+       "type": "word",
+       "label": "lease",
+       "pos": "noun",
+       "text": "A contract granting use or occupation of property during a specified period; also the term or duration of such a contract.",
+       "short": "lease"
+      },
+      {
+       "type": "word",
+       "label": "complexion",
+       "pos": "noun",
+       "text": "The natural color, texture, and appearance of the skin, especially of the face.",
+       "short": "complexion"
+      },
+      {
+       "type": "word",
+       "label": "decline",
+       "pos": "verb",
+       "text": "To deteriorate gradually; fail.",
+       "short": "decline"
+      },
+      {
+       "type": "word",
+       "label": "untrimmed",
+       "pos": "adjective",
+       "text": "Not decorated; stripped of ornament.",
+       "short": "untrimmed"
+      },
+      {
+       "type": "word",
+       "label": "eternal",
+       "pos": "adjective",
+       "text": "Continuing without interruption; perpetual.",
+       "short": "eternal"
+      },
+      {
+       "type": "word",
+       "label": "possession",
+       "pos": "noun",
+       "text": "The act or fact of possessing.",
+       "short": "possession"
+      },
+      {
+       "type": "word",
+       "label": "brag",
+       "pos": "verb",
+       "text": "To say (something about oneself) boastfully.",
+       "short": "brag"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "Say It Aloud",
+     "cards": [
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 18, line 1",
+       "cite": "(Sonnet 18, line 1)",
+       "sonnet": "Sonnet 18",
+       "lines": [
+        {
+         "n": 1,
+         "text": "Shall I compare thee to a summer’s day?"
+        }
+       ]
+      }
+     ],
+     "folder": "Say It Aloud"
+    }
+   ],
+   "ftitle": "The Writer's Desk",
+   "week": 1,
+   "lesson": 3
+  },
+  {
+   "page": "w1-lesson4-a-summers-day.html",
+   "title": "A Summer's Day",
+   "activities": [
+    {
+     "name": "Title",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "A Summer’s Day",
+       "kicker": "Shakespeare’s Sonnets"
+      }
+     ],
+     "folder": "Title",
+     "verify": [
+      "A Summer’s Day"
+     ]
+    },
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A blossoming tree bent by the wind in a hedged garden, petals blowing loose",
+       "credit": "AI-generated image.",
+       "alt": "A blossoming tree bent by the wind in a hedged garden, petals blowing loose",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image."
+     ]
+    },
+    {
+     "name": "A Poem Goes to the Press",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "printcase",
+       "label": "A printing shop, from a picture published in Antwerp about 1590: part of the left side",
+       "credit": "After Johannes Stradanus, The Printing of Books (detail), c. 1590. Rijksmuseum, Amsterdam. Public domain.",
+       "alt": "Part of an engraving of a printing shop: a man at a sloping tray and a man with a sheet",
+       "short": "A printing shop"
+      },
+      {
+       "type": "picture",
+       "img": "printpress",
+       "label": "The right side of the same shop",
+       "credit": "After Johannes Stradanus, The Printing of Books (detail), c. 1590. Rijksmuseum, Amsterdam. Public domain.",
+       "alt": "Part of an engraving of a printing shop: a tall wooden press and sheets on lines",
+       "short": "The right side"
+      }
+     ],
+     "folder": "A Poem Goes to"
+    },
+    {
+     "name": "A Summer’s Day",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The May orchard",
+       "caption": "What do these two lines tell you about summer?",
+       "short": "May"
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 18, lines 3-4",
+       "cite": "(Sonnet 18, lines 3-4)",
+       "sonnet": "Sonnet 18",
+       "lines": [
+        {
+         "n": 3,
+         "text": "Rough winds do shake the darling buds of May,"
+        },
+        {
+         "n": 4,
+         "text": "And summer’s lease hath all too short a date:"
+        }
+       ],
+       "kicker": "The May orchard"
+      },
+      {
+       "type": "sign",
+       "label": "The noon field",
+       "caption": "What is wrong with the sun?",
+       "short": "Noon"
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 18, lines 5-6",
+       "cite": "(Sonnet 18, lines 5-6)",
+       "sonnet": "Sonnet 18",
+       "lines": [
+        {
+         "n": 5,
+         "text": "Sometime too hot the eye of heaven shines,"
+        },
+        {
+         "n": 6,
+         "text": "And often is his gold complexion dimm’d,"
+        }
+       ],
+       "kicker": "The noon field"
+      },
+      {
+       "type": "sign",
+       "label": "The shade",
+       "caption": "What will death not be able to do?",
+       "short": "Shade"
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 18, line 11",
+       "cite": "(Sonnet 18, line 11)",
+       "sonnet": "Sonnet 18",
+       "lines": [
+        {
+         "n": 11,
+         "text": "Nor shall death brag thou wander’st in his shade,"
+        }
+       ],
+       "kicker": "The shade"
+      },
+      {
+       "type": "sign",
+       "label": "The printed page",
+       "caption": "How long will “this” live?",
+       "short": "Page"
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 18, lines 12-14",
+       "cite": "(Sonnet 18, lines 12-14)",
+       "sonnet": "Sonnet 18",
+       "lines": [
+        {
+         "n": 12,
+         "text": "When in eternal lines to time thou grow’st,"
+        },
+        {
+         "n": 13,
+         "text": "So long as men can breathe, or eyes can see,"
+        },
+        {
+         "n": 14,
+         "text": "So long lives this, and this gives life to thee."
+        }
+       ],
+       "kicker": "The printed page"
+      }
+     ],
+     "folder": "Walk"
+    },
+    {
+     "name": "A Summer’s Day",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "prop_hawthorn",
+       "label": "The May orchard",
+       "credit": "Illustration made with AI.",
+       "alt": "The May orchard",
+       "short": "hawthorn"
+      },
+      {
+       "type": "picture",
+       "img": "prop_sundial",
+       "label": "The noon field",
+       "credit": "Illustration made with AI.",
+       "alt": "The noon field",
+       "short": "sundial"
+      }
+     ],
+     "folder": "Props"
+    }
+   ],
+   "ftitle": "A Summer's Day",
+   "week": 1,
+   "lesson": 4
+  },
+  {
+   "page": "w2-lesson1-the-lark-at-break-of-day.html",
+   "title": "The Lark at Break of Day",
+   "activities": [
+    {
+     "name": "Title",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Lark at Break of Day",
+       "kicker": "Shakespeare’s Sonnets"
+      }
+     ],
+     "folder": "Title",
+     "verify": [
+      "The Lark at Break of Day"
+     ]
+    },
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A small bird climbing high above a barley field at sunrise",
+       "credit": "AI-generated image.",
+       "alt": "A small bird climbing high above a barley field at sunrise",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image."
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "verse",
+       "mode": "whole",
+       "label": "Sonnet 29",
+       "cite": "(Sonnet 29)",
+       "sonnet": "Sonnet 29",
+       "author": "William Shakespeare",
+       "lines": [
+        {
+         "n": 1,
+         "text": "When in disgrace with fortune and men’s eyes"
+        },
+        {
+         "n": 2,
+         "text": "I all alone beweep my outcast state,"
+        },
+        {
+         "n": 3,
+         "text": "And trouble deaf heaven with my bootless cries,"
+        },
+        {
+         "n": 4,
+         "text": "And look upon myself, and curse my fate,"
+        },
+        {
+         "n": 5,
+         "text": "Wishing me like to one more rich in hope,"
+        },
+        {
+         "n": 6,
+         "text": "Featur’d like him, like him with friends possess’d,"
+        },
+        {
+         "n": 7,
+         "text": "Desiring this man’s art, and that man’s scope,"
+        },
+        {
+         "n": 8,
+         "text": "With what I most enjoy contented least;"
+        },
+        {
+         "n": 9,
+         "text": "Yet in these thoughts my self almost despising,"
+        },
+        {
+         "n": 10,
+         "text": "Haply I think on thee, and then my state,"
+        },
+        {
+         "n": 11,
+         "text": "Like to the lark at break of day arising"
+        },
+        {
+         "n": 12,
+         "text": "From sullen earth, sings hymns at heaven’s gate;"
+        },
+        {
+         "n": 13,
+         "text": "For thy sweet love remember’d such wealth brings"
+        },
+        {
+         "n": 14,
+         "text": "That then I scorn to change my state with kings."
+        }
+       ]
+      }
+     ],
+     "folder": "Sonnet"
+    },
+    {
+     "name": "The Page of 1609",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "q29a",
+       "label": "The first two lines of Sonnet 29 as printed in 1609",
+       "credit": "Shake-speares Sonnets, 1609, Bodleian Library copy, from the 1905 Clarendon Press facsimile. University of California Libraries, Internet Archive. Public domain.",
+       "alt": "The first two lines of Sonnet 29 as printed in 1609",
+       "short": "The first two"
+      },
+      {
+       "type": "picture",
+       "img": "q29b",
+       "label": "Twelve lines of Sonnet 29 as printed in 1609",
+       "credit": "Shake-speares Sonnets, 1609, Bodleian Library copy, from the 1905 Clarendon Press facsimile. University of California Libraries, Internet Archive. Public domain.",
+       "alt": "Twelve lines of Sonnet 29 as printed in 1609",
+       "short": "Twelve lines of"
+      }
+     ],
+     "folder": "The Page of"
+    },
+    {
+     "name": "The Lark Lines",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "q29lark",
+       "label": "Three lines of Sonnet 29 as printed in 1609",
+       "credit": "Shake-speares Sonnets, 1609, Bodleian Library copy, from the 1905 Clarendon Press facsimile. University of California Libraries, Internet Archive. Public domain.",
+       "alt": "Three lines of Sonnet 29 as printed in 1609",
+       "short": "Three lines of"
+      }
+     ],
+     "folder": "The Lark Lines"
+    },
+    {
+     "name": "Two Pictures, Two Movements",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "melancholy",
+       "label": "Engraving of a downcast winged figure",
+       "credit": "Hans Sebald Beham, Melancholy (detail), 1539. Rijksmuseum, Amsterdam. Public domain.",
+       "alt": "Engraving of a downcast winged figure",
+       "short": "Engraving of a"
+      },
+      {
+       "type": "picture",
+       "img": "palmer",
+       "label": "Etching of a person looking up at a small bird",
+       "credit": "Samuel Palmer, The Skylark, etching. The Art Institute of Chicago. CC0.",
+       "alt": "Etching of a person looking up at a small bird",
+       "short": "Etching of a"
+      }
+     ],
+     "folder": "Two Pictures"
+    },
+    {
+     "name": "Two Movements",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Answers being alone and out of favor"
+      },
+      {
+       "type": "sign",
+       "label": "Answers praying and cursing"
+      },
+      {
+       "type": "sign",
+       "label": "Answers wanting what others have"
+      },
+      {
+       "type": "verse",
+       "mode": "phrase",
+       "text": "“such wealth brings”",
+       "label": "Sonnet 29, line 13",
+       "cite": "(Sonnet 29, line 13)"
+      },
+      {
+       "type": "verse",
+       "mode": "phrase",
+       "text": "“I think on thee”",
+       "label": "Sonnet 29, line 10",
+       "cite": "(Sonnet 29, line 10)"
+      },
+      {
+       "type": "verse",
+       "mode": "phrase",
+       "text": "“sings hymns at heaven’s gate”",
+       "label": "Sonnet 29, line 12",
+       "cite": "(Sonnet 29, line 12)"
+      },
+      {
+       "type": "verse",
+       "mode": "phrase",
+       "text": "“I scorn to change my state with kings.”",
+       "label": "Sonnet 29, line 14",
+       "cite": "(Sonnet 29, line 14)"
+      },
+      {
+       "type": "verse",
+       "mode": "phrase",
+       "text": "“thy sweet love remember’d”",
+       "label": "Sonnet 29, line 13",
+       "cite": "(Sonnet 29, line 13)"
+      }
+     ],
+     "folder": "Two Movements"
+    }
+   ],
+   "ftitle": "The Lark at Break",
+   "week": 2,
+   "lesson": 1
+  },
+  {
+   "page": "w2-lesson2-nothing-like-the-sun.html",
+   "title": "Nothing Like the Sun",
+   "activities": [
+    {
+     "name": "Title",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Nothing Like the Sun",
+       "kicker": "Shakespeare’s Sonnets"
+      }
+     ],
+     "folder": "Title",
+     "verify": [
+      "Nothing Like the Sun"
+     ]
+    },
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Red coral, a red rose and a white rose, a scent bottle and a lute on an oak table",
+       "credit": "AI-generated image.",
+       "alt": "Red coral, a red rose and a white rose, a scent bottle and a lute on an oak table",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image."
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "verse",
+       "mode": "whole",
+       "label": "Sonnet 130",
+       "cite": "(Sonnet 130)",
+       "sonnet": "Sonnet 130",
+       "author": "William Shakespeare",
+       "lines": [
+        {
+         "n": 1,
+         "text": "My mistress’ eyes are nothing like the sun;"
+        },
+        {
+         "n": 2,
+         "text": "Coral is far more red, than her lips red:"
+        },
+        {
+         "n": 3,
+         "text": "If snow be white, why then her breasts are dun;"
+        },
+        {
+         "n": 4,
+         "text": "If hairs be wires, black wires grow on her head."
+        },
+        {
+         "n": 5,
+         "text": "I have seen roses damask’d, red and white,"
+        },
+        {
+         "n": 6,
+         "text": "But no such roses see I in her cheeks;"
+        },
+        {
+         "n": 7,
+         "text": "And in some perfumes is there more delight"
+        },
+        {
+         "n": 8,
+         "text": "Than in the breath that from my mistress reeks."
+        },
+        {
+         "n": 9,
+         "text": "I love to hear her speak, yet well I know"
+        },
+        {
+         "n": 10,
+         "text": "That music hath a far more pleasing sound:"
+        },
+        {
+         "n": 11,
+         "text": "I grant I never saw a goddess go;"
+        },
+        {
+         "n": 12,
+         "text": "My mistress, when she walks, treads on the ground:"
+        },
+        {
+         "n": 13,
+         "text": "And yet by heaven, I think my love as rare,"
+        },
+        {
+         "n": 14,
+         "text": "As any she belied with false compare."
+        }
+       ]
+      }
+     ],
+     "folder": "Sonnet"
+    },
+    {
+     "name": "The Page of 1609",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "q130",
+       "label": "Sonnet 130 as printed in 1609",
+       "credit": "Shake-speares Sonnets, 1609, Bodleian Library copy, from the 1905 Clarendon Press facsimile. University of California Libraries, Internet Archive. Public domain.",
+       "alt": "Sonnet 130 as printed in 1609",
+       "short": "Sonnet 130 as"
+      }
+     ],
+     "folder": "The Page of"
+    },
+    {
+     "name": "The Painter and the Poet",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hilliard",
+       "label": "A miniature portrait by Nicholas Hilliard",
+       "credit": "Nicholas Hilliard, Portrait of a Woman, 1590s. The Cleveland Museum of Art. CC0.",
+       "alt": "A miniature portrait by Nicholas Hilliard",
+       "short": "A miniature portrait"
+      }
+     ],
+     "folder": "The Painter"
+    },
+    {
+     "name": "The Portrait",
+     "cards": [
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 130, lines 5-6",
+       "cite": "(Sonnet 130, lines 5-6)",
+       "sonnet": "Sonnet 130",
+       "lines": [
+        {
+         "n": 5,
+         "text": "I have seen roses damask’d, red and white,"
+        },
+        {
+         "n": 6,
+         "text": "But no such roses see I in her cheeks;"
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 130, line 1",
+       "cite": "(Sonnet 130, line 1)",
+       "sonnet": "Sonnet 130",
+       "lines": [
+        {
+         "n": 1,
+         "text": "My mistress’ eyes are nothing like the sun;"
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 130, lines 9-10",
+       "cite": "(Sonnet 130, lines 9-10)",
+       "sonnet": "Sonnet 130",
+       "lines": [
+        {
+         "n": 9,
+         "text": "I love to hear her speak, yet well I know"
+        },
+        {
+         "n": 10,
+         "text": "That music hath a far more pleasing sound:"
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 130, line 4",
+       "cite": "(Sonnet 130, line 4)",
+       "sonnet": "Sonnet 130",
+       "lines": [
+        {
+         "n": 4,
+         "text": "If hairs be wires, black wires grow on her head."
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 130, lines 11-12",
+       "cite": "(Sonnet 130, lines 11-12)",
+       "sonnet": "Sonnet 130",
+       "lines": [
+        {
+         "n": 11,
+         "text": "I grant I never saw a goddess go;"
+        },
+        {
+         "n": 12,
+         "text": "My mistress, when she walks, treads on the ground:"
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 130, line 2",
+       "cite": "(Sonnet 130, line 2)",
+       "sonnet": "Sonnet 130",
+       "lines": [
+        {
+         "n": 2,
+         "text": "Coral is far more red, than her lips red:"
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 130, lines 7-8",
+       "cite": "(Sonnet 130, lines 7-8)",
+       "sonnet": "Sonnet 130",
+       "lines": [
+        {
+         "n": 7,
+         "text": "And in some perfumes is there more delight"
+        },
+        {
+         "n": 8,
+         "text": "Than in the breath that from my mistress reeks."
+        }
+       ]
+      }
+     ],
+     "folder": "The Portrait"
+    }
+   ],
+   "ftitle": "Nothing Like the",
+   "week": 2,
+   "lesson": 2
+  },
+  {
+   "page": "w2-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Title",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Writer’s Desk",
+       "kicker": "Shakespeare’s Sonnets"
+      }
+     ],
+     "folder": "Title",
+     "verify": [
+      "The Writer’s Desk"
+     ]
+    },
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "Two quills in a pewter pot, blank sheets and an unlit candle by a window over rooftops",
+       "credit": "AI-generated image.",
+       "alt": "Two quills in a pewter pot, blank sheets and an unlit candle by a window over rooftops",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image."
+     ]
+    },
+    {
+     "name": "Two Words You Can See",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "rose",
+       "label": "A painted damask rose",
+       "credit": "P. J. Redouté, York and Lancaster rose (Rosa damascena variegata), from Les roses, 1835. USDA National Agricultural Library. Not in copyright.",
+       "alt": "A painted damask rose",
+       "short": "A painted damask"
+      },
+      {
+       "type": "picture",
+       "img": "lark",
+       "label": "A painted skylark",
+       "credit": "J. G. Keulemans, Sky-Lark, from Lord Lilford’s Coloured Figures of the Birds of the British Islands, vol. 4. Ernst Mayr Library, Harvard University, Biodiversity Heritage Library. Public domain.",
+       "alt": "A painted skylark",
+       "short": "A painted skylark"
+      }
+     ],
+     "folder": "Two Words You"
+    },
+    {
+     "name": "Ten Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "disgrace",
+       "pos": "noun",
+       "text": "Loss of honor, respect, or reputation; shame.",
+       "short": "disgrace"
+      },
+      {
+       "type": "word",
+       "label": "outcast",
+       "pos": "adjective",
+       "text": "Excluded from a society or system.",
+       "short": "outcast"
+      },
+      {
+       "type": "word",
+       "label": "bootless",
+       "pos": "adjective",
+       "text": "Being without advantage or benefit; useless.",
+       "short": "bootless"
+      },
+      {
+       "type": "word",
+       "label": "scope",
+       "pos": "noun",
+       "text": "The opportunity or possibility to function or be active.",
+       "short": "scope"
+      },
+      {
+       "type": "word",
+       "label": "haply",
+       "pos": "adverb",
+       "text": "By chance or accident.",
+       "short": "haply"
+      },
+      {
+       "type": "word",
+       "label": "sullen",
+       "pos": "adjective",
+       "text": "Gloomy or somber in tone, color, or portent.",
+       "short": "sullen"
+      },
+      {
+       "type": "word",
+       "label": "scorn",
+       "pos": "verb",
+       "text": "To consider or reject (doing something) as beneath one’s dignity.",
+       "short": "scorn"
+      },
+      {
+       "type": "word",
+       "label": "dun",
+       "pos": "noun",
+       "text": "An almost neutral brownish gray to dull grayish brown. The line uses it as a describing word.",
+       "short": "dun"
+      },
+      {
+       "type": "word",
+       "label": "damask",
+       "pos": "verb",
+       "text": "To decorate or weave with rich patterns. Here the roses are mingled, red and white.",
+       "short": "damask"
+      },
+      {
+       "type": "word",
+       "label": "belie",
+       "pos": "verb",
+       "text": "To give a false representation to; misrepresent.",
+       "short": "belie"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "Say It Aloud: The Turn",
+     "cards": [
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 29, lines 9-10",
+       "cite": "(Sonnet 29, lines 9-10)",
+       "sonnet": "Sonnet 29",
+       "lines": [
+        {
+         "n": 9,
+         "text": "Yet in these thoughts my self almost despising,"
+        },
+        {
+         "n": 10,
+         "text": "Haply I think on thee, and then my state,"
+        }
+       ]
+      }
+     ],
+     "folder": "Say It Aloud"
+    }
+   ],
+   "ftitle": "The Writer's Desk",
+   "week": 2,
+   "lesson": 3
+  },
+  {
+   "page": "w2-lesson4-false-compare.html",
+   "title": "False Compare",
+   "activities": [
+    {
+     "name": "Title",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "False Compare",
+       "kicker": "Shakespeare’s Sonnets"
+      }
+     ],
+     "folder": "Title",
+     "verify": [
+      "False Compare"
+     ]
+    },
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A long panelled gallery with sun on the floor and a far door open onto bare earth",
+       "credit": "AI-generated image.",
+       "alt": "A long panelled gallery with sun on the floor and a far door open onto bare earth",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image."
+     ]
+    },
+    {
+     "name": "Six Things the Poem Turns Down",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "g-pomander",
+       "label": "A pomander: it held perfume and was worn",
+       "credit": "Pomander, German or Dutch, c. 1625-75. The Art Institute of Chicago. CC0.",
+       "alt": "A pear-shaped gilt case with painted enamel panels and a ring to hang it by",
+       "short": "A pomander: it"
+      },
+      {
+       "type": "picture",
+       "img": "g-sun",
+       "label": "The sun, with a face",
+       "credit": "Genius of the Sun (detail), Italian engraving, before 1467. The Cleveland Museum of Art. CC0.",
+       "alt": "Engraving of a winged figure holding up a small sun that has a face",
+       "short": "The sun, with"
+      },
+      {
+       "type": "picture",
+       "img": "g-minerva",
+       "label": "A goddess on a cloud",
+       "credit": "Hendrick Goltzius, Minerva (detail), 1596. Rijksmuseum, Amsterdam. Public domain.",
+       "alt": "Engraving: the long robe and bare foot of a seated goddess, resting on a bank of cloud",
+       "short": "A goddess on"
+      },
+      {
+       "type": "picture",
+       "img": "g-rose",
+       "label": "A damask rose",
+       "credit": "P. J. Redouté, York and Lancaster rose (Rosa damascena variegata), from Les roses, 1835. USDA National Agricultural Library. Not in copyright.",
+       "alt": "Painted stem of pink and white roses",
+       "short": "A damask rose"
+      },
+      {
+       "type": "picture",
+       "img": "g-lute",
+       "label": "A lute",
+       "credit": "Lute, Italy, Venice, c. 1550. The Cleveland Museum of Art. CC0.",
+       "alt": "A wooden lute standing upright",
+       "short": "A lute"
+      },
+      {
+       "type": "picture",
+       "img": "g-coral",
+       "label": "Red coral",
+       "credit": "Red coral (detail), plate I from H. de Lacaze-Duthiers, Histoire naturelle du corail, 1864. Smithsonian Libraries. Public domain.",
+       "alt": "A bright orange-red branch of coral covered with small white star shapes",
+       "short": "Red coral"
+      }
+     ],
+     "folder": "Six Things the"
+    },
+    {
+     "name": "The Gallery",
+     "cards": [
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 130, line 1",
+       "cite": "(Sonnet 130, line 1)",
+       "sonnet": "Sonnet 130",
+       "lines": [
+        {
+         "n": 1,
+         "text": "My mistress’ eyes are nothing like the sun;"
+        }
+       ],
+       "kicker": "The sun",
+       "caption": "What does the speaker say about her eyes?"
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 130, line 2",
+       "cite": "(Sonnet 130, line 2)",
+       "sonnet": "Sonnet 130",
+       "lines": [
+        {
+         "n": 2,
+         "text": "Coral is far more red, than her lips red:"
+        }
+       ],
+       "kicker": "The coral",
+       "caption": "Which is redder, according to the line?"
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 130, lines 5-6",
+       "cite": "(Sonnet 130, lines 5-6)",
+       "sonnet": "Sonnet 130",
+       "lines": [
+        {
+         "n": 5,
+         "text": "I have seen roses damask’d, red and white,"
+        },
+        {
+         "n": 6,
+         "text": "But no such roses see I in her cheeks;"
+        }
+       ],
+       "kicker": "The roses",
+       "caption": "Which roses has the speaker seen, and where does he not see them?"
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 130, lines 7-8",
+       "cite": "(Sonnet 130, lines 7-8)",
+       "sonnet": "Sonnet 130",
+       "lines": [
+        {
+         "n": 7,
+         "text": "And in some perfumes is there more delight"
+        },
+        {
+         "n": 8,
+         "text": "Than in the breath that from my mistress reeks."
+        }
+       ],
+       "kicker": "The perfume",
+       "caption": "What does the speaker find more delight in than her breath?"
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 130, lines 9-10",
+       "cite": "(Sonnet 130, lines 9-10)",
+       "sonnet": "Sonnet 130",
+       "lines": [
+        {
+         "n": 9,
+         "text": "I love to hear her speak, yet well I know"
+        },
+        {
+         "n": 10,
+         "text": "That music hath a far more pleasing sound:"
+        }
+       ],
+       "kicker": "The music",
+       "caption": "What two things does the speaker say about her voice?"
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 130, lines 11-12",
+       "cite": "(Sonnet 130, lines 11-12)",
+       "sonnet": "Sonnet 130",
+       "lines": [
+        {
+         "n": 11,
+         "text": "I grant I never saw a goddess go;"
+        },
+        {
+         "n": 12,
+         "text": "My mistress, when she walks, treads on the ground:"
+        }
+       ],
+       "kicker": "The plain ground",
+       "caption": "What does the speaker say she does when she walks?"
+      }
+     ],
+     "folder": "Walk"
+    }
+   ],
+   "ftitle": "False Compare",
+   "week": 2,
+   "lesson": 4
+  },
+  {
+   "page": "w3-lesson1-the-ever-fixed-mark.html",
+   "title": "The Ever-Fixed Mark",
+   "activities": [
+    {
+     "name": "Title",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Ever-Fixed Mark",
+       "kicker": "Shakespeare’s Sonnets"
+      }
+     ],
+     "folder": "Title",
+     "verify": [
+      "The Ever-Fixed Mark"
+     ]
+    },
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A stone tower with a fire on top, standing on a headland above rough sea",
+       "credit": "AI-generated image.",
+       "alt": "A stone tower with a fire on top, standing on a headland above rough sea",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image."
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "verse",
+       "mode": "whole",
+       "label": "Sonnet 116",
+       "cite": "(Sonnet 116)",
+       "sonnet": "Sonnet 116",
+       "author": "William Shakespeare",
+       "lines": [
+        {
+         "n": 1,
+         "text": "Let me not to the marriage of true minds"
+        },
+        {
+         "n": 2,
+         "text": "Admit impediments. Love is not love"
+        },
+        {
+         "n": 3,
+         "text": "Which alters when it alteration finds,"
+        },
+        {
+         "n": 4,
+         "text": "Or bends with the remover to remove:"
+        },
+        {
+         "n": 5,
+         "text": "O, no! it is an ever-fixed mark,"
+        },
+        {
+         "n": 6,
+         "text": "That looks on tempests and is never shaken;"
+        },
+        {
+         "n": 7,
+         "text": "It is the star to every wandering bark,"
+        },
+        {
+         "n": 8,
+         "text": "Whose worth’s unknown, although his height be taken."
+        },
+        {
+         "n": 9,
+         "text": "Love’s not Time’s fool, though rosy lips and cheeks"
+        },
+        {
+         "n": 10,
+         "text": "Within his bending sickle’s compass come;"
+        },
+        {
+         "n": 11,
+         "text": "Love alters not with his brief hours and weeks,"
+        },
+        {
+         "n": 12,
+         "text": "But bears it out even to the edge of doom."
+        },
+        {
+         "n": 13,
+         "text": "If this be error and upon me prov’d,"
+        },
+        {
+         "n": 14,
+         "text": "I never writ, nor no man ever lov’d."
+        }
+       ]
+      }
+     ],
+     "folder": "Sonnet"
+    },
+    {
+     "name": "The Page From 1609",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "page116",
+       "label": "A photograph of the 1609 page, from a 1905 facsimile",
+       "credit": "Shake-speares Sonnets, 1609, Bodleian Library copy, from the 1905 Clarendon Press facsimile. University of California Libraries, Internet Archive. Public domain.",
+       "alt": "A printed page from the 1609 book of sonnets, with a whole poem in the middle",
+       "short": "A photograph of"
+      }
+     ],
+     "folder": "The Page From"
+    },
+    {
+     "name": "The Mark, the Star, the Sickle",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "seamarks",
+       "label": "Two views of a low coast from the water",
+       "credit": "Joost van Geel, Views of Oostvoorne and of a Beacon, after 1666. Rijksmuseum, Amsterdam. Public domain.",
+       "alt": "Two engraved views across rough water to a low coast, with towers, a church and sailing vessels",
+       "short": "Two views of"
+      },
+      {
+       "type": "picture",
+       "img": "crossstaff",
+       "label": "A man aims a cross-staff, a long staff with a crosspiece",
+       "credit": "A man using a cross-staff, woodcut, seventeenth century. Wellcome Collection. Public Domain Mark.",
+       "alt": "A woodcut of a man in a field holding a long staff with a crosspiece up to his eye, under stars and a crescent moon",
+       "short": "A man aims"
+      }
+     ],
+     "folder": "The Mark the"
+    }
+   ],
+   "ftitle": "The Ever-Fixed",
+   "week": 3,
+   "lesson": 1
+  },
+  {
+   "page": "w3-lesson2-the-last-two-lines.html",
+   "title": "The Last Two Lines",
+   "activities": [
+    {
+     "name": "Title",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Last Two Lines",
+       "kicker": "Shakespeare’s Sonnets"
+      }
+     ],
+     "folder": "Title",
+     "verify": [
+      "The Last Two Lines"
+     ]
+    },
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A stack of printed sheets on a printer’s table, with one sheet lying apart beside metal type",
+       "credit": "AI-generated image.",
+       "alt": "A stack of printed sheets on a printer’s table, with one sheet lying apart beside metal type",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image."
+     ]
+    },
+    {
+     "name": "Read",
+     "cards": [
+      {
+       "type": "verse",
+       "mode": "whole",
+       "label": "Sonnet 18",
+       "cite": "(Sonnet 18)",
+       "sonnet": "Sonnet 18",
+       "author": "William Shakespeare",
+       "lines": [
+        {
+         "n": 1,
+         "text": "Shall I compare thee to a summer’s day?"
+        },
+        {
+         "n": 2,
+         "text": "Thou art more lovely and more temperate:"
+        },
+        {
+         "n": 3,
+         "text": "Rough winds do shake the darling buds of May,"
+        },
+        {
+         "n": 4,
+         "text": "And summer’s lease hath all too short a date:"
+        },
+        {
+         "n": 5,
+         "text": "Sometime too hot the eye of heaven shines,"
+        },
+        {
+         "n": 6,
+         "text": "And often is his gold complexion dimm’d,"
+        },
+        {
+         "n": 7,
+         "text": "And every fair from fair sometime declines,"
+        },
+        {
+         "n": 8,
+         "text": "By chance, or nature’s changing course untrimm’d:"
+        },
+        {
+         "n": 9,
+         "text": "But thy eternal summer shall not fade,"
+        },
+        {
+         "n": 10,
+         "text": "Nor lose possession of that fair thou ow’st,"
+        },
+        {
+         "n": 11,
+         "text": "Nor shall death brag thou wander’st in his shade,"
+        },
+        {
+         "n": 12,
+         "text": "When in eternal lines to time thou grow’st,"
+        },
+        {
+         "n": 13,
+         "text": "So long as men can breathe, or eyes can see,"
+        },
+        {
+         "n": 14,
+         "text": "So long lives this, and this gives life to thee."
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "whole",
+       "label": "Sonnet 29",
+       "cite": "(Sonnet 29)",
+       "sonnet": "Sonnet 29",
+       "author": "William Shakespeare",
+       "lines": [
+        {
+         "n": 1,
+         "text": "When in disgrace with fortune and men’s eyes"
+        },
+        {
+         "n": 2,
+         "text": "I all alone beweep my outcast state,"
+        },
+        {
+         "n": 3,
+         "text": "And trouble deaf heaven with my bootless cries,"
+        },
+        {
+         "n": 4,
+         "text": "And look upon myself, and curse my fate,"
+        },
+        {
+         "n": 5,
+         "text": "Wishing me like to one more rich in hope,"
+        },
+        {
+         "n": 6,
+         "text": "Featur’d like him, like him with friends possess’d,"
+        },
+        {
+         "n": 7,
+         "text": "Desiring this man’s art, and that man’s scope,"
+        },
+        {
+         "n": 8,
+         "text": "With what I most enjoy contented least;"
+        },
+        {
+         "n": 9,
+         "text": "Yet in these thoughts my self almost despising,"
+        },
+        {
+         "n": 10,
+         "text": "Haply I think on thee, and then my state,"
+        },
+        {
+         "n": 11,
+         "text": "Like to the lark at break of day arising"
+        },
+        {
+         "n": 12,
+         "text": "From sullen earth, sings hymns at heaven’s gate;"
+        },
+        {
+         "n": 13,
+         "text": "For thy sweet love remember’d such wealth brings"
+        },
+        {
+         "n": 14,
+         "text": "That then I scorn to change my state with kings."
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "whole",
+       "label": "Sonnet 130",
+       "cite": "(Sonnet 130)",
+       "sonnet": "Sonnet 130",
+       "author": "William Shakespeare",
+       "lines": [
+        {
+         "n": 1,
+         "text": "My mistress’ eyes are nothing like the sun;"
+        },
+        {
+         "n": 2,
+         "text": "Coral is far more red, than her lips red:"
+        },
+        {
+         "n": 3,
+         "text": "If snow be white, why then her breasts are dun;"
+        },
+        {
+         "n": 4,
+         "text": "If hairs be wires, black wires grow on her head."
+        },
+        {
+         "n": 5,
+         "text": "I have seen roses damask’d, red and white,"
+        },
+        {
+         "n": 6,
+         "text": "But no such roses see I in her cheeks;"
+        },
+        {
+         "n": 7,
+         "text": "And in some perfumes is there more delight"
+        },
+        {
+         "n": 8,
+         "text": "Than in the breath that from my mistress reeks."
+        },
+        {
+         "n": 9,
+         "text": "I love to hear her speak, yet well I know"
+        },
+        {
+         "n": 10,
+         "text": "That music hath a far more pleasing sound:"
+        },
+        {
+         "n": 11,
+         "text": "I grant I never saw a goddess go;"
+        },
+        {
+         "n": 12,
+         "text": "My mistress, when she walks, treads on the ground:"
+        },
+        {
+         "n": 13,
+         "text": "And yet by heaven, I think my love as rare,"
+        },
+        {
+         "n": 14,
+         "text": "As any she belied with false compare."
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "whole",
+       "label": "Sonnet 116",
+       "cite": "(Sonnet 116)",
+       "sonnet": "Sonnet 116",
+       "author": "William Shakespeare",
+       "lines": [
+        {
+         "n": 1,
+         "text": "Let me not to the marriage of true minds"
+        },
+        {
+         "n": 2,
+         "text": "Admit impediments. Love is not love"
+        },
+        {
+         "n": 3,
+         "text": "Which alters when it alteration finds,"
+        },
+        {
+         "n": 4,
+         "text": "Or bends with the remover to remove:"
+        },
+        {
+         "n": 5,
+         "text": "O, no! it is an ever-fixed mark,"
+        },
+        {
+         "n": 6,
+         "text": "That looks on tempests and is never shaken;"
+        },
+        {
+         "n": 7,
+         "text": "It is the star to every wandering bark,"
+        },
+        {
+         "n": 8,
+         "text": "Whose worth’s unknown, although his height be taken."
+        },
+        {
+         "n": 9,
+         "text": "Love’s not Time’s fool, though rosy lips and cheeks"
+        },
+        {
+         "n": 10,
+         "text": "Within his bending sickle’s compass come;"
+        },
+        {
+         "n": 11,
+         "text": "Love alters not with his brief hours and weeks,"
+        },
+        {
+         "n": 12,
+         "text": "But bears it out even to the edge of doom."
+        },
+        {
+         "n": 13,
+         "text": "If this be error and upon me prov’d,"
+        },
+        {
+         "n": 14,
+         "text": "I never writ, nor no man ever lov’d."
+        }
+       ]
+      }
+     ],
+     "folder": "Sonnet"
+    },
+    {
+     "name": "Where Does the Ending Start?",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "end18",
+       "label": "Sonnet 18, lines 13 and 14",
+       "credit": "Details. Shake-speares Sonnets, 1609, Bodleian Library copy, from the 1905 Clarendon Press facsimile. University of California Libraries, Internet Archive. Public domain.",
+       "alt": "Lines 13 and 14 of Sonnet 18 as printed in 1609, with a dashed line at the left edge of the lines above",
+       "short": "S18 lines 13-14"
+      },
+      {
+       "type": "picture",
+       "img": "end29",
+       "label": "Sonnet 29, lines 13 and 14",
+       "credit": "Details. Shake-speares Sonnets, 1609, Bodleian Library copy, from the 1905 Clarendon Press facsimile. University of California Libraries, Internet Archive. Public domain.",
+       "alt": "Lines 13 and 14 of Sonnet 29 as printed in 1609, with a dashed line at the left edge of the lines above",
+       "short": "S29 lines 13-14"
+      },
+      {
+       "type": "picture",
+       "img": "end130",
+       "label": "Sonnet 130, lines 13 and 14",
+       "credit": "Details. Shake-speares Sonnets, 1609, Bodleian Library copy, from the 1905 Clarendon Press facsimile. University of California Libraries, Internet Archive. Public domain.",
+       "alt": "Lines 13 and 14 of Sonnet 130 as printed in 1609, with a dashed line at the left edge of the lines above",
+       "short": "S130 lines 13-14"
+      },
+      {
+       "type": "picture",
+       "img": "end116",
+       "label": "Sonnet 116, lines 13 and 14",
+       "credit": "Details. Shake-speares Sonnets, 1609, Bodleian Library copy, from the 1905 Clarendon Press facsimile. University of California Libraries, Internet Archive. Public domain.",
+       "alt": "Lines 13 and 14 of Sonnet 116 as printed in 1609, with a dashed line at the left edge of the lines above",
+       "short": "S116 lines 13-14"
+      }
+     ],
+     "folder": "Where Does the"
+    },
+    {
+     "name": "Four Turns, Four Endings",
+     "cards": [
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 18, lines 13-14",
+       "cite": "(Sonnet 18, lines 13-14)",
+       "sonnet": "Sonnet 18",
+       "lines": [
+        {
+         "n": 13,
+         "text": "So long as men can breathe, or eyes can see,"
+        },
+        {
+         "n": 14,
+         "text": "So long lives this, and this gives life to thee."
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 29, lines 13-14",
+       "cite": "(Sonnet 29, lines 13-14)",
+       "sonnet": "Sonnet 29",
+       "lines": [
+        {
+         "n": 13,
+         "text": "For thy sweet love remember’d such wealth brings"
+        },
+        {
+         "n": 14,
+         "text": "That then I scorn to change my state with kings."
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 130, lines 13-14",
+       "cite": "(Sonnet 130, lines 13-14)",
+       "sonnet": "Sonnet 130",
+       "lines": [
+        {
+         "n": 13,
+         "text": "And yet by heaven, I think my love as rare,"
+        },
+        {
+         "n": 14,
+         "text": "As any she belied with false compare."
+        }
+       ]
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 116, lines 13-14",
+       "cite": "(Sonnet 116, lines 13-14)",
+       "sonnet": "Sonnet 116",
+       "lines": [
+        {
+         "n": 13,
+         "text": "If this be error and upon me prov’d,"
+        },
+        {
+         "n": 14,
+         "text": "I never writ, nor no man ever lov’d."
+        }
+       ]
+      }
+     ],
+     "folder": "Couplets"
+    }
+   ],
+   "ftitle": "The Last Two Lines",
+   "week": 3,
+   "lesson": 2
+  },
+  {
+   "page": "w3-lesson3-writers-desk.html",
+   "title": "The Writer's Desk",
+   "activities": [
+    {
+     "name": "Title",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Writer’s Desk",
+       "kicker": "Shakespeare’s Sonnets"
+      }
+     ],
+     "folder": "Title",
+     "verify": [
+      "The Writer’s Desk"
+     ]
+    },
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A bound sheaf of wheat in a cut field with a small sickle leaning against it",
+       "credit": "AI-generated image.",
+       "alt": "A bound sheaf of wheat in a cut field with a small sickle leaning against it",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image."
+     ]
+    },
+    {
+     "name": "Two Words, One Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "time",
+       "label": "Time, drawn with wings, an hourglass and a scythe",
+       "credit": "Bernhard Rode, Father Time, 1788. Rijksmuseum, Amsterdam. Public domain.",
+       "alt": "An old man with wings strides along, holding up an hourglass in one hand and a tool with a curved blade low in the other",
+       "short": "Time, drawn with"
+      }
+     ],
+     "folder": "Two Words One"
+    },
+    {
+     "name": "Eight Words",
+     "cards": [
+      {
+       "type": "word",
+       "label": "impediment",
+       "pos": "noun",
+       "text": "Something that impedes; a hindrance or obstruction.",
+       "short": "impediment"
+      },
+      {
+       "type": "word",
+       "label": "alter",
+       "pos": "verb",
+       "text": "To change or become different.",
+       "short": "alter"
+      },
+      {
+       "type": "word",
+       "label": "tempest",
+       "pos": "noun",
+       "text": "A violent windstorm, frequently accompanied by rain, snow, or hail.",
+       "short": "tempest"
+      },
+      {
+       "type": "word",
+       "label": "bark",
+       "pos": "noun",
+       "text": "A small vessel that is propelled by oars or sails.",
+       "short": "bark"
+      },
+      {
+       "type": "word",
+       "label": "compass",
+       "pos": "noun",
+       "text": "Range or scope, as of understanding, perception, or authority.",
+       "short": "compass"
+      },
+      {
+       "type": "word",
+       "label": "sickle",
+       "pos": "noun",
+       "text": "An implement having a crescent-shaped blade attached to a short handle, used for cutting grain or tall grass.",
+       "short": "sickle"
+      },
+      {
+       "type": "word",
+       "label": "doom",
+       "pos": "noun",
+       "text": "Judgment Day.",
+       "short": "doom"
+      },
+      {
+       "type": "word",
+       "label": "writ",
+       "pos": "verb",
+       "text": "A past tense and a past participle of write.",
+       "short": "writ"
+      }
+     ],
+     "folder": "Words"
+    },
+    {
+     "name": "Say It Aloud",
+     "cards": [
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 116, lines 13-14",
+       "cite": "(Sonnet 116, lines 13-14)",
+       "sonnet": "Sonnet 116",
+       "lines": [
+        {
+         "n": 13,
+         "text": "If this be error and upon me prov’d,"
+        },
+        {
+         "n": 14,
+         "text": "I never writ, nor no man ever lov’d."
+        }
+       ]
+      }
+     ],
+     "folder": "Say It Aloud"
+    }
+   ],
+   "ftitle": "The Writer's Desk",
+   "week": 3,
+   "lesson": 3
+  },
+  {
+   "page": "w3-lesson4-the-wandering-bark.html",
+   "title": "The Wandering Bark",
+   "activities": [
+    {
+     "name": "Title",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The Wandering Bark",
+       "kicker": "Shakespeare’s Sonnets"
+      }
+     ],
+     "folder": "Title",
+     "verify": [
+      "The Wandering Bark"
+     ]
+    },
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A night sea under stars, one star brighter than the rest, a small boat and a far beacon fire",
+       "credit": "AI-generated image.",
+       "alt": "A night sea under stars, one star brighter than the rest, a small boat and a far beacon fire",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image."
+     ]
+    },
+    {
+     "name": "A Bark on the Water",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "ship",
+       "label": "One vessel under sail",
+       "credit": "Frans Huys after Pieter Bruegel the Elder, A Warship Accompanied by a Galley (detail), 1561-65. Rijksmuseum, Amsterdam. Public domain.",
+       "alt": "An engraving of a vessel with one curved sail on rough water, with part of another ship’s sail above it",
+       "short": "One vessel under"
+      }
+     ],
+     "folder": "A Bark on the"
+    },
+    {
+     "name": "The Night Shore",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The sea-mark",
+       "caption": "What does the mark do when a storm comes?",
+       "short": "Mark"
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 116, lines 5-6",
+       "cite": "(Sonnet 116, lines 5-6)",
+       "sonnet": "Sonnet 116",
+       "lines": [
+        {
+         "n": 5,
+         "text": "O, no! it is an ever-fixed mark,"
+        },
+        {
+         "n": 6,
+         "text": "That looks on tempests and is never shaken;"
+        }
+       ],
+       "kicker": "The sea-mark"
+      },
+      {
+       "type": "sign",
+       "label": "The star and the bark",
+       "caption": "What can be known about the star, and what cannot?",
+       "short": "Star"
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 116, lines 7-8",
+       "cite": "(Sonnet 116, lines 7-8)",
+       "sonnet": "Sonnet 116",
+       "lines": [
+        {
+         "n": 7,
+         "text": "It is the star to every wandering bark,"
+        },
+        {
+         "n": 8,
+         "text": "Whose worth’s unknown, although his height be taken."
+        }
+       ],
+       "kicker": "The star and the bark"
+      },
+      {
+       "type": "sign",
+       "label": "The sickle’s field",
+       "caption": "What falls inside the sickle’s sweep?",
+       "short": "Sickle"
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 116, lines 9-10",
+       "cite": "(Sonnet 116, lines 9-10)",
+       "sonnet": "Sonnet 116",
+       "lines": [
+        {
+         "n": 9,
+         "text": "Love’s not Time’s fool, though rosy lips and cheeks"
+        },
+        {
+         "n": 10,
+         "text": "Within his bending sickle’s compass come;"
+        }
+       ],
+       "kicker": "The sickle’s field"
+      },
+      {
+       "type": "sign",
+       "label": "The edge of doom",
+       "caption": "By these lines, how long does love hold against Time?",
+       "short": "Edge"
+      },
+      {
+       "type": "verse",
+       "mode": "lines",
+       "label": "Sonnet 116, lines 11-12",
+       "cite": "(Sonnet 116, lines 11-12)",
+       "sonnet": "Sonnet 116",
+       "lines": [
+        {
+         "n": 11,
+         "text": "Love alters not with his brief hours and weeks,"
+        },
+        {
+         "n": 12,
+         "text": "But bears it out even to the edge of doom."
+        }
+       ],
+       "kicker": "The edge of doom"
+      }
+     ],
+     "folder": "Walk"
+    },
+    {
+     "name": "The Night Shore",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "prop_seamark",
+       "label": "The sea-mark",
+       "credit": "Illustration made with AI.",
+       "alt": "The sea-mark",
+       "short": "seamark"
+      },
+      {
+       "type": "picture",
+       "img": "prop_bark",
+       "label": "The star and the bark",
+       "credit": "Illustration made with AI.",
+       "alt": "The star and the bark",
+       "short": "bark"
+      },
+      {
+       "type": "picture",
+       "img": "prop_sickle",
+       "label": "The sickle’s field",
+       "credit": "Illustration made with AI.",
+       "alt": "The sickle’s field",
+       "short": "sickle"
+      },
+      {
+       "type": "picture",
+       "img": "prop_cliff",
+       "label": "The edge of doom",
+       "credit": "Illustration made with AI.",
+       "alt": "The edge of doom",
+       "short": "cliff"
+      }
+     ],
+     "folder": "Props"
+    }
+   ],
+   "ftitle": "The Wandering Bark",
+   "week": 3,
+   "lesson": 4
+  },
+  {
+   "page": "project-lesson1-test-your-sonnet.html",
+   "title": "Test Your Sonnet",
+   "activities": [
+    {
+     "name": "Title",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Test Your Sonnet",
+       "kicker": "Shakespeare’s Sonnets"
+      }
+     ],
+     "folder": "Title",
+     "verify": [
+      "Test Your Sonnet"
+     ]
+    },
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A sheet of lined paper, a pencil and an eraser on a desk by a window in autumn",
+       "credit": "AI-generated image.",
+       "alt": "A sheet of lined paper, a pencil and an eraser on a desk by a window in autumn",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image."
+     ]
+    },
+    {
+     "name": "Read It Aloud",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "shop",
+       "label": "Two workers in a printing shop, about 1590",
+       "credit": "After Johannes Stradanus, The Printing of Books (detail), c. 1590. Rijksmuseum, Amsterdam. Public domain.",
+       "alt": "Part of an engraving: a man in a brimmed hat sits at a sloping tray of small compartments, picking out a small piece with one hand; behind him a man in round spectacles holds up a sheet covered in lines of writing; tied stacks of paper lie on a table",
+       "short": "Two workers in"
+      }
+     ],
+     "folder": "Read It Aloud"
+    }
+   ],
+   "heading": "Test Your Sonnet",
+   "folder": "Project/Lesson 1 - Test Your Sonnet",
+   "lesson": 1
+  },
+  {
+   "page": "project-lesson2-finish-and-perform.html",
+   "title": "Finish and Perform",
+   "activities": [
+    {
+     "name": "Title",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Finish and Perform",
+       "kicker": "Shakespeare’s Sonnets"
+      }
+     ],
+     "folder": "Title",
+     "verify": [
+      "Finish and Perform"
+     ]
+    },
+    {
+     "name": "Header Picture",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "hero",
+       "label": "A music stand holding one sheet of paper beside a lamp in a library corner",
+       "credit": "AI-generated image.",
+       "alt": "A music stand holding one sheet of paper beside a lamp in a library corner",
+       "short": "Header"
+      }
+     ],
+     "folder": "Header",
+     "verify": [
+      "AI-generated image."
+     ]
+    },
+    {
+     "name": "Read a Title Page",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "title",
+       "label": "The front of a book of poems, 1609",
+       "credit": "Shake-speares Sonnets, 1609, Bodleian Library copy, from the 1905 Clarendon Press facsimile. University of California Libraries, Internet Archive. Public domain.",
+       "alt": "An old title page: a band of carved leaves and winged figures, large capital lettering, two ruled lines, and small lines of print at the foot, with a round library stamp",
+       "short": "The front of"
+      }
+     ],
+     "folder": "Read a Title"
+    },
+    {
+     "name": "Rehearse",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "swan",
+       "label": "A sketch of a London playhouse, 1596",
+       "credit": "The Swan playhouse, London, after a sketch by Johannes de Witt, 1596, from J. Q. Adams, Shakespearean Playhouses, 1917. University of California Libraries, Internet Archive. Public domain.",
+       "alt": "A pen sketch of a round open theatre: rows of galleries curve around a raised stage with two pillars and a roof, a few figures act on the stage, and labels are written in Latin",
+       "short": "A sketch of"
+      }
+     ],
+     "folder": "Rehearse"
+    }
+   ],
+   "heading": "Finish and Perform",
+   "folder": "Project/Lesson 2 - Finish and Perform",
+   "lesson": 2
+  }
+ ],
+ "note": "A title sign for each lesson, the sonnets one line to a row with line numbers, the lines and phrases the activities use with their citations, the sorting signs, the place signs of each walk with their questions, and the Word Study words with their definitions. The header and task pictures of each lesson with the page's credit line, and the walks' illustrations made with AI, labelled so."
+}
