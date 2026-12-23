@@ -1408,7 +1408,7 @@
    "folder": "Project/Lesson 2 - Draft and Revise",
    "combined": {
     "path": "Project/Lesson 2 - Draft and Revise/Lesson 2 - all cards.pdf",
-    "bytes": 361493
+    "bytes": 500424
    },
    "files": [
     {
@@ -1438,6 +1438,13 @@
      "activity": "Evidence",
      "label": "Three ways to lead in to the same quotation",
      "bytes": 84293
+    },
+    {
+     "path": "Project/Lesson 2 - Draft and Revise/Evidence/03 - The two.pdf",
+     "thumb": "th/Project/Lesson 2 - Draft and Revise/Evidence/03 - The two.jpg",
+     "activity": "Evidence",
+     "label": "The two pieces of MLA citation",
+     "bytes": 153758
     }
    ]
   }
